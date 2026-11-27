@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ceph Documentation Rebuild: Progress</title>
+<meta name="description" content="Progress of the Ceph documentation rebuild: the plan, page coverage, pull requests, risks and milestones.">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the dashboard</a>
+
+<header class="masthead">
+  <div class="wrap masthead__bar">
+    <a class="brand" href="https://ceph.io/"><img src="assets/ceph-logo-reverse.svg" alt="Ceph" width="112" height="31"></a>
+    <span class="brand__divider" aria-hidden="true"></span>
+    <span class="brand__product">Documentation Rebuild</span>
+    <a class="masthead__link" href="https://eameh-lf.github.io/ceph-docs-rebuild/">Read the plan</a>
+  </div>
+  <div class="wrap masthead__hero">
+    <div class="hero">
+      <div class="hero__main">
+        <p class="eyebrow">Progress dashboard</p>
+        <h1>Rebuilding the Ceph documentation</h1>
+        <p class="lead" id="lead" aria-live="polite"></p>
+        <p class="asof">Figures as of <time id="asof"></time>. Maintained by Emmanuel Ameh.</p>
+      </div>
+      <aside class="hero__side" id="hero-side" aria-label="Current step"></aside>
+    </div>
+  </div>
+</header>
+
+<nav class="sections" aria-label="Sections">
+  <div class="wrap sections__inner">
+    <a href="#overview">Overview</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#coverage">Coverage</a>
+    <a href="#delivery">Delivery</a>
+    <a href="#accuracy">Accuracy</a>
+    <a href="#risks">Risks</a>
+    <a href="#register">Pull requests</a>
+    <a href="#milestones">Milestones</a>
+  </div>
+</nav>
+
+<main id="main" class="wrap">
+  <p class="loading" id="loading">Loading the figures.</p>
+  <p class="loading loading--error" id="load-error" hidden>The figures could not be loaded. Please reload the page.</p>
+
+  <section id="overview" class="section" aria-labelledby="overview-h">
+    <h2 id="overview-h" class="visually-hidden">Overview</h2>
+    <div class="kpis" id="kpis"></div>
+    <div class="grid grid--2">
+      <article class="card">
+        <h3 class="card__title">Current focus</h3>
+        <ul class="focus" id="focus"></ul>
+      </article>
+      <article class="card">
+        <h3 class="card__title">Key dates</h3>
+        <ul class="dates" id="dates"></ul>
+      </article>
+    </div>
+    <article class="card">
+      <h3 class="card__title">My next actions</h3>
+      <p class="card__sub">Open pull requests where the next move is mine, the longest quiet first.</p>
+      <ol class="actions" id="actions"></ol>
+    </article>
+  </section>
+
+  <section id="roadmap" class="section" aria-labelledby="roadmap-h">
+    <header class="section__head">
+      <h2 id="roadmap-h">Roadmap</h2>
+      <p>The four steps of the plan and their planned windows. The solid part of each bar is the share of that step's deliverables that are done. Select a step for its deliverables.</p>
+    </header>
+    <div class="card">
+      <div class="chart chart--fit" id="gantt" role="img" aria-label="Timeline of the four plan steps with today's date marked"></div>
+    </div>
+    <div class="steps" id="steps"></div>
+  </section>
+
+  <section id="coverage" class="section" aria-labelledby="coverage-h">
+    <header class="section__head">
+      <h2 id="coverage-h">Page coverage</h2>
+      <p>Each square is one page of the door map, grouped by door. Pages are checked against the source first, then put into the new shape.</p>
+    </header>
+    <div class="card">
+      <ul class="legend legend--top">
+        <li><span class="swatch swatch--reshaped"></span>In the new shape</li>
+        <li><span class="swatch swatch--checked"></span>Checked against the source</li>
+        <li><span class="swatch swatch--remaining"></span>Not reached yet</li>
+      </ul>
+      <div class="waffle" id="waffle"></div>
+    </div>
+    <div class="card card--flush">
+      <div class="table-wrap">
+        <table class="table" id="doors-table">
+          <caption class="visually-hidden">Progress by door</caption>
+          <thead><tr>
+            <th scope="col">Door</th>
+            <th scope="col" class="num">Pages</th>
+            <th scope="col">Checked</th>
+            <th scope="col">New shape</th>
+            <th scope="col" class="num">PRs merged</th>
+            <th scope="col" class="num">PRs open</th>
+            <th scope="col">Status</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery" class="section" aria-labelledby="delivery-h">
+    <header class="section__head">
+      <h2 id="delivery-h">Delivery</h2>
+      <p>The pull requests I have opened since the proposal of 14 September 2026, and where the open ones stand.</p>
+    </header>
+    <div class="grid grid--wide">
+      <article class="card">
+        <h3 class="card__title">Pull requests merged each week</h3>
+        <div class="chart" id="throughput" role="img" aria-label="Pull requests merged each week since 14 September 2026, with the running total"></div>
+        <ul class="legend">
+          <li><span class="swatch swatch--bar"></span>Merged that week (left scale)</li>
+          <li><span class="swatch swatch--line"></span>Merged in all (right scale)</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3 class="card__title">Where the open pull requests are</h3>
+        <div id="pipeline"></div>
+        <h3 class="card__title card__title--spaced">Corrections merged</h3>
+        <div id="fixes"></div>
+      </article>
+    </div>
+    <article class="card">
+      <h3 class="card__title">The last 14 days</h3>
+      <div class="recent" id="recent"></div>
+    </article>
+  </section>
+
+  <section id="accuracy" class="section" aria-labelledby="accuracy-h">
+    <header class="section__head">
+      <h2 id="accuracy-h">Accuracy of the live pages</h2>
+      <p>Before I reshape a door, I check its pages against the source and correct what is wrong, so that readers get the fixes first. These are the errors the page audits found.</p>
+    </header>
+    <div class="grid grid--wide">
+      <article class="card">
+        <h3 class="card__title">Errors found by door</h3>
+        <div class="chart chart--fit" id="errors" role="img" aria-label="Errors found on the live pages by door, with the harmful ones marked"></div>
+        <ul class="legend">
+          <li><span class="swatch swatch--harmful"></span>Harmful: a command that fails or does damage</li>
+          <li><span class="swatch swatch--error"></span>Other errors</li>
+          <li><span class="swatch swatch--ungraded"></span>Not graded for harm</li>
+        </ul>
+      </article>
+      <article class="card stats" id="accuracy-stats"></article>
+    </div>
+  </section>
+
+  <section id="risks" class="section" aria-labelledby="risks-h">
+    <header class="section__head">
+      <h2 id="risks-h">Risks, issues and decisions</h2>
+      <p>What could slow the work and what still needs deciding, with the next step for each.</p>
+    </header>
+    <div class="card card--flush">
+      <div class="table-wrap">
+        <table class="table table--risks" id="risks-table">
+          <caption class="visually-hidden">Risks, issues, dependencies and decisions</caption>
+          <thead><tr>
+            <th scope="col">Item</th>
+            <th scope="col">Impact</th>
+            <th scope="col">Owner</th>
+            <th scope="col">Next step</th>
+            <th scope="col">Dates</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="register" class="section" aria-labelledby="register-h">
+    <header class="section__head">
+      <h2 id="register-h">Pull requests</h2>
+      <p>Every pull request I have opened since the proposal. Select a row for its notes.</p>
+    </header>
+    <div class="filters" role="group" aria-label="Filter the pull requests">
+      <div class="segmented" role="radiogroup" aria-label="State" id="f-state">
+        <button type="button" role="radio" data-value="open" aria-checked="true">Open</button>
+        <button type="button" role="radio" data-value="Merged" aria-checked="false">Merged</button>
+        <button type="button" role="radio" data-value="Closed" aria-checked="false">Closed</button>
+        <button type="button" role="radio" data-value="" aria-checked="false">All</button>
+      </div>
+      <label class="field">Door<select id="f-door"></select></label>
+      <label class="field">Stage<select id="f-stage"></select></label>
+      <label class="field field--grow">Search<input type="search" id="f-search" placeholder="Number or title"></label>
+    </div>
+    <div class="card card--flush">
+      <div class="table-wrap">
+        <table class="table table--register" id="register-table">
+          <caption class="visually-hidden">My pull requests</caption>
+          <thead><tr>
+            <th scope="col" class="num"><button type="button" class="sort" data-key="number">PR</button></th>
+            <th scope="col">Title</th>
+            <th scope="col">Door</th>
+            <th scope="col">Stage</th>
+            <th scope="col">Branch</th>
+            <th scope="col"><button type="button" class="sort" data-key="opened">Opened</button></th>
+            <th scope="col"><button type="button" class="sort" data-key="merged">Merged</button></th>
+            <th scope="col" class="num"><button type="button" class="sort" data-key="days_open">Days open</button></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <p class="register-count" id="register-count" aria-live="polite"></p>
+  </section>
+
+  <section id="milestones" class="section" aria-labelledby="milestones-h">
+    <header class="section__head">
+      <h2 id="milestones-h">Milestones</h2>
+      <p>What has happened since the proposal, newest first.</p>
+    </header>
+    <ol class="timeline" id="timeline"></ol>
+    <button type="button" class="button button--quiet" id="timeline-more" hidden></button>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <details class="method">
+      <summary>How the figures are worked out</summary>
+      <dl class="definitions" id="definitions"></dl>
+      <p>Pull request states, reviews and dates come from GitHub. Page counts come from the door map in the plan and from the page audits. The date at the top says when the figures were last refreshed. The figures behind this page are in <a href="data.json">data.json</a>.</p>
+    </details>
+    <p class="footer__line">Maintained by Emmanuel Ameh for the Ceph documentation. <a href="https://eameh-lf.github.io/ceph-docs-rebuild/">Read the plan</a> or <a href="https://docs.ceph.com/en/latest/">visit the documentation</a>.</p>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

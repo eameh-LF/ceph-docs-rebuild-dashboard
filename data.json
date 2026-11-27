@@ -1,0 +1,2624 @@
+{
+ "meta": {
+  "as_of": "2026-11-27T13:47:00Z",
+  "as_of_text": "27 November 2026, 13:47 UTC",
+  "today": "2026-11-27",
+  "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
+  "current_step": 2,
+  "steps_total": 4
+ },
+ "kpis": {
+  "overall": {
+   "label": "Plan deliverables done",
+   "value": 3,
+   "total": 29,
+   "pct": 10.3,
+   "definition": "Deliverables listed under the four steps of the plan that are done, out of all of them. A deliverable that is in review or in progress does not count as done."
+  },
+  "newshape": {
+   "label": "Pages in the new shape",
+   "value": 28,
+   "total": 616,
+   "pct": 4.5,
+   "definition": "Door map pages whose file on main carries the page type line in its header, out of all the pages the door map counts. New pages that the door map does not list are left out."
+  },
+  "checked": {
+   "label": "Pages checked",
+   "value": 131,
+   "total": 616,
+   "pct": 21.3,
+   "definition": "Door map pages whose facts have been checked against the Ceph source page by page, in an audit or while being rewritten, out of all the pages the door map counts. Checked does not always mean corrected: some corrections are still in review, and a few pages were left as they are after their check."
+  },
+  "merged": {
+   "label": "Pull requests merged",
+   "value": 44,
+   "total": 62,
+   "pct": 71.0,
+   "definition": "PRs I have opened on ceph/ceph since the proposal of 14 September 2026 that have merged, out of all I have opened since then. PRs closed without merging stay in the total."
+  },
+  "open": {
+   "label": "Open pull requests",
+   "value": 16,
+   "total": 62,
+   "pct": 25.8,
+   "definition": "PRs I have opened since 14 September 2026 that are still open, drafts and release branch copies included."
+  },
+  "withme": {
+   "label": "Next move mine",
+   "value": 7,
+   "total": 16,
+   "pct": 43.8,
+   "definition": "Open PRs whose next move is mine, such as a reply to a review comment or a draft to put up for review."
+  },
+  "waiting": {
+   "label": "With reviewers or waiting to merge",
+   "value": 9,
+   "total": 16,
+   "pct": 56.2,
+   "definition": "Open PRs waiting for a review, a merge or another PR to land first. Approved PRs on the release branches count here until they are merged."
+  },
+  "opfixes": {
+   "label": "Operate corrections merged",
+   "value": 27,
+   "total": 31,
+   "pct": 87.1,
+   "definition": "Corrections PRs for the Operate pages that have merged, out of all that were opened for those pages. A PR closed without merging stays in the total."
+  },
+  "blockfixes": {
+   "label": "Block corrections merged",
+   "value": 7,
+   "total": 9,
+   "pct": 77.8,
+   "definition": "Corrections PRs for the Block pages that have merged, out of all that were opened for those pages. Follow-ups that build on a correction are not counted."
+  },
+  "errors": {
+   "label": "Errors found on live pages",
+   "value": 680,
+   "total": 0,
+   "pct": null,
+   "definition": "Distinct errors that the page audits found on the live pages, with findings on the same line counted once. It is a lower bound, as a re-check adds only the errors that clearly do not repeat an earlier find."
+  },
+  "harmful": {
+   "label": "Harmful errors",
+   "value": 123,
+   "total": 607,
+   "pct": 20.3,
+   "definition": "Errors that give a reader who follows the page a command that fails or does damage, out of the errors found by the audits that graded harm. Errors from audits that did not grade harm are left out of the share."
+  },
+  "drafts": {
+   "label": "Drafts",
+   "value": 7,
+   "total": 16,
+   "pct": 43.8,
+   "definition": ""
+  }
+ },
+ "deltas": {
+  "merged_14d": 23,
+  "opened_14d": 15
+ },
+ "focus": [
+  "This week's priority is to land #74188, so that three of the four Block worked examples can go up for review.",
+  "I have asked whether the Squid copy of the stretch mode fix should still go in before Squid's planned end of life on 2 December.",
+  "After that come the two Deploy rewrites still in draft and the last 18 Operate pages to check."
+ ],
+ "dates": [
+  {
+   "date": "2026-12-02",
+   "label": "Squid's planned end of life",
+   "days": 5
+  },
+  {
+   "date": "2026-12-31",
+   "label": "End of the planned window for step 2",
+   "days": 34
+  },
+  {
+   "date": "2027-01-01",
+   "label": "Step 3 starts",
+   "days": 35
+  },
+  {
+   "date": "2027-04-01",
+   "label": "Step 4 starts",
+   "days": 125
+  }
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "name": "The new front door",
+   "window": "Sep to Oct 2026",
+   "start": "2026-09-14",
+   "end": "2026-10-31",
+   "status_text": "Mostly done",
+   "summary": "The landing page now offers seven ways in, and every existing link still works. Start Here is rebuilt and live, and Deploy is mostly in, with 14 of its 21 pages in the new shape. Five of the seven door pages, the troubleshooting hub and the five headings inside each service are still to do, and the build change for the index and the plain-text copies is on hold.",
+   "next": "Write the five remaining door pages and the troubleshooting hub. Check the two Deploy rewrites still in draft, #72729 and #72640, and put them up for review.",
+   "done": 3,
+   "in_review": 0,
+   "in_progress": 3,
+   "not_started": 3,
+   "total": 9,
+   "pct": 33,
+   "deliverables": [
+    {
+     "item": "Rewrite the landing page: seven clear ways in, instead of a feature list.",
+     "status": "done",
+     "prs": "#71882 (merged 29 September), #72564 (merged 13 October), #72430 (Umbrella copy, approved)"
+    },
+    {
+     "item": "Add seven door pages that point at the existing pages where they already sit. No files move.",
+     "status": "in progress",
+     "prs": "#71882 (Start Here, merged 29 September), #72230 (Deploy, merged 9 October)"
+    },
+    {
+     "item": "Group each service's pages under the same five headings.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Add one troubleshooting page linking the seven that exist today.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "One build change switches on the index and the plain-text copies.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Agree the page structure, and walk the map through with the docs team before anything moves.",
+     "status": "in progress",
+     "prs": "#71882 (merged 29 September)"
+    },
+    {
+     "item": "Door 1, Start Here, is rebuilt and live: 22 pages, counting the landing page and the Architecture index.",
+     "status": "done",
+     "prs": "#71882 (merged 29 September), #72214 (merged 6 October), #72430 (Umbrella copy, approved)"
+    },
+    {
+     "item": "Door 2, Deploy, is mostly in.",
+     "status": "in progress",
+     "prs": "#72230, #72231, #72232 and #72233 (merged 9 October), #72564 (merged 13 October), #72639 (merged 1 November), #72641 (merged 21 November), #72729 and #72640 (drafts)"
+    },
+    {
+     "item": "Outcome: docs.ceph.com opens on seven clear ways in, and every existing link still works.",
+     "status": "done",
+     "prs": "#71882 (merged 29 September)"
+    }
+   ]
+  },
+  {
+   "step": 2,
+   "name": "First service rebuilt: Block",
+   "window": "Nov to Dec 2026",
+   "start": "2026-11-01",
+   "end": "2026-12-31",
+   "status_text": "In progress: corrections nearly done",
+   "summary": "Mapping the 43 Block pages on 1 November found errors on the live pages, so corrections came first. 7 of the 9 corrections PRs have merged, the last on 27 November, and 2 are in review. Three of the four worked examples are ready, while the page splits, the troubleshooting page and the shared procedures have not started.",
+   "next": "Push the prepared change on #74188, which names Enterprise Linux 9 rather than 8.2 on the OS recommendations page, as a review comment asked. Once #74188 merges, three of the four worked examples go up for review, and the other 39 pages follow in the same shape.",
+   "done": 0,
+   "in_review": 1,
+   "in_progress": 1,
+   "not_started": 6,
+   "total": 8,
+   "pct": 0,
+   "deliverables": [
+    {
+     "item": "Mapping the Block pages on 1 November turned up errors on the live pages, so I put the corrections first.",
+     "status": "in review",
+     "prs": "#73369 and #73370 (merged 23 November), #74228, #74229, #74230 and #74231 (merged 26 November), #74310 (merged 27 November), #73368 and #74188 (in review), follow-ups #74400 (in review) and #74308 (draft)"
+    },
+    {
+     "item": "Four pages will be the worked examples for the rest: the Block door page, a concept page on exclusive locks, a reference page on the librbd settings, and a procedure page on the kernel module.",
+     "status": "in progress",
+     "prs": ""
+    },
+    {
+     "item": "Nine long pages become about thirty, one task each, in the new page structure.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Write the troubleshooting pages that are missing.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Everything else moves across with metadata added.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "iSCSI collapses into one retirement page pointing at NVMe-oF.",
+     "status": "not started",
+     "prs": "#74310 (deprecation warning on all 11 iSCSI pages, merged 27 November), #74400 (in review)"
+    },
+    {
+     "item": "Repeated procedures written once, and redirects for anything that splits.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Outcome: one complete section in the new form, beside the old, and a checklist others can follow.",
+     "status": "not started",
+     "prs": ""
+    }
+   ]
+  },
+  {
+   "step": 3,
+   "name": "The other services and Operate",
+   "window": "Jan to Mar 2027",
+   "start": "2027-01-01",
+   "end": "2027-03-31",
+   "status_text": "Started early: Operate corrections mostly merged",
+   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 27 of the 31 corrections PRs have merged. CephFS, RGW and the OSD management guide have not started.",
+   "next": "Settle whether the Squid copy of the stretch mode fix (#74301) still goes in before Squid's planned end of life on 2 December, and land #72866 and #72867. Then check the last 18 Operate pages, data placement first, and reshape the section.",
+   "done": 0,
+   "in_review": 1,
+   "in_progress": 0,
+   "not_started": 6,
+   "total": 7,
+   "pct": 0,
+   "deliverables": [
+    {
+     "item": "Operate: before reshaping it, I am correcting what is wrong first, a batch at a time, with every command checked against the source.",
+     "status": "in review",
+     "prs": "Merged between 18 October and 23 November: #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741, #72861, #72862, #72863, #72864, #72865, #72868, #72869, #72883, #72917, #72918, #73009, #73010, #73011, #73012, #73013, #73015, #73017, #73117. In review: #72866, #72867. Closed on 22 November: #73014, #73016. Stretch mode fixes for the release branches, approved 25 November: #74301, #74302, #74303. Drafts: #74304, #74305, #74307."
+    },
+    {
+     "item": "Check the remaining 18 Operate pages, then reshape the section.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Cluster operations and deployment, where the duplicated install and upgrade steps finally merge.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "CephFS first: its pages are already grouped this way.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Then RGW, which leads on reference generated from the code.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "The OSD management guide: the material exists today, scattered across the docs.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Outcome: the user-facing tree fully in the new shape.",
+     "status": "not started",
+     "prs": ""
+    }
+   ]
+  },
+  {
+   "step": 4,
+   "name": "Finish and lock it in",
+   "window": "Apr to Jun 2027",
+   "start": "2027-04-01",
+   "end": "2027-06-30",
+   "status_text": "Not started",
+   "summary": "Nothing has started, as planned. Two open PRs by another contributor touch the build: #74013 would make the Read the Docs build fail on new warnings, and #74010 adds a link check.",
+   "next": "Starts once the user-facing doors are in the new shape in step 3.",
+   "done": 0,
+   "in_review": 0,
+   "in_progress": 0,
+   "not_started": 5,
+   "total": 5,
+   "pct": 0,
+   "deliverables": [
+    {
+     "item": "Developer docs into one track, and the operator pages hiding there move out.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Old navigation retired on main. Release branches keep theirs until end of life.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Checks in the build for metadata, anchors and page shape.",
+     "status": "not started",
+     "prs": "#74013 and #74010 (related, by another contributor, open)"
+    },
+    {
+     "item": "Options and commands published as data, from the same source the pages use.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Outcome: a rebuilt docs.ceph.com, and checks that keep it that way.",
+     "status": "not started",
+     "prs": ""
+    }
+   ]
+  }
+ ],
+ "doors": [
+  {
+   "area": "Door 1 Start Here",
+   "name": "Start Here",
+   "pages": 13,
+   "checked": 13,
+   "reshaped": 13,
+   "checked_only": 0,
+   "remaining": 0,
+   "pct_checked": 100.0,
+   "pct_reshaped": 100.0,
+   "prs_merged": 2,
+   "prs_open": 1,
+   "status": "Done: rebuilt and live",
+   "next_step": "Nothing is left on main. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
+   "notes": "All 13 door map pages were rewritten in #71882 (merged 29 September) and fixed after a live check in #72214 (merged 6 October), with every command checked against the source. The two quick starts have not yet been run on a real host. The split of the hardware page into a principles page and four lookup pages is still open, as the community survey that was to test it is paused."
+  },
+  {
+   "area": "Door 2 Deploy",
+   "name": "Deploy",
+   "pages": 21,
+   "checked": 20,
+   "reshaped": 14,
+   "checked_only": 6,
+   "remaining": 1,
+   "pct_checked": 95.2,
+   "pct_reshaped": 66.7,
+   "prs_merged": 8,
+   "prs_open": 3,
+   "status": "Mostly in: 14 of 21 pages in the new shape",
+   "next_step": "Check the two cephadm rewrites still in draft and put them up for review: #72729 (deploying a new cluster) and #72640 (converting a cluster). The cephadm landing page follows, and the upgrade page comes last, after the open PRs that change the same lines.",
+   "notes": "20 of the 21 pages are checked against the source, all but the FreeBSD page, which its port maintainer rewrote after my check (#71899). Corrections are on main for 16 of the 20, and four are still to correct: converting a cluster (#72640), the cephadm landing page, Rook and Crimson. Rook stays as it is while tracker 79939 discusses removing the Rook module, and Crimson is reshaped only with its maintainers' agreement."
+  },
+  {
+   "area": "Door 3 Operate",
+   "name": "Operate",
+   "pages": 72,
+   "checked": 54,
+   "reshaped": 0,
+   "checked_only": 54,
+   "remaining": 18,
+   "pct_checked": 75.0,
+   "pct_reshaped": 0.0,
+   "prs_merged": 27,
+   "prs_open": 8,
+   "status": "Corrections mostly merged, 18 pages to check",
+   "next_step": "Land #72866 and #72867, the last two corrections PRs in review. Then check the last 18 pages, starting with the 15 data placement pages, and reshape the section.",
+   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 27 of the 31 corrections PRs have merged, and two were closed because their pages were deprecated or rewritten on main. The stretch mode fixes for the release branches are approved (#74301 to #74303), and I have asked whether the Squid copy should still go in, as backports now go to Umbrella and Tentacle only."
+  },
+  {
+   "area": "Door 4 Block",
+   "name": "Block (RBD)",
+   "pages": 43,
+   "checked": 43,
+   "reshaped": 0,
+   "checked_only": 43,
+   "remaining": 0,
+   "pct_checked": 100.0,
+   "pct_reshaped": 0.0,
+   "prs_merged": 7,
+   "prs_open": 4,
+   "status": "All checked, corrections nearly done",
+   "next_step": "Push the change prepared for the review comment on #74188: it names Enterprise Linux 9 rather than 8.2 on the OS recommendations page. Once #74188 merges, three of the four worked examples go up for review, and the other 39 pages follow in the same shape.",
+   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. 7 of the 9 corrections PRs have merged, and #73368 (the NVMe-oF pages) and #74188 are in review. The fourth worked example, the kernel module page, follows #74150, which changes the same page."
+  },
+  {
+   "area": "Door 4 File",
+   "name": "File (CephFS)",
+   "pages": 63,
+   "checked": 0,
+   "reshaped": 0,
+   "checked_only": 0,
+   "remaining": 63,
+   "pct_checked": 0.0,
+   "pct_reshaped": 0.0,
+   "prs_merged": 0,
+   "prs_open": 0,
+   "status": "Not started",
+   "next_step": "Starts in step 3 (Q1 2027 in the plan), CephFS first, as its index already groups its pages this way.",
+   "notes": "No page has been checked page by page or reshaped yet. Two spot fixes touched the FS volumes page (#72883, #73367). The door map counts the 57 CephFS pages plus 6 related pages from cephadm and the Manager."
+  },
+  {
+   "area": "Door 4 Object",
+   "name": "Object (RGW)",
+   "pages": 78,
+   "checked": 0,
+   "reshaped": 0,
+   "checked_only": 0,
+   "remaining": 78,
+   "pct_checked": 0.0,
+   "pct_reshaped": 0.0,
+   "prs_merged": 0,
+   "prs_open": 0,
+   "status": "Not started",
+   "next_step": "Follows CephFS in step 3.",
+   "notes": "No page has been checked page by page or reshaped yet. One spot fix touched the cephadm RGW service page (#72869). The door map counts the 76 RGW pages plus the cephadm and Manager RGW pages."
+  },
+  {
+   "area": "Door 4 Kubernetes",
+   "name": "Kubernetes (CSI)",
+   "pages": 6,
+   "checked": 0,
+   "reshaped": 0,
+   "checked_only": 0,
+   "remaining": 6,
+   "pct_checked": 0.0,
+   "pct_reshaped": 0.0,
+   "prs_merged": 0,
+   "prs_open": 0,
+   "status": "Not started",
+   "next_step": "These six pages get their page type with the other services in step 3, as the door map says they already have the proposed shape.",
+   "notes": "No page has been checked or reshaped since the proposal. The door map names these pages as the model for the services: a Learn page with a scope statement, then one Set up page per backend."
+  },
+  {
+   "area": "Door 5 Troubleshoot",
+   "name": "Troubleshoot",
+   "pages": 11,
+   "checked": 0,
+   "reshaped": 0,
+   "checked_only": 0,
+   "remaining": 11,
+   "pct_checked": 0.0,
+   "pct_reshaped": 0.0,
+   "prs_merged": 0,
+   "prs_open": 0,
+   "status": "Not started",
+   "next_step": "Write the door page and the troubleshooting hub, two step 1 items still to do.",
+   "notes": "No page has been checked page by page or reshaped yet. Spot fixes touched the health checks, cephadm troubleshooting and OSD troubleshooting pages (#72883, #72741, #72214). The Block re-check of 23 November lists 22 failures, each with its error text, for a Block troubleshooting page."
+  },
+  {
+   "area": "Door 6 Reference",
+   "name": "Reference",
+   "pages": 141,
+   "checked": 0,
+   "reshaped": 0,
+   "checked_only": 0,
+   "remaining": 141,
+   "pct_checked": 0.0,
+   "pct_reshaped": 0.0,
+   "prs_merged": 0,
+   "prs_open": 0,
+   "status": "Not started",
+   "next_step": "The door page comes in step 1, and options and commands are published as data in step 4.",
+   "notes": "No page has been checked page by page or reshaped yet. Spot fixes touched the glossary entries for cephadm and keyring (#71882), the ceph man page and the Manager CLI API page (#72883), and a link label on the Monitor configuration reference (#72564)."
+  },
+  {
+   "area": "Door 7 Develop",
+   "name": "Develop and contribute",
+   "pages": 168,
+   "checked": 1,
+   "reshaped": 1,
+   "checked_only": 0,
+   "remaining": 167,
+   "pct_checked": 0.6,
+   "pct_reshaped": 0.6,
+   "prs_merged": 0,
+   "prs_open": 0,
+   "status": "Not started, one page done with Start Here",
+   "next_step": "The door page comes in step 1, and the developer docs become one track in step 4.",
+   "notes": "Only one page is done: the community channels page, rewritten in #71882 and fixed in #72214. The Documenting Ceph page had a link fix in #72214."
+  }
+ ],
+ "pages": {
+  "total": 616,
+  "reshaped": 28,
+  "checked_only": 103,
+  "remaining": 485
+ },
+ "audits": [
+  {
+   "door": "Operate",
+   "errors": 490,
+   "harmful": 104,
+   "items": 4333
+  },
+  {
+   "door": "Block",
+   "errors": 117,
+   "harmful": 19,
+   "items": 757
+  },
+  {
+   "door": "Deploy",
+   "errors": 73,
+   "harmful": null,
+   "items": 316
+  }
+ ],
+ "fixes": [
+  {
+   "label": "Operate",
+   "merged": 27,
+   "total": 31
+  },
+  {
+   "label": "Block",
+   "merged": 7,
+   "total": 9
+  }
+ ],
+ "pipeline": [
+  {
+   "stage": "With me",
+   "count": 7
+  },
+  {
+   "stage": "In review",
+   "count": 4
+  },
+  {
+   "stage": "Waiting on another PR",
+   "count": 1
+  },
+  {
+   "stage": "Approved, awaiting merge",
+   "count": 4
+  },
+  {
+   "stage": "Draft",
+   "count": 0
+  }
+ ],
+ "prs": [
+  {
+   "number": 74400,
+   "title": "doc: use the shared iSCSI warning on the cephadm and dashboard pages",
+   "url": "https://github.com/ceph/ceph/pull/74400",
+   "door": "Block",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-11-27",
+   "merged": "",
+   "closed": "",
+   "days_open": 0,
+   "days_quiet": 0,
+   "summary": "Puts the shared iSCSI deprecation warning on the cephadm iSCSI Service page and the Dashboard's iSCSI section.",
+   "next": "Waiting for review.",
+   "depends_on": "",
+   "batch": "Block corrections: iSCSI pages"
+  },
+  {
+   "number": 74308,
+   "title": "doc/rbd: describe NVMe-oF auto-listeners",
+   "url": "https://github.com/ceph/ceph/pull/74308",
+   "door": "Block",
+   "state": "Draft",
+   "stage": "Waiting on another PR",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-25",
+   "merged": "",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": 2,
+   "summary": "Says on the NVMe-oF target configuration page that, from Tentacle 20.2.2, the gateways can create their own listeners.",
+   "next": "I will mark it ready for review once #73368 merges.",
+   "depends_on": "#73368",
+   "batch": "Review round follow-ups"
+  },
+  {
+   "number": 74307,
+   "title": "doc/mgr: add the message label to the ceph_health_detail sample",
+   "url": "https://github.com/ceph/ceph/pull/74307",
+   "door": "Operate",
+   "state": "Draft",
+   "stage": "With me",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-25",
+   "merged": "",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": 2,
+   "summary": "Adds the message label to the ceph_health_detail sample on the Prometheus module page and says which releases print it.",
+   "next": "I will mark it ready for review, and an Umbrella copy will follow once it merges.",
+   "depends_on": "",
+   "batch": "Review round follow-ups"
+  },
+  {
+   "number": 74306,
+   "title": "doc/cephadm: say to upgrade to the latest point release",
+   "url": "https://github.com/ceph/ceph/pull/74306",
+   "door": "Deploy",
+   "state": "Draft",
+   "stage": "With me",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-25",
+   "merged": "",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": 2,
+   "summary": "Adds a note to the cephadm upgrade page that says to upgrade to the latest point release and to read its release notes first.",
+   "next": "I will mark it ready for review.",
+   "depends_on": "",
+   "batch": "Review round follow-ups"
+  },
+  {
+   "number": 74305,
+   "title": "doc/rados: take the licence flag out of the TELEMETRY_CHANGED step",
+   "url": "https://github.com/ceph/ceph/pull/74305",
+   "door": "Operate",
+   "state": "Draft",
+   "stage": "With me",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-25",
+   "merged": "",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": 2,
+   "summary": "Takes the licence flag back out of the step that re-enables telemetry under TELEMETRY_CHANGED, so that accepting the licence stays an explicit step.",
+   "next": "I will mark it ready for review.",
+   "depends_on": "",
+   "batch": "Review round follow-ups"
+  },
+  {
+   "number": 74304,
+   "title": "doc/rados: correct a troubleshooting row on the Stretch Clusters page",
+   "url": "https://github.com/ceph/ceph/pull/74304",
+   "door": "Operate",
+   "state": "Draft",
+   "stage": "With me",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-25",
+   "merged": "",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": 2,
+   "summary": "Corrects one troubleshooting row on the Stretch Clusters page on main, which now says that empty buckets of the zone type count too.",
+   "next": "I will mark it ready for review.",
+   "depends_on": "",
+   "batch": "Operate corrections: stretch mode"
+  },
+  {
+   "number": 74303,
+   "title": "tentacle: doc/rados: correct the Stretch Clusters page",
+   "url": "https://github.com/ceph/ceph/pull/74303",
+   "door": "Operate",
+   "state": "Open",
+   "stage": "Approved, awaiting merge",
+   "review": "Approved",
+   "branch": "Tentacle",
+   "opened": "2026-11-25",
+   "merged": "",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": 2,
+   "summary": "Brings the Stretch Clusters corrections from #73016 to the Tentacle docs, as a direct fix on the Tentacle branch.",
+   "next": "Approved and waiting to be merged into the Tentacle branch.",
+   "depends_on": "",
+   "batch": "Operate corrections: stretch mode"
+  },
+  {
+   "number": 74302,
+   "title": "umbrella: doc/rados: correct the Stretch Clusters page",
+   "url": "https://github.com/ceph/ceph/pull/74302",
+   "door": "Operate",
+   "state": "Open",
+   "stage": "Approved, awaiting merge",
+   "review": "Approved",
+   "branch": "Umbrella",
+   "opened": "2026-11-25",
+   "merged": "",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": 2,
+   "summary": "Brings the Stretch Clusters corrections from #73016 to the Umbrella docs, as a direct fix on the Umbrella branch.",
+   "next": "Approved and waiting to be merged into the Umbrella branch.",
+   "depends_on": "",
+   "batch": "Operate corrections: stretch mode"
+  },
+  {
+   "number": 74301,
+   "title": "squid: doc/rados: correct the Stretch Clusters page",
+   "url": "https://github.com/ceph/ceph/pull/74301",
+   "door": "Operate",
+   "state": "Open",
+   "stage": "Approved, awaiting merge",
+   "review": "Approved",
+   "branch": "Squid",
+   "opened": "2026-11-25",
+   "merged": "",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": 2,
+   "summary": "Brings the Stretch Clusters corrections from #73016 to the Squid docs, as a direct fix on the Squid branch.",
+   "next": "Approved, and I have asked whether it should still go in before Squid's planned end of life on 2 December, as backports now go to Umbrella and Tentacle only.",
+   "depends_on": "",
+   "batch": "Operate corrections: stretch mode"
+  },
+  {
+   "number": 74188,
+   "title": "doc: fix small errors found while checking the block device pages",
+   "url": "https://github.com/ceph/ceph/pull/74188",
+   "door": "Block",
+   "state": "Open",
+   "stage": "With me",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-11-23",
+   "merged": "",
+   "closed": "",
+   "days_open": 4,
+   "days_quiet": 4,
+   "summary": "Fixes small errors on four pages, including the minimum RBD client kernel from Tentacle and two more reasons that rbd device map can fail.",
+   "next": "I will name Enterprise Linux 9 in place of 8.2 on the OS recommendations page, as the review suggests.",
+   "depends_on": "",
+   "batch": "Block corrections: small fixes"
+  },
+  {
+   "number": 73368,
+   "title": "doc/rbd: correct the NVMe-oF gateway pages",
+   "url": "https://github.com/ceph/ceph/pull/73368",
+   "door": "Block",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-11-02",
+   "merged": "",
+   "closed": "",
+   "days_open": 25,
+   "days_quiet": 4,
+   "summary": "Corrects the NVMe-oF gateway pages, including the deploy commands, the gateway group options and the current limits.",
+   "next": "Waiting for review of the latest version.",
+   "depends_on": "",
+   "batch": "Block corrections, round 1"
+  },
+  {
+   "number": 72867,
+   "title": "doc/mgr: correct the telemetry, crash and other module pages",
+   "url": "https://github.com/ceph/ceph/pull/72867",
+   "door": "Operate",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-10-20",
+   "merged": "",
+   "closed": "",
+   "days_open": 38,
+   "days_quiet": 4,
+   "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
+   "next": "In review, with open questions on the telemetry and progress pages to settle before approval.",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 72866,
+   "title": "doc/mgr: correct the secrets module page",
+   "url": "https://github.com/ceph/ceph/pull/72866",
+   "door": "Operate",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Earlier version approved",
+   "branch": "main",
+   "opened": "2026-10-20",
+   "merged": "",
+   "closed": "",
+   "days_open": 38,
+   "days_quiet": 4,
+   "summary": "Corrects the secrets module page to say that the module arrives in Vampire, is off by default and is not yet used by cephadm or Rook.",
+   "next": "An earlier version is approved, and the latest version is waiting for review.",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 72729,
+   "title": "doc/cephadm: rebuild the page on deploying a new cluster",
+   "url": "https://github.com/ceph/ceph/pull/72729",
+   "door": "Deploy",
+   "state": "Draft",
+   "stage": "With me",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "",
+   "closed": "",
+   "days_open": 43,
+   "days_quiet": 26,
+   "summary": "Rebuilds the page on deploying a new cluster as one procedure, from the requirements to a checked cluster.",
+   "next": "I will mark it ready for review, and #74254, which builds on it, is to merge after it.",
+   "depends_on": "",
+   "batch": "Deploy: cephadm pages"
+  },
+  {
+   "number": 72640,
+   "title": "doc/cephadm: rewrite the page on converting a cluster to cephadm",
+   "url": "https://github.com/ceph/ceph/pull/72640",
+   "door": "Deploy",
+   "state": "Draft",
+   "stage": "With me",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-13",
+   "merged": "",
+   "closed": "",
+   "days_open": 45,
+   "days_quiet": 26,
+   "summary": "Rewrites the page on converting an existing cluster to cephadm as one procedure, with checks and troubleshooting.",
+   "next": "The step for tracker 74405 was added on 1 November, so I will check it and mark the draft ready for review.",
+   "depends_on": "",
+   "batch": "Deploy: cephadm pages"
+  },
+  {
+   "number": 72430,
+   "title": "umbrella: doc: rebuild Start Here, the landing page and the Architecture index",
+   "url": "https://github.com/ceph/ceph/pull/72430",
+   "door": "Start Here",
+   "state": "Open",
+   "stage": "Approved, awaiting merge",
+   "review": "Approved",
+   "branch": "Umbrella",
+   "opened": "2026-10-06",
+   "merged": "",
+   "closed": "",
+   "days_open": 52,
+   "days_quiet": 40,
+   "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
+   "next": "Approved and waiting to be merged into the Umbrella branch.",
+   "depends_on": "",
+   "batch": "Start Here: rebuild"
+  },
+  {
+   "number": 74310,
+   "title": "doc/rbd: correct the iSCSI gateway pages",
+   "url": "https://github.com/ceph/ceph/pull/74310",
+   "door": "Block",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-25",
+   "merged": "2026-11-27",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": null,
+   "summary": "Corrected eight iSCSI gateway pages and opened all 11 with one shared warning that the gateway is deprecated (tracker 68631).",
+   "next": "#74400, now in review, adds the same warning to the cephadm iSCSI Service page and the Dashboard page.",
+   "depends_on": "",
+   "batch": "Block corrections: iSCSI pages"
+  },
+  {
+   "number": 74231,
+   "title": "doc/cephadm: correct the iSCSI Service page on credentials and TLS",
+   "url": "https://github.com/ceph/ceph/pull/74231",
+   "door": "Block",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-23",
+   "merged": "2026-11-26",
+   "closed": "",
+   "days_open": 3,
+   "days_quiet": null,
+   "summary": "Corrected the cephadm iSCSI Service page on the gateway API's default settings and how to change them.",
+   "next": "#74400, now in review, replaces the warning at the top of this page with the shared iSCSI warning.",
+   "depends_on": "",
+   "batch": "Block corrections, round 2"
+  },
+  {
+   "number": 74230,
+   "title": "doc/rbd: correct the Librbd (Python) page",
+   "url": "https://github.com/ceph/ceph/pull/74230",
+   "door": "Block",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-23",
+   "merged": "2026-11-26",
+   "closed": "",
+   "days_open": 3,
+   "days_quiet": null,
+   "summary": "Corrected the Librbd (Python) page, mostly its example, so that every version imports both modules and uses the same names.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Block corrections, round 2"
+  },
+  {
+   "number": 74229,
+   "title": "doc: correct the QEMU, libvirt, OpenStack, Windows and install pages",
+   "url": "https://github.com/ceph/ceph/pull/74229",
+   "door": "Block",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-23",
+   "merged": "2026-11-26",
+   "closed": "",
+   "days_open": 3,
+   "days_quiet": null,
+   "summary": "Corrected the block device pages on QEMU, libvirt, OpenStack and Windows, and the RBD check on the QEMU and libvirt install page.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Block corrections, round 2"
+  },
+  {
+   "number": 74228,
+   "title": "doc/rbd: add warnings and corrections to seven block device pages",
+   "url": "https://github.com/ceph/ceph/pull/74228",
+   "door": "Block",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-23",
+   "merged": "2026-11-26",
+   "closed": "",
+   "days_open": 3,
+   "days_quiet": null,
+   "summary": "Corrected seven block device pages, with new warnings before commands that overwrite or discard data, such as a snapshot rollback or a migration abort.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Block corrections, round 2"
+  },
+  {
+   "number": 73370,
+   "title": "doc/rbd: correct the QEMU, libvirt, OpenStack, CloudStack and Nomad pages",
+   "url": "https://github.com/ceph/ceph/pull/73370",
+   "door": "Block",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-02",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 21,
+   "days_quiet": null,
+   "summary": "Corrected the block device pages on QEMU, libvirt, OpenStack, CloudStack, Nomad and the Python API, and took out notes on very old releases.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Block corrections, round 1"
+  },
+  {
+   "number": 73369,
+   "title": "doc/rbd: correct the core block device pages",
+   "url": "https://github.com/ceph/ceph/pull/73369",
+   "door": "Block",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-02",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 21,
+   "days_quiet": null,
+   "summary": "Corrected ten core block device pages, including how disabling mirroring on a pool behaves and what rbd device map needs.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Block corrections, round 1"
+  },
+  {
+   "number": 73367,
+   "title": "doc: fix issues found on recently corrected pages",
+   "url": "https://github.com/ceph/ceph/pull/73367",
+   "door": "Deploy",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-11-02",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 21,
+   "days_quiet": null,
+   "summary": "Fixed three published pages after the 1 November merges: the upgrade order, the release end-of-life dates and a CephFS subvolume note.",
+   "next": "A review point on its upgrade examples is taken up in draft #74306.",
+   "depends_on": "",
+   "batch": "Live check follow-ups"
+  },
+  {
+   "number": 73117,
+   "title": "doc/mgr: list the Manager messenger throttle options",
+   "url": "https://github.com/ceph/ceph/pull/73117",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-26",
+   "merged": "2026-11-22",
+   "closed": "",
+   "days_open": 27,
+   "days_quiet": null,
+   "summary": "Added reference entries for eight Manager messenger throttle options to the Manager administration page.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 73017,
+   "title": "doc/rados: correct the client and OSD release flag pages",
+   "url": "https://github.com/ceph/ceph/pull/73017",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-23",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 31,
+   "days_quiet": null,
+   "summary": "Corrected the Minimum Compatible Client and Minimum OSD Release pages, which now quote the Monitors' refusal messages as they are printed.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: RADOS pages"
+  },
+  {
+   "number": 73016,
+   "title": "doc/rados: correct the stretch mode page",
+   "url": "https://github.com/ceph/ceph/pull/73016",
+   "door": "Operate",
+   "state": "Closed",
+   "stage": "Closed",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-23",
+   "merged": "",
+   "closed": "2026-11-22",
+   "days_open": 30,
+   "days_quiet": null,
+   "summary": "Proposed corrections to the Stretch Clusters page on main.",
+   "next": "Closed after #72643 rewrote the page on main, and its fixes went on in #74301 to #74304.",
+   "depends_on": "",
+   "batch": "Operate corrections: RADOS pages"
+  },
+  {
+   "number": 73015,
+   "title": "doc/rados: correct the user management page",
+   "url": "https://github.com/ceph/ceph/pull/73015",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-23",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 31,
+   "days_quiet": null,
+   "summary": "Corrected the User Management page, including its list of profiles and its repair steps, and restored two old section links (tracker 57011).",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: RADOS pages"
+  },
+  {
+   "number": 73014,
+   "title": "doc/rados: correct the cache tiering page",
+   "url": "https://github.com/ceph/ceph/pull/73014",
+   "door": "Operate",
+   "state": "Closed",
+   "stage": "Closed",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-23",
+   "merged": "",
+   "closed": "2026-11-22",
+   "days_open": 30,
+   "days_quiet": null,
+   "summary": "Proposed corrections to the cache tiering page, which is deprecated.",
+   "next": "Closed because cache tiering is deprecated, so its page is not worth correcting.",
+   "depends_on": "",
+   "batch": "Operate corrections: RADOS pages"
+  },
+  {
+   "number": 73013,
+   "title": "doc/rados: correct the cluster monitoring pages",
+   "url": "https://github.com/ceph/ceph/pull/73013",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-23",
+   "merged": "2026-11-01",
+   "closed": "",
+   "days_open": 9,
+   "days_quiet": null,
+   "summary": "Corrected the two cluster monitoring pages, including the sample outputs, the ceph df columns and the OSD and PG states.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: RADOS pages"
+  },
+  {
+   "number": 73012,
+   "title": "doc/rados: correct the OSD and device management pages",
+   "url": "https://github.com/ceph/ceph/pull/73012",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-23",
+   "merged": "2026-11-01",
+   "closed": "",
+   "days_open": 9,
+   "days_quiet": null,
+   "summary": "Corrected the Adding and Removing OSDs and Device Management pages, including what ceph osd purge removes.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: RADOS pages"
+  },
+  {
+   "number": 73011,
+   "title": "doc/rados: correct the Monitor and daemon operations pages",
+   "url": "https://github.com/ceph/ceph/pull/73011",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-23",
+   "merged": "2026-11-01",
+   "closed": "",
+   "days_open": 9,
+   "days_quiet": null,
+   "summary": "Corrected the pages on adding and removing Monitors, election strategies, operating a cluster and cluster operations, including the manual steps for adding a Monitor.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: RADOS pages"
+  },
+  {
+   "number": 73010,
+   "title": "doc/rados: correct the common settings and storage devices pages",
+   "url": "https://github.com/ceph/ceph/pull/73010",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-23",
+   "merged": "2026-11-22",
+   "closed": "",
+   "days_open": 30,
+   "days_quiet": null,
+   "summary": "Corrected the Common Settings and Storage Devices pages, including the Configuration sidebar and the Monitor settings.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: RADOS pages"
+  },
+  {
+   "number": 73009,
+   "title": "doc/rados: correct the configuration reference pages",
+   "url": "https://github.com/ceph/ceph/pull/73009",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-23",
+   "merged": "2026-11-21",
+   "closed": "",
+   "days_open": 29,
+   "days_quiet": null,
+   "summary": "Corrected the Configuring Ceph, Messenger v2, DNS lookup and Ceph Storage Cluster pages, with example DNS records that use port 3300.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: RADOS pages"
+  },
+  {
+   "number": 72918,
+   "title": "doc/cephadm: fix the monitoring, gateway, OAuth2 proxy and certificate pages",
+   "url": "https://github.com/ceph/ceph/pull/72918",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-21",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 33,
+   "days_quiet": null,
+   "summary": "Corrected more errors on the monitoring, management gateway, OAuth2 proxy and certificate pages, so that the monitoring setup steps now deploy ceph-exporter.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm follow-ups"
+  },
+  {
+   "number": 72917,
+   "title": "doc/cephadm: fix the OSD, host management and operations pages",
+   "url": "https://github.com/ceph/ceph/pull/72917",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-21",
+   "merged": "2026-11-22",
+   "closed": "",
+   "days_open": 32,
+   "days_quiet": null,
+   "summary": "Corrected more errors on the OSD service, host management and cephadm operations pages, including a size filter example that matched no real drive.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm follow-ups"
+  },
+  {
+   "number": 72883,
+   "title": "doc: correct Manager commands on four pages",
+   "url": "https://github.com/ceph/ceph/pull/72883",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-21",
+   "merged": "2026-11-01",
+   "closed": "",
+   "days_open": 11,
+   "days_quiet": null,
+   "summary": "Corrected Manager commands on four pages: health checks, CephFS volumes, the Manager CLI API page and the ceph man page.",
+   "next": "Draft #74305 takes back out the licence flag that this PR added to the TELEMETRY_CHANGED step.",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 72869,
+   "title": "doc: correct small errors on the live restore, service and OS pages",
+   "url": "https://github.com/ceph/ceph/pull/72869",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-20",
+   "merged": "2026-11-01",
+   "closed": "",
+   "days_open": 12,
+   "days_quiet": null,
+   "summary": "Corrected the Docker live restore page, the example networks on three cephadm service pages and four end-of-life dates on the OS recommendations page.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm follow-ups"
+  },
+  {
+   "number": 72868,
+   "title": "doc/hardware-monitoring: correct the hardware monitoring page",
+   "url": "https://github.com/ceph/ceph/pull/72868",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-20",
+   "merged": "2026-11-21",
+   "closed": "",
+   "days_open": 32,
+   "days_quiet": null,
+   "summary": "Corrected the Hardware Monitoring page on which networks and ports node-proxy and the Manager use.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 72865,
+   "title": "doc/mgr: correct the orchestrator CLI page",
+   "url": "https://github.com/ceph/ceph/pull/72865",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-20",
+   "merged": "2026-11-07",
+   "closed": "",
+   "days_open": 18,
+   "days_quiet": null,
+   "summary": "Corrected the Orchestrator CLI page, including the NFS and RGW command synopses and what the service actions do.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 72864,
+   "title": "doc/mgr: correct the Manager administration, localpool and hub pages",
+   "url": "https://github.com/ceph/ceph/pull/72864",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-20",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 34,
+   "days_quiet": null,
+   "summary": "Corrected the Manager administration, Local Pool module and Manager hub pages, including what ceph mgr fail does and which releases have the newer features.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 72863,
+   "title": "doc: correct the Prometheus module and monitoring overview pages",
+   "url": "https://github.com/ceph/ceph/pull/72863",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-20",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 34,
+   "days_quiet": null,
+   "summary": "Corrected the Prometheus module and Monitoring Overview pages, including example queries that use the metric names Ceph exports.",
+   "next": "One sample fix left over from it is in draft #74307.",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 72862,
+   "title": "doc/mgr: correct the Dashboard page, second half",
+   "url": "https://github.com/ceph/ceph/pull/72862",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-20",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 34,
+   "days_quiet": null,
+   "summary": "Corrected the second half of the Dashboard page and its three plug-in sections, and added a section on the dashboard's API documentation (tracker 24755).",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 72861,
+   "title": "doc/mgr: correct the Dashboard page, first half",
+   "url": "https://github.com/ceph/ceph/pull/72861",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-20",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 34,
+   "days_quiet": null,
+   "summary": "Corrected the first half of the Dashboard page, from the top down to User and Role Management.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: Manager pages"
+  },
+  {
+   "number": 72741,
+   "title": "doc: fix small errors found while checking the cephadm pages",
+   "url": "https://github.com/ceph/ceph/pull/72741",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "2026-10-23",
+   "closed": "",
+   "days_open": 8,
+   "days_quiet": null,
+   "summary": "Fixed small errors on three pages, including the Python version in the cephadm quick start and a link target on the Prometheus page that pointed at the wrong section.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm follow-ups"
+  },
+  {
+   "number": 72737,
+   "title": "doc/cephadm: correct the certificate, gateway and OAuth2 proxy pages",
+   "url": "https://github.com/ceph/ceph/pull/72737",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "2026-10-20",
+   "closed": "",
+   "days_open": 5,
+   "days_quiet": null,
+   "summary": "Corrected the certificate management, management gateway and OAuth2 proxy pages, including two example specifications that failed validation as printed.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm pages"
+  },
+  {
+   "number": 72736,
+   "title": "doc/cephadm: correct the monitoring and SNMP gateway pages",
+   "url": "https://github.com/ceph/ceph/pull/72736",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "2026-10-20",
+   "closed": "",
+   "days_open": 5,
+   "days_quiet": null,
+   "summary": "Corrected the cephadm monitoring services and SNMP gateway pages, including the service discovery examples and SNMP V3 examples that cephadm accepts.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm pages"
+  },
+  {
+   "number": 72735,
+   "title": "doc/cephadm: correct the service management and live restore pages",
+   "url": "https://github.com/ceph/ceph/pull/72735",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "2026-10-18",
+   "closed": "",
+   "days_open": 3,
+   "days_quiet": null,
+   "summary": "Corrected the service management, Manager, custom container and Docker live restore pages, including three specification examples that cephadm rejected as printed.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm pages"
+  },
+  {
+   "number": 72734,
+   "title": "doc/cephadm: correct the cephadm operations page",
+   "url": "https://github.com/ceph/ceph/pull/72734",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "2026-10-20",
+   "closed": "",
+   "days_open": 5,
+   "days_quiet": null,
+   "summary": "Corrected the cephadm operations page on daemon control, cluster shutdown, logs and health checks.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm pages"
+  },
+  {
+   "number": 72733,
+   "title": "doc/cephadm: correct the host management page",
+   "url": "https://github.com/ceph/ceph/pull/72733",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "2026-10-20",
+   "closed": "",
+   "days_open": 5,
+   "days_quiet": null,
+   "summary": "Corrected the cephadm host management page, including how host patterns match and the warnings before draining or removing a host.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm pages"
+  },
+  {
+   "number": 72732,
+   "title": "doc/cephadm: correct the version tracking page",
+   "url": "https://github.com/ceph/ceph/pull/72732",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "2026-11-23",
+   "closed": "",
+   "days_open": 39,
+   "days_quiet": null,
+   "summary": "Corrected the cephadm version tracking page, which now says that the feature is expected in an Umbrella update release.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm pages"
+  },
+  {
+   "number": 72731,
+   "title": "doc/cephadm: correct the OSD service page",
+   "url": "https://github.com/ceph/ceph/pull/72731",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "2026-10-20",
+   "closed": "",
+   "days_open": 5,
+   "days_quiet": null,
+   "summary": "Corrected the OSD service page, with sample outputs that match what the commands print and warnings before the commands that remove OSDs and zap devices.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm pages"
+  },
+  {
+   "number": 72730,
+   "title": "doc/cephadm: correct the Monitor service page",
+   "url": "https://github.com/ceph/ceph/pull/72730",
+   "door": "Operate",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-15",
+   "merged": "2026-11-21",
+   "closed": "",
+   "days_open": 37,
+   "days_quiet": null,
+   "summary": "Corrected the Monitor service page, mostly its Service Specification section, including a full example that cephadm now accepts.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: cephadm pages"
+  },
+  {
+   "number": 72641,
+   "title": "doc/cephadm: rewrite the client setup and compatibility pages",
+   "url": "https://github.com/ceph/ceph/pull/72641",
+   "door": "Deploy",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-13",
+   "merged": "2026-11-21",
+   "closed": "",
+   "days_open": 39,
+   "days_quiet": null,
+   "summary": "Rewrote the client setup page as a procedure, corrected the compatibility page and shortened the contents list on the cephadm landing page.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Deploy: cephadm pages"
+  },
+  {
+   "number": 72639,
+   "title": "doc/cephadm: correct errors on the install and upgrade pages",
+   "url": "https://github.com/ceph/ceph/pull/72639",
+   "door": "Deploy",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-13",
+   "merged": "2026-11-01",
+   "closed": "",
+   "days_open": 19,
+   "days_quiet": null,
+   "summary": "Corrected the cephadm install and upgrade pages, including the Python version that cephadm needs and the default container image (tracker 79783).",
+   "next": "Its fix to the default container image is open for Umbrella and Tentacle in #74147 and #74148.",
+   "depends_on": "",
+   "batch": "Deploy: cephadm pages"
+  },
+  {
+   "number": 72564,
+   "title": "doc/install: fix issues found after the install pages rebuild",
+   "url": "https://github.com/ceph/ceph/pull/72564",
+   "door": "Deploy",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-10-11",
+   "merged": "2026-10-13",
+   "closed": "",
+   "days_open": 2,
+   "days_quiet": null,
+   "summary": "Fixed what the published install pages showed after the rebuild, including old section links, the mirror wording and links to the Releases pages.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Deploy: install pages"
+  },
+  {
+   "number": 72233,
+   "title": "doc/install: rewrite the Windows install and configuration pages",
+   "url": "https://github.com/ceph/ceph/pull/72233",
+   "door": "Deploy",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-09-30",
+   "merged": "2026-10-09",
+   "closed": "",
+   "days_open": 9,
+   "days_quiet": null,
+   "summary": "Rewrote the Windows install and configuration pages as procedures, with checks and troubleshooting for the first failures.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Deploy: install pages"
+  },
+  {
+   "number": 72232,
+   "title": "doc/install: rewrite the manual deployment procedure",
+   "url": "https://github.com/ceph/ceph/pull/72232",
+   "door": "Deploy",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-09-30",
+   "merged": "2026-10-09",
+   "closed": "",
+   "days_open": 9,
+   "days_quiet": null,
+   "summary": "Rewrote the manual deployment page as one procedure, with a check after each daemon and fixes to steps that no longer worked.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Deploy: install pages"
+  },
+  {
+   "number": 72231,
+   "title": "doc/install: bring the mirror list up to date",
+   "url": "https://github.com/ceph/ceph/pull/72231",
+   "door": "Deploy",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-09-30",
+   "merged": "2026-10-09",
+   "closed": "",
+   "days_open": 9,
+   "days_quiet": null,
+   "summary": "Brought the mirror list up to date, with four mirrors taken off and the Canadian mirror added.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Deploy: install pages"
+  },
+  {
+   "number": 72230,
+   "title": "doc/install: rebuild the install hubs and the package pages",
+   "url": "https://github.com/ceph/ceph/pull/72230",
+   "door": "Deploy",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-09-30",
+   "merged": "2026-10-09",
+   "closed": "",
+   "days_open": 9,
+   "days_quiet": null,
+   "summary": "Rebuilt the Installing Ceph landing page, the manual install hub and the package, tarball and container image pages, and fixed package steps that no longer worked.",
+   "next": "",
+   "depends_on": "",
+   "batch": "Deploy: install pages"
+  },
+  {
+   "number": 72214,
+   "title": "doc/start: fix issues found after the Start Here rebuild",
+   "url": "https://github.com/ceph/ceph/pull/72214",
+   "door": "Start Here",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-09-29",
+   "merged": "2026-10-06",
+   "closed": "",
+   "days_open": 7,
+   "days_quiet": null,
+   "summary": "Fixed problems found on the live Start Here and Architecture pages, and pointed links from other pages at the new pages (tracker 79795).",
+   "next": "It goes to Umbrella in #72430, which is approved and waiting to be merged.",
+   "depends_on": "",
+   "batch": "Start Here: rebuild"
+  },
+  {
+   "number": 71882,
+   "title": "doc: rebuild Start Here, the landing page and the Architecture index",
+   "url": "https://github.com/ceph/ceph/pull/71882",
+   "door": "Start Here",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-09-18",
+   "merged": "2026-09-29",
+   "closed": "",
+   "days_open": 11,
+   "days_quiet": null,
+   "summary": "Rebuilt Start Here, the landing page and the Architecture index as 22 pages, so the landing page now offers seven ways in.",
+   "next": "Its Umbrella copy, #72430, is approved and waiting to be merged.",
+   "depends_on": "",
+   "batch": "Start Here: rebuild"
+  }
+ ],
+ "risks": [
+  {
+   "id": "r01",
+   "type": "Decision",
+   "title": "Squid stretch mode fix before end of life",
+   "detail": "#74301 carries the approved stretch mode corrections to the Squid docs, but other Squid backports were closed on 27 November because only Umbrella and Tentacle now take backports. Squid reaches its planned end of life on 2 December, and if #74301 has not merged by then, the Squid docs keep the uncorrected Stretch Clusters page.",
+   "impact": "High",
+   "owner": "Release team",
+   "next_step": "On 27 November I asked on #74301 whether it should still go in, and if not I will close it, as #74302 and #74303 carry the same fix to Umbrella and Tentacle.",
+   "prs": "#74301",
+   "since": "2026-11-25",
+   "due": "2026-12-02",
+   "days_open": 2,
+   "days_to_due": 5
+  },
+  {
+   "id": "r02",
+   "type": "Issue",
+   "title": "Block worked examples held by #74188",
+   "detail": "Three of the four Block worked examples are ready and go up for review once #74188 merges, and the other 39 Block pages will follow their shape. A review comment on #74188 asks to name Enterprise Linux 9 instead of 8.2 on the OS recommendations page.",
+   "impact": "High",
+   "owner": "Me",
+   "next_step": "I will push the prepared Enterprise Linux 9 change and reply in the review thread.",
+   "prs": "#74188",
+   "since": "2026-11-23",
+   "due": "",
+   "days_open": 4,
+   "days_to_due": null
+  },
+  {
+   "id": "r03",
+   "type": "Issue",
+   "title": "Two Deploy rewrites still in draft",
+   "detail": "Two rebuilt Deploy pages are still drafts: deploying a new cluster (#72729), and converting a cluster to cephadm (#72640), which gained the missing step for tracker 74405 on 1 November. Another contributor's #74254 is built on #72729 and asks to merge after it.",
+   "impact": "Medium",
+   "owner": "Me",
+   "next_step": "I will check the commits added to #72640 on 1 November, then put both drafts up for review.",
+   "prs": "#72729, #72640, #74254",
+   "since": "2026-11-01",
+   "due": "",
+   "days_open": 26,
+   "days_to_due": null
+  },
+  {
+   "id": "r04",
+   "type": "Dependency",
+   "title": "Release branch copies awaiting merge",
+   "detail": "#72430 brings the rebuilt Start Here door to the Umbrella docs, and #74302 and #74303 bring the stretch mode corrections to Umbrella and Tentacle. All three are approved and waiting to be merged, and the CPU note from #72075 can follow to Umbrella only after #72430.",
+   "impact": "Medium",
+   "owner": "Release team",
+   "next_step": "No change is needed from me, and I will ask for all three to be merged in a single note.",
+   "prs": "#72430, #74302, #74303",
+   "since": "2026-10-11",
+   "due": "",
+   "days_open": 47,
+   "days_to_due": null
+  },
+  {
+   "id": "r05",
+   "type": "Dependency",
+   "title": "Kernel module example waiting on #74150",
+   "detail": "The fourth Block worked example, a procedure page on the kernel module, reshapes a page that another contributor's #74150 also changes. #74150 is waiting for a first review, and the example starts once it merges.",
+   "impact": "Medium",
+   "owner": "Reviewers",
+   "next_step": "Once #74150 merges, I will reshape the kernel module page as the procedure example.",
+   "prs": "#74150",
+   "since": "2026-11-23",
+   "due": "",
+   "days_open": 4,
+   "days_to_due": null
+  },
+  {
+   "id": "r06",
+   "type": "Dependency",
+   "title": "NVMe-oF corrections in second review",
+   "detail": "#73368 corrects the five NVMe-oF gateway pages, and its latest version is waiting for review. #74308, on auto-listeners, is built on it and can merge only after it, and the reshape of the NVMe-oF pages waits for it too.",
+   "impact": "Medium",
+   "owner": "Reviewers",
+   "next_step": "Once #73368 merges, I will bring #74308 up to date with main and put it up for review.",
+   "prs": "#73368, #74308",
+   "since": "2026-11-23",
+   "due": "",
+   "days_open": 4,
+   "days_to_due": null
+  },
+  {
+   "id": "r07",
+   "type": "Dependency",
+   "title": "Last two Operate corrections in review",
+   "detail": "#72866 and #72867, which correct nine Manager module pages, are the last two Operate corrections PRs, and they hold the start of the Operate reshape. #72866 needs approval of its current version, and #72867 has questions open in review before approval.",
+   "impact": "Medium",
+   "owner": "Reviewers",
+   "next_step": "Once both are approved as they stand and merged, I will check the last 18 Operate pages, data placement first.",
+   "prs": "#72866, #72867",
+   "since": "2026-11-22",
+   "due": "",
+   "days_open": 5,
+   "days_to_due": null
+  },
+  {
+   "id": "r08",
+   "type": "Risk",
+   "title": "Clashes with other open Block changes",
+   "detail": "Other contributors have open PRs on the OpenStack, mirroring, live migration and man page index pages, and #74010 edits the Block door page that my worked example rewrites. Reshaping those pages while these PRs are open would cause clashes.",
+   "impact": "Low",
+   "owner": "Me",
+   "next_step": "I will reshape those four pages last, and fold the #74010 change into the door page example when I bring it up to date.",
+   "prs": "#74159, #74332, #74339, #71380, #40844, #74010",
+   "since": "2026-11-09",
+   "due": "",
+   "days_open": 18,
+   "days_to_due": null
+  },
+  {
+   "id": "r09",
+   "type": "Dependency",
+   "title": "Remaining Deploy pages tied to other work",
+   "detail": "Open PRs by other contributors change the cephadm upgrade page, and tracker 79939 discusses removing the Rook module. The Crimson page is reshaped only with its maintainers' agreement.",
+   "impact": "Low",
+   "owner": "Another contributor",
+   "next_step": "I will rewrite the upgrade page after those PRs land, and leave the Rook page as it is until tracker 79939 is settled.",
+   "prs": "#69334, #70314, #72111, #72420",
+   "since": "2026-10-13",
+   "due": "",
+   "days_open": 45,
+   "days_to_due": null
+  },
+  {
+   "id": "r10",
+   "type": "Decision",
+   "title": "Open Block shape decisions",
+   "detail": "The plan collapses the 11 iSCSI pages into one retirement page, but #74310 instead put a shared deprecation warning on each, and #74400, now in review, adds it to the cephadm and dashboard pages. Where the Nomad page lives, and who checks the Windows and NVMe-oF ESX pages, are also still to decide.",
+   "impact": "Low",
+   "owner": "Me",
+   "next_step": "I will settle these once the worked examples are up for review, as they affect only the later reshape.",
+   "prs": "#74310, #74400",
+   "since": "2026-11-23",
+   "due": "",
+   "days_open": 4,
+   "days_to_due": null
+  },
+  {
+   "id": "r11",
+   "type": "Decision",
+   "title": "Reuse of man page entries in prose pages",
+   "detail": "Move 2 of the proposal has prose pages pull command entries from the man pages, with #71609 as the first trial. I closed that trial on 22 November after review, so this part of the plan needs another approach.",
+   "impact": "Low",
+   "owner": "Me",
+   "next_step": "I will settle what replaces it, and shared include files like the new iSCSI warning are one option.",
+   "prs": "#71609",
+   "since": "2026-11-22",
+   "due": "",
+   "days_open": 5,
+   "days_to_due": null
+  },
+  {
+   "id": "r12",
+   "type": "Decision",
+   "title": "Two paused Step 1 items",
+   "detail": "The hardware page split into a principles page and four lookup pages was to be tested with a community survey, which is paused, and old links into the moved sections land at the top of the page until the split is settled. The build change that adds an index and a plain-text copy of each page is on hold.",
+   "impact": "Low",
+   "owner": "Me",
+   "next_step": "I will settle the hardware split with the docs team, with or without the survey, and decide whether the build change returns once more doors are in the new shape.",
+   "prs": "#71882",
+   "since": "2026-09-30",
+   "due": "",
+   "days_open": 58,
+   "days_to_due": null
+  }
+ ],
+ "milestones": [
+  {
+   "date": "2026-09-14",
+   "event": "Proposal for the rebuild presented to the team.",
+   "prs": ""
+  },
+  {
+   "date": "2026-09-18",
+   "event": "Door 1 (Start Here, the landing page and the Architecture index) opened for review.",
+   "prs": "#71882"
+  },
+  {
+   "date": "2026-09-27",
+   "event": "First review round on Door 1: 21 inline comments, all applied.",
+   "prs": "#71882"
+  },
+  {
+   "date": "2026-09-29",
+   "event": "Door 1 merged and went live, with a page header of just a one-line description and the page type, as settled in review. A follow-up opened the same night.",
+   "prs": "#71882, #72214"
+  },
+  {
+   "date": "2026-09-30",
+   "event": "The Door 2 install pages opened as four draft PRs.",
+   "prs": "#72230, #72231, #72232, #72233"
+  },
+  {
+   "date": "2026-10-03",
+   "event": "Agreed in review that Door 1 should also go to the Umbrella docs.",
+   "prs": "#71882"
+  },
+  {
+   "date": "2026-10-06",
+   "event": "The Door 1 follow-up merged, and the Umbrella copy of Door 1 opened.",
+   "prs": "#72214, #72430"
+  },
+  {
+   "date": "2026-10-09",
+   "event": "The four install PRs and the Umbrella copy of Door 1 were approved. The four install PRs merged the same day.",
+   "prs": "#72230, #72231, #72232, #72233, #72430"
+  },
+  {
+   "date": "2026-10-11",
+   "event": "The FreeBSD page was left to its port maintainer, whose own rewrite covered it (merged 15 October). The release check on the Umbrella copy was waived, and the install follow-up opened.",
+   "prs": "#71899, #72430, #72564"
+  },
+  {
+   "date": "2026-10-13",
+   "event": "The install follow-up merged, which finished the install half of Door 2. The cephadm half was mapped (8 pages) and opened as three PRs.",
+   "prs": "#72564, #72639, #72640, #72641"
+  },
+  {
+   "date": "2026-10-14",
+   "event": "Door 3 (Operate) mapped: all 72 pages, who looks after each one and what is already in flight. Decision: correct errors first, and split no page for now.",
+   "prs": ""
+  },
+  {
+   "date": "2026-10-15",
+   "event": "The rebuilt page on deploying a new cluster opened, with eight cephadm correction PRs for Operate and a small follow-up.",
+   "prs": "#72729, #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741"
+  },
+  {
+   "date": "2026-10-18",
+   "event": "The first review of the cephadm PRs, from 15 October, was answered. The first Operate correction merged, together with another contributor's note on CPU instruction sets for the hardware recommendations.",
+   "prs": "#72735, #72075, #72639, #72641, #72730, #72734"
+  },
+  {
+   "date": "2026-10-19",
+   "event": "Operate batch 2 mapped: 20 Manager and monitoring pages, with at least 150 distinct errors, at least 27 of them commands that fail or do harm.",
+   "prs": ""
+  },
+  {
+   "date": "2026-10-20",
+   "event": "Five cephadm corrections merged. Eight Manager correction PRs and one cephadm follow-up opened.",
+   "prs": "#72731, #72733, #72734, #72736, #72737, #72861, #72862, #72863, #72864, #72865, #72866, #72867, #72868, #72869"
+  },
+  {
+   "date": "2026-10-21",
+   "event": "Three more correction PRs opened: Manager commands on four pages, and two cephadm follow-ups.",
+   "prs": "#72883, #72917, #72918"
+  },
+  {
+   "date": "2026-10-22",
+   "event": "Operate batch 3 mapped: 19 RADOS cluster pages, with at least 201 distinct errors, at least 40 of them commands that fail or do harm. Thirteen PRs went up for review.",
+   "prs": "#72741, #72861, #72862, #72863, #72864, #72865, #72866, #72867, #72868, #72869, #72883, #72917, #72918"
+  },
+  {
+   "date": "2026-10-23",
+   "event": "A cephadm follow-up merged, and nine RADOS correction PRs opened.",
+   "prs": "#72741, #73009, #73010, #73011, #73012, #73013, #73014, #73015, #73016, #73017"
+  },
+  {
+   "date": "2026-10-26",
+   "event": "RADOS review round: the 25 review comments of 25 October on three RADOS PRs were answered. The Manager throttle options PR opened.",
+   "prs": "#73009, #73016, #73017, #73117"
+  },
+  {
+   "date": "2026-11-01",
+   "event": "Six correction PRs merged, and Block (Door 4) was mapped: 43 pages, with at least 108 distinct errors, 10 of them harmful. I also reviewed another contributor's rewrite of the stretch mode page, leaving 17 comments.",
+   "prs": "#73011, #72639, #72869, #73012, #73013, #72883, #72643"
+  },
+  {
+   "date": "2026-11-02",
+   "event": "Three Block correction PRs and one live-check follow-up opened as drafts. Decision: keep to the rollout order, so the sidebar does not switch to the seven doors early.",
+   "prs": "#73367, #73368, #73369, #73370"
+  },
+  {
+   "date": "2026-11-04",
+   "event": "The three Block correction PRs and the live-check follow-up went up for review.",
+   "prs": "#73367, #73368, #73369, #73370"
+  },
+  {
+   "date": "2026-11-05",
+   "event": "The component maintainers reviewed the NVMe-oF corrections, and the first fix went up the same day.",
+   "prs": "#73368"
+  },
+  {
+   "date": "2026-11-07",
+   "event": "The orchestrator page correction merged. Over 7 and 8 November, 19 more of my PRs were reviewed: five approved, with comments on the rest.",
+   "prs": "#72865, #72730, #72868, #72917, #73010, #73117"
+  },
+  {
+   "date": "2026-11-14",
+   "event": "Another contributor's rewrite of the stretch mode page merged. On main it already covered most of the fixes in #73016.",
+   "prs": "#72643, #73016"
+  },
+  {
+   "date": "2026-11-21",
+   "event": "Seven approved PRs merged around midnight UTC, between 21 and 22 November. The live check that followed was clean.",
+   "prs": "#73009, #72641, #72730, #72868, #72917, #73010, #73117"
+  },
+  {
+   "date": "2026-11-22",
+   "event": "Review round published: 14 PRs updated and 73 replies posted. The stretch mode and cache tiering corrections and the man page trial were closed, and decisions on the shape of the Block pages will be raised in the PRs themselves.",
+   "prs": "#73016, #73014, #71609"
+  },
+  {
+   "date": "2026-11-23",
+   "event": "Eleven approved PRs merged, among them the core block device and integrations corrections. A small Block fix PR opened, and another contributor's iSCSI deprecation note merged.",
+   "prs": "#72861, #72862, #72863, #72864, #72918, #73367, #73369, #73370, #73015, #72732, #73017, #74188, #74108"
+  },
+  {
+   "date": "2026-11-23",
+   "event": "Re-check of 39 Block pages: 18 harmful and 44 wrong statements still on the live pages. Three of the four worked examples are ready.",
+   "prs": ""
+  },
+  {
+   "date": "2026-11-24",
+   "event": "The second round of Block corrections went up for review.",
+   "prs": "#74228, #74229, #74230, #74231"
+  },
+  {
+   "date": "2026-11-25",
+   "event": "Nine follow-ups opened: the stretch mode fixes for Squid, Umbrella and Tentacle, approved the same day, and six on main, among them the iSCSI corrections.",
+   "prs": "#74301, #74302, #74303, #74304, #74305, #74306, #74307, #74308, #74310"
+  },
+  {
+   "date": "2026-11-26",
+   "event": "The second round of Block corrections merged, and the live pages checked clean. In review, a deprecation notice was requested at the top of every iSCSI page.",
+   "prs": "#74228, #74229, #74230, #74231"
+  },
+  {
+   "date": "2026-11-27",
+   "event": "The iSCSI corrections merged with one shared deprecation warning on all 11 iSCSI pages, and a follow-up opened for the cephadm and dashboard pages. As backports now go to Umbrella and Tentacle only, I asked on #74301 whether the Squid copy of the stretch mode fix should still go in before Squid's planned end of life on 2 December.",
+   "prs": "#74310, #74400, #74301"
+  }
+ ],
+ "weekly": [
+  {
+   "week": "2026-09-14",
+   "merged": 0,
+   "opened": 1,
+   "merged_total": 0
+  },
+  {
+   "week": "2026-09-21",
+   "merged": 0,
+   "opened": 0,
+   "merged_total": 0
+  },
+  {
+   "week": "2026-09-28",
+   "merged": 1,
+   "opened": 5,
+   "merged_total": 1
+  },
+  {
+   "week": "2026-10-05",
+   "merged": 5,
+   "opened": 2,
+   "merged_total": 6
+  },
+  {
+   "week": "2026-10-12",
+   "merged": 2,
+   "opened": 13,
+   "merged_total": 8
+  },
+  {
+   "week": "2026-10-19",
+   "merged": 6,
+   "opened": 21,
+   "merged_total": 14
+  },
+  {
+   "week": "2026-10-26",
+   "merged": 6,
+   "opened": 1,
+   "merged_total": 20
+  },
+  {
+   "week": "2026-11-02",
+   "merged": 1,
+   "opened": 4,
+   "merged_total": 21
+  },
+  {
+   "week": "2026-11-09",
+   "merged": 0,
+   "opened": 0,
+   "merged_total": 21
+  },
+  {
+   "week": "2026-11-16",
+   "merged": 7,
+   "opened": 0,
+   "merged_total": 28
+  },
+  {
+   "week": "2026-11-23",
+   "merged": 16,
+   "opened": 15,
+   "merged_total": 44
+  }
+ ],
+ "activity": [
+  {
+   "at": "2026-11-27 11:59",
+   "date": "2026-11-27",
+   "number": 74400,
+   "title": "doc: use the shared iSCSI warning on the cephadm and dashboard pages",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-27 10:27",
+   "date": "2026-11-27",
+   "number": 74310,
+   "title": "doc/rbd: correct the iSCSI gateway pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-26 18:15",
+   "date": "2026-11-26",
+   "number": 74230,
+   "title": "doc/rbd: correct the Librbd (Python) page",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-26 18:09",
+   "date": "2026-11-26",
+   "number": 74230,
+   "title": "doc/rbd: correct the Librbd (Python) page",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-26 18:05",
+   "date": "2026-11-26",
+   "number": 74310,
+   "title": "doc/rbd: correct the iSCSI gateway pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-26 10:11",
+   "date": "2026-11-26",
+   "number": 74231,
+   "title": "doc/cephadm: correct the iSCSI Service page on credentials and TLS",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-26 10:11",
+   "date": "2026-11-26",
+   "number": 74229,
+   "title": "doc: correct the QEMU, libvirt, OpenStack, Windows and install pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-26 10:11",
+   "date": "2026-11-26",
+   "number": 74228,
+   "title": "doc/rbd: add warnings and corrections to seven block device pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-25 20:28",
+   "date": "2026-11-25",
+   "number": 74303,
+   "title": "tentacle: doc/rados: correct the Stretch Clusters page",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-11-25 20:28",
+   "date": "2026-11-25",
+   "number": 74302,
+   "title": "umbrella: doc/rados: correct the Stretch Clusters page",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-11-25 20:20",
+   "date": "2026-11-25",
+   "number": 74301,
+   "title": "squid: doc/rados: correct the Stretch Clusters page",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-11-25 17:06",
+   "date": "2026-11-25",
+   "number": 74228,
+   "title": "doc/rbd: add warnings and corrections to seven block device pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-25 17:05",
+   "date": "2026-11-25",
+   "number": 74229,
+   "title": "doc: correct the QEMU, libvirt, OpenStack, Windows and install pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-25 17:04",
+   "date": "2026-11-25",
+   "number": 74230,
+   "title": "doc/rbd: correct the Librbd (Python) page",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-25 17:03",
+   "date": "2026-11-25",
+   "number": 74231,
+   "title": "doc/cephadm: correct the iSCSI Service page on credentials and TLS",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-25 16:38",
+   "date": "2026-11-25",
+   "number": 74301,
+   "title": "squid: doc/rados: correct the Stretch Clusters page",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-25 16:37",
+   "date": "2026-11-25",
+   "number": 74302,
+   "title": "umbrella: doc/rados: correct the Stretch Clusters page",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-25 16:35",
+   "date": "2026-11-25",
+   "number": 74303,
+   "title": "tentacle: doc/rados: correct the Stretch Clusters page",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-25 14:22",
+   "date": "2026-11-25",
+   "number": 74310,
+   "title": "doc/rbd: correct the iSCSI gateway pages",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-25 13:58",
+   "date": "2026-11-25",
+   "number": 74308,
+   "title": "doc/rbd: describe NVMe-oF auto-listeners",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-25 13:57",
+   "date": "2026-11-25",
+   "number": 74307,
+   "title": "doc/mgr: add the message label to the ceph_health_detail sample",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-25 13:57",
+   "date": "2026-11-25",
+   "number": 74306,
+   "title": "doc/cephadm: say to upgrade to the latest point release",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-25 13:57",
+   "date": "2026-11-25",
+   "number": 74305,
+   "title": "doc/rados: take the licence flag out of the TELEMETRY_CHANGED step",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-25 13:57",
+   "date": "2026-11-25",
+   "number": 74304,
+   "title": "doc/rados: correct a troubleshooting row on the Stretch Clusters page",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-25 13:57",
+   "date": "2026-11-25",
+   "number": 74303,
+   "title": "tentacle: doc/rados: correct the Stretch Clusters page",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-25 13:56",
+   "date": "2026-11-25",
+   "number": 74302,
+   "title": "umbrella: doc/rados: correct the Stretch Clusters page",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-25 13:56",
+   "date": "2026-11-25",
+   "number": 74301,
+   "title": "squid: doc/rados: correct the Stretch Clusters page",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-23 23:49",
+   "date": "2026-11-23",
+   "number": 74231,
+   "title": "doc/cephadm: correct the iSCSI Service page on credentials and TLS",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-23 23:49",
+   "date": "2026-11-23",
+   "number": 74230,
+   "title": "doc/rbd: correct the Librbd (Python) page",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-23 23:49",
+   "date": "2026-11-23",
+   "number": 74229,
+   "title": "doc: correct the QEMU, libvirt, OpenStack, Windows and install pages",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-23 23:49",
+   "date": "2026-11-23",
+   "number": 74228,
+   "title": "doc/rbd: add warnings and corrections to seven block device pages",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-23 15:58",
+   "date": "2026-11-23",
+   "number": 74188,
+   "title": "doc: fix small errors found while checking the block device pages",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-11-23 11:33",
+   "date": "2026-11-23",
+   "number": 73370,
+   "title": "doc/rbd: correct the QEMU, libvirt, OpenStack, CloudStack and Nomad pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:33",
+   "date": "2026-11-23",
+   "number": 73369,
+   "title": "doc/rbd: correct the core block device pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:33",
+   "date": "2026-11-23",
+   "number": 73367,
+   "title": "doc: fix issues found on recently corrected pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:33",
+   "date": "2026-11-23",
+   "number": 73017,
+   "title": "doc/rados: correct the client and OSD release flag pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:33",
+   "date": "2026-11-23",
+   "number": 73015,
+   "title": "doc/rados: correct the user management page",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:33",
+   "date": "2026-11-23",
+   "number": 72918,
+   "title": "doc/cephadm: fix the monitoring, gateway, OAuth2 proxy and certificate pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:33",
+   "date": "2026-11-23",
+   "number": 72732,
+   "title": "doc/cephadm: correct the version tracking page",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:32",
+   "date": "2026-11-23",
+   "number": 72864,
+   "title": "doc/mgr: correct the Manager administration, localpool and hub pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:32",
+   "date": "2026-11-23",
+   "number": 72863,
+   "title": "doc: correct the Prometheus module and monitoring overview pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:32",
+   "date": "2026-11-23",
+   "number": 72862,
+   "title": "doc/mgr: correct the Dashboard page, second half",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:32",
+   "date": "2026-11-23",
+   "number": 72861,
+   "title": "doc/mgr: correct the Dashboard page, first half",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-23 11:21",
+   "date": "2026-11-23",
+   "number": 74188,
+   "title": "doc: fix small errors found while checking the block device pages",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-11-23 03:16",
+   "date": "2026-11-23",
+   "number": 72732,
+   "title": "doc/cephadm: correct the version tracking page",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 03:15",
+   "date": "2026-11-23",
+   "number": 73367,
+   "title": "doc: fix issues found on recently corrected pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 03:13",
+   "date": "2026-11-23",
+   "number": 73017,
+   "title": "doc/rados: correct the client and OSD release flag pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 01:48",
+   "date": "2026-11-23",
+   "number": 73370,
+   "title": "doc/rbd: correct the QEMU, libvirt, OpenStack, CloudStack and Nomad pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 01:48",
+   "date": "2026-11-23",
+   "number": 73369,
+   "title": "doc/rbd: correct the core block device pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 01:47",
+   "date": "2026-11-23",
+   "number": 73015,
+   "title": "doc/rados: correct the user management page",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 01:47",
+   "date": "2026-11-23",
+   "number": 72918,
+   "title": "doc/cephadm: fix the monitoring, gateway, OAuth2 proxy and certificate pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 01:46",
+   "date": "2026-11-23",
+   "number": 72867,
+   "title": "doc/mgr: correct the telemetry, crash and other module pages",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-11-23 01:44",
+   "date": "2026-11-23",
+   "number": 72864,
+   "title": "doc/mgr: correct the Manager administration, localpool and hub pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 01:44",
+   "date": "2026-11-23",
+   "number": 72863,
+   "title": "doc: correct the Prometheus module and monitoring overview pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 01:42",
+   "date": "2026-11-23",
+   "number": 72862,
+   "title": "doc/mgr: correct the Dashboard page, second half",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-23 01:42",
+   "date": "2026-11-23",
+   "number": 72861,
+   "title": "doc/mgr: correct the Dashboard page, first half",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-22 23:42",
+   "date": "2026-11-22",
+   "number": 73014,
+   "title": "doc/rados: correct the cache tiering page",
+   "event": "Closed"
+  },
+  {
+   "at": "2026-11-22 23:41",
+   "date": "2026-11-22",
+   "number": 73016,
+   "title": "doc/rados: correct the stretch mode page",
+   "event": "Closed"
+  },
+  {
+   "at": "2026-11-22 00:00",
+   "date": "2026-11-22",
+   "number": 73117,
+   "title": "doc/mgr: list the Manager messenger throttle options",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-22 00:00",
+   "date": "2026-11-22",
+   "number": 73010,
+   "title": "doc/rados: correct the common settings and storage devices pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-22 00:00",
+   "date": "2026-11-22",
+   "number": 72917,
+   "title": "doc/cephadm: fix the OSD, host management and operations pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-21 23:59",
+   "date": "2026-11-21",
+   "number": 73009,
+   "title": "doc/rados: correct the configuration reference pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-21 23:59",
+   "date": "2026-11-21",
+   "number": 72868,
+   "title": "doc/hardware-monitoring: correct the hardware monitoring page",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-21 23:59",
+   "date": "2026-11-21",
+   "number": 72730,
+   "title": "doc/cephadm: correct the Monitor service page",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-21 23:59",
+   "date": "2026-11-21",
+   "number": 72641,
+   "title": "doc/cephadm: rewrite the client setup and compatibility pages",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-11-19 21:26",
+   "date": "2026-11-19",
+   "number": 73009,
+   "title": "doc/rados: correct the configuration reference pages",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-17 03:24",
+   "date": "2026-11-17",
+   "number": 72867,
+   "title": "doc/mgr: correct the telemetry, crash and other module pages",
+   "event": "Review comment"
+  }
+ ]
+}
