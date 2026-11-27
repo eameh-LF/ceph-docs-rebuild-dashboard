@@ -48,7 +48,7 @@
 
   const nf = new Intl.NumberFormat('en-GB');
   const fmtN = (n) => (n === null || n === undefined || n === '' ? '' : nf.format(n));
-  const fmtP = (p) => (p === null || p === undefined || p === '' ? '' : String(Math.round(p * 10) / 10));
+  const fmtP = (p) => (p === null || p === undefined || p === '' ? '' : String(Math.round(p)));
   const toDate = (iso) => new Date(String(iso).slice(0, 10) + 'T00:00:00Z');
   const fmtD = (iso) => { if (!iso) return ''; const d = toDate(iso); return `${d.getUTCDate()} ${MON[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
   const fmtDM = (iso) => { if (!iso) return ''; const d = toDate(iso); return `${d.getUTCDate()} ${MON[d.getUTCMonth()]}`; };
@@ -131,13 +131,16 @@
     const side = $('#hero-side');
     if (!st) { side.replaceChildren(); return; }
     const next = d.dates[0];
+    const len = Math.round((toDate(st.end) - toDate(st.start)) / 86400000) + 1;
+    const left = Math.max(0, daysTo(st.end));
+    const used = Math.max(0, Math.min(100, ((len - left - 1) / len) * 100));
     side.replaceChildren(
       h('div', { class: 'hero__label' }, 'Current step'),
       h('div', { class: 'hero__step' }, `Step ${st.step} of ${d.meta.steps_total}`),
       h('div', { class: 'hero__name' }, st.name),
       h('div', { class: 'hero__window' }, [st.window, st.status_text].filter(Boolean).join('. ')),
-      meter(st.pct, C('--ceph-red')),
-      h('div', { class: 'hero__count' }, `${st.done} of ${st.total} deliverables done` + (st.in_review ? `, ${st.in_review} in review` : '') + (st.in_progress ? `, ${st.in_progress} in progress` : '')),
+      h('div', { class: 'hero__track' }, statusBar(st, true), h('i', { class: 'hero__today', style: `left:${used}%` })),
+      h('div', { class: 'hero__count' }, `${st.done} of ${st.total} deliverables done` + (st.in_review ? `, ${st.in_review} in review` : '') + (st.in_progress ? `, ${st.in_progress} in progress` : '') + `. ${left} days left. The red mark is today.`),
       next ? h('div', { class: 'hero__next' }, 'Next date: ', h('strong', null, next.label), `, ${fmtDM(next.date)} (${days(daysTo(next.date))})`) : null);
   }
 
@@ -161,7 +164,7 @@
     const k = d.kpis;
     const tiles = [];
     const tile = (o) => {
-      const el = h('div', { class: 'kpi', style: `--accent:${o.accent}`, tabindex: o.tip ? 0 : null },
+      const el = h('div', { class: 'kpi', style: `--accent:${o.accent}` },
         h('div', { class: 'kpi__label' }, o.label),
         h('div', { class: 'kpi__value' }, o.value, o.unit ? h('small', null, o.unit) : null),
         h('div', { class: 'kpi__sub' }, o.sub, o.delta ? h('span', { class: 'kpi__delta' }, o.delta) : null),
@@ -169,14 +172,14 @@
       if (o.tip) withTip(el, o.tip);
       tiles.push(el);
     };
-    tile({ label: k.overall.label, value: fmtP(k.overall.pct), unit: '%', accent: C('--royal'),
-      sub: `${fmtN(k.overall.value)} of ${fmtN(k.overall.total)} deliverables`, viz: meter(k.overall.pct, C('--royal')), tip: k.overall.definition });
-    tile({ label: k.newshape.label, value: fmtP(k.newshape.pct), unit: '%', accent: C('--royal'),
-      sub: `${fmtN(k.newshape.value)} of ${fmtN(k.newshape.total)} pages`, viz: meter(k.newshape.pct, C('--royal')), tip: k.newshape.definition });
-    tile({ label: k.checked.label, value: fmtP(k.checked.pct), unit: '%', accent: C('--blue'),
-      sub: `${fmtN(k.checked.value)} of ${fmtN(k.checked.total)} pages`, viz: meter(k.checked.pct, C('--blue')), tip: k.checked.definition });
-    tile({ label: k.merged.label, value: fmtP(k.merged.pct), unit: '%', accent: C('--green'),
-      sub: `${fmtN(k.merged.value)} of ${fmtN(k.merged.total)} opened`, delta: d.deltas.merged_14d ? `+${d.deltas.merged_14d} in 14 days` : null,
+    tile({ label: k.overall.label, value: fmtN(k.overall.value), unit: ` of ${fmtN(k.overall.total)}`, accent: C('--royal'),
+      sub: `${fmtP(k.overall.pct)}% of the plan`, viz: meter(k.overall.pct, C('--royal')), tip: k.overall.definition });
+    tile({ label: k.checked.label, value: fmtN(k.checked.value), unit: ` of ${fmtN(k.checked.total)}`, accent: C('--blue'),
+      sub: `${fmtP(k.checked.pct)}% of the door map`, viz: meter(k.checked.pct, C('--blue')), tip: k.checked.definition });
+    tile({ label: k.newshape.label, value: fmtN(k.newshape.value), unit: ` of ${fmtN(k.newshape.total)}`, accent: C('--royal'),
+      sub: `${fmtP(k.newshape.pct)}% of the door map`, viz: meter(k.newshape.pct, C('--royal')), tip: k.newshape.definition });
+    tile({ label: k.merged.label, value: fmtN(k.merged.value), accent: C('--green'),
+      sub: `of ${fmtN(k.merged.total)} opened`, delta: d.deltas.merged_14d ? `+${d.deltas.merged_14d} in 14 days` : null,
       viz: sparkline(d.weekly.map((w) => w.merged_total)), tip: k.merged.definition });
     const pipe = d.pipeline.filter((p) => p.count);
     const total = pipe.reduce((a, p) => a + p.count, 0) || 1;
@@ -184,8 +187,8 @@
       sub: `${fmtN(k.withme.value)} with me, ${fmtN(k.waiting.value)} in review or waiting`,
       viz: h('div', { class: 'stackbar', role: 'presentation' }, pipe.map((p) => h('span', { style: `width:${(p.count / total) * 100}%;background:${stageColor(p.stage)}` }))),
       tip: k.open.definition });
-    tile({ label: 'Errors found', value: fmtN(k.errors.value), accent: C('--red'),
-      sub: `at least, ${fmtN(k.harmful.value)} of them harmful`, viz: meter(k.harmful.pct, C('--red')), tip: k.errors.definition });
+    tile({ label: 'Errors found', value: fmtN(k.errors.value) + '+', accent: C('--red'),
+      sub: `${fmtN(k.harmful.value)} of them harmful`, tip: k.errors.definition });
     $('#kpis').replaceChildren(...tiles);
   }
 
@@ -198,19 +201,25 @@
       h('div', null, h('div', { class: 'what' }, p.title), p.next ? h('div', { class: 'next' }, rich(p.next)) : null),
       h('span', { class: 'quiet' }, p.days_quiet ? `quiet ${p.days_quiet} days` : 'active today'))));
     if (!mine.length) $('#actions').append(h('li', null, h('span'), h('span', { class: 'muted' }, 'Nothing waits on me just now.'), h('span')));
+    const review = d.prs.filter((p) => p.stage === 'In review').sort((a, b) => b.number - a.number);
+    $('#review-list').replaceChildren(...review.map((p) => h('li', null,
+      h('a', { class: 'pr', href: p.url }, '#' + p.number),
+      h('div', null, h('div', { class: 'what' }, p.title), p.summary ? h('div', { class: 'next' }, rich(p.summary)) : null),
+      h('span'))));
+    if (!review.length) $('#review-list').append(h('li', null, h('span'), h('span', { class: 'muted' }, 'Nothing is waiting for review just now.'), h('span')));
   }
 
   /* Roadmap */
   function drawGantt(el, W, d) {
     const steps = d.steps;
-    const today = toDate(d.meta.today);
+    const today = toDate(new Date().toISOString());
     const narrow = W < 640;
     const labelW = narrow ? 0 : Math.min(270, Math.max(180, W * 0.25));
     const rowH = narrow ? 60 : 46;
     const top = 28;
     const bottom = 26;
     const x0 = labelW + 6;
-    const x1 = W - 40;
+    const x1 = W - 96;
     const start = toDate('2026-09-01');
     const end = toDate('2027-07-01');
     const x = (dt) => x0 + ((dt - start) / (end - start)) * (x1 - x0);
@@ -227,13 +236,14 @@
     const T = x(today);
     svg.append(s('line', { x1: T, x2: T, y1: top - 8, y2: H - bottom + 4, stroke: C('--ceph-red'), 'stroke-width': 2, 'stroke-dasharray': '4 3' }));
     const anchor = T > W - 100 ? 'end' : 'start';
-    svg.append(s('text', { x: anchor === 'end' ? T - 4 : T + 4, y: H - 6, fill: C('--ceph-red'), 'font-weight': 600, 'text-anchor': anchor }, 'Today, ' + fmtDM(d.meta.today)));
+    svg.append(s('text', { x: anchor === 'end' ? T - 4 : T + 4, y: H - 6, fill: C('--red'), 'font-weight': 600, 'text-anchor': anchor }, 'Today, ' + fmtDM(today.toISOString())));
+    el.setAttribute('aria-label', 'Plan timeline. ' + steps.map((st) => `Step ${st.step}, ${st.name}, ${st.window}: ${st.done} of ${st.total} deliverables done.`).join(' '));
     steps.forEach((st, i) => {
       const barH = narrow ? 20 : 24;
       const y = top + i * rowH + (narrow ? 24 : (rowH - barH) / 2);
       const xs = x(toDate(st.start));
       const xe = x(new Date(+toDate(st.end) + 86400000));
-      const g = s('g', { tabindex: 0, role: 'button', 'aria-label': `Step ${st.step}, ${st.name}: ${st.done} of ${st.total} deliverables done. Show its deliverables.`, style: 'cursor:pointer' });
+      const g = s('g', { style: 'cursor:pointer' });
       if (narrow) {
         g.append(s('text', { x: 0, y: y - 7, fill: C('--ink'), 'font-weight': 600, 'font-size': 13 }, clip(`Step ${st.step}. ${st.name}`, W - 10, 13)));
       } else {
@@ -242,24 +252,26 @@
       }
       g.append(s('rect', { x: xs, y, width: Math.max(2, xe - xs), height: barH, rx: 6, fill: C('--blue-100'), stroke: C('--blue-200') }));
       const doneW = ((xe - xs) * (st.pct || 0)) / 100;
+      const busy = (st.in_review || 0) + (st.in_progress || 0);
+      if (busy) g.append(s('rect', { x: xs, y, width: doneW + ((xe - xs) * busy) / st.total, height: barH, rx: 6, fill: C('--blue') }));
       if (doneW > 0) g.append(s('rect', { x: xs, y, width: doneW, height: barH, rx: 6, fill: C('--royal') }));
-      g.append(s('text', { x: xe + 6, y: y + barH / 2 + 4, fill: C('--ink-2'), 'font-weight': 600 }, `${st.pct}%`));
+      const ended = toDate(st.end) < today && st.done < st.total;
+      g.append(s('text', { x: xe + 6, y: y + barH / 2 + 4, fill: ended ? C('--amber') : C('--ink-2'), 'font-weight': 600 }, `${st.done} of ${st.total} done` + (busy ? `, ${busy} under way` : '') + (ended ? ', window ended' : '')));
       withTip(g, `Step ${st.step}, ${st.name} (${st.window}): ${st.done} of ${st.total} deliverables done` +
         (st.in_review ? `, ${st.in_review} in review` : '') + (st.in_progress ? `, ${st.in_progress} in progress` : '') + '.');
       const open = () => { const det = document.getElementById('step-' + st.step); if (det) { det.open = true; det.scrollIntoView({ block: 'start' }); } };
       g.addEventListener('click', open);
-      g.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); } });
       svg.append(g);
     });
     el.append(svg);
   }
-  function ring(pct) {
-    const r = 18;
-    const c = 2 * Math.PI * r;
-    const svg = s('svg', { viewBox: '0 0 44 44', class: 'step__ring', 'aria-hidden': 'true' });
-    svg.append(s('circle', { cx: 22, cy: 22, r, fill: 'none', stroke: C('--line-soft'), 'stroke-width': 5 }));
-    if (pct > 0) svg.append(s('circle', { cx: 22, cy: 22, r, fill: 'none', stroke: C('--royal'), 'stroke-width': 5, 'stroke-dasharray': `${(c * pct) / 100} ${c}`, transform: 'rotate(-90 22 22)', 'stroke-linecap': 'round' }));
-    return svg;
+  // One bar per step: done, then under way (in review or in progress), then not started.
+  function statusBar(st, dark) {
+    const w = (n) => `${(n / Math.max(1, st.total)) * 100}%`;
+    const busy = (st.in_review || 0) + (st.in_progress || 0);
+    return h('div', { class: 'stackbar', role: 'presentation' },
+      st.done ? h('span', { style: `width:${w(st.done)};background:${dark ? '#fff' : C('--royal')}` }) : null,
+      busy ? h('span', { style: `width:${w(busy)};background:${C('--blue')}` }) : null);
   }
   function renderSteps(d) {
     $('#steps').replaceChildren(...d.steps.map((st) => {
@@ -271,7 +283,7 @@
       det.append(h('summary', null,
         h('span', { class: 'step__num' }, st.step),
         h('span', null, h('div', { class: 'step__name' }, st.name), h('div', { class: 'step__meta' }, [st.window, st.status_text].filter(Boolean).join(' · '))),
-        h('span', { class: 'step__right' }, h('span', { class: 'step__count' }, counts.join(', ')), ring(st.pct))));
+        h('span', { class: 'step__right' }, h('span', { class: 'step__count' }, counts.join(', ')), h('span', { class: 'step__bar' }, statusBar(st)))));
       det.append(h('div', { class: 'step__body' },
         st.summary ? h('p', null, rich(st.summary)) : null,
         st.next ? h('p', null, h('span', { class: 'label' }, 'Next: '), rich(st.next)) : null,
@@ -290,7 +302,7 @@
       for (let i = 0; i < door.pages; i++) cells.append(h('i', { class: i < door.reshaped ? 'r' : i < door.reshaped + door.checked_only ? 'c' : null }));
       const text = `${door.name}: ${door.pages} pages, ${door.checked} checked against the source, ${door.reshaped} in the new shape.`;
       const meta = `${fmtN(door.pages)} pages, ${fmtP(door.pct_checked)}% checked` + (door.reshaped ? `, ${fmtP(door.pct_reshaped)}% new shape` : '');
-      const row = h('div', { class: 'waffle__row', tabindex: 0, role: 'img', 'aria-label': text },
+      const row = h('div', { class: 'waffle__row', role: 'img', 'aria-label': text },
         h('div', null, h('div', { class: 'waffle__name' }, door.name), h('div', { class: 'waffle__meta' }, meta)),
         cells);
       return withTip(row, text);
@@ -305,11 +317,11 @@
     d.doors.forEach((door) => {
       const prDoor = door.area.replace(/^Door \d /, '');
       const hasPrs = door.prs_merged + door.prs_open > 0;
-      const tr = h('tr', { class: 'row', tabindex: 0, 'aria-expanded': 'false' },
-        h('td', { class: 'strong' }, door.name),
+      const tr = h('tr', { class: 'row' },
+        h('td', { class: 'strong' }, h('button', { type: 'button', class: 'rowbtn', 'aria-expanded': 'false' }, door.name)),
         h('td', { class: 'num' }, fmtN(door.pages)),
-        h('td', null, cellbar(door.pct_checked, door.checked, C('--blue'))),
-        h('td', null, cellbar(door.pct_reshaped, door.reshaped, C('--royal'))),
+        h('td', { class: 'num' }, fmtN(door.checked)),
+        h('td', { class: 'num' }, fmtN(door.reshaped)),
         h('td', { class: 'num' }, fmtN(door.prs_merged)),
         h('td', { class: 'num' }, fmtN(door.prs_open)),
         h('td', { class: 'wide' }, door.status));
@@ -317,9 +329,8 @@
         door.next_step ? h('p', null, h('strong', null, 'Next: '), rich(door.next_step)) : null,
         door.notes ? h('p', null, rich(door.notes)) : null,
         hasPrs ? h('button', { type: 'button', class: 'button' }, `Show the ${door.name} pull requests`) : null)));
-      const toggle = () => { det.hidden = !det.hidden; tr.setAttribute('aria-expanded', String(!det.hidden)); };
+      const toggle = () => { det.hidden = !det.hidden; tr.classList.toggle('is-open', !det.hidden); tr.querySelector('.rowbtn').setAttribute('aria-expanded', String(!det.hidden)); };
       tr.addEventListener('click', toggle);
-      tr.addEventListener('keydown', (e) => { if (e.target === tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(); } });
       const b = det.querySelector('button');
       if (b) b.addEventListener('click', () => { Object.assign(R, { state: '', door: prDoor, stage: '', q: '' }); syncFilters(); renderRegister(); document.getElementById('register').scrollIntoView({ block: 'start' }); });
       tb.append(tr, det);
@@ -329,33 +340,29 @@
   /* Delivery */
   function drawThroughput(el, W, d) {
     const data = d.weekly.map((w) => ({ week: w.week, merged: w.merged, opened: w.opened, total: w.merged_total }));
+    el.setAttribute('aria-label', 'Pull requests opened and merged each week. ' + data.map((x) => `Week of ${fmtD(x.week)}: ${x.opened} opened, ${x.merged} merged.`).join(' '));
     const H = 250;
-    const m = { t: 14, r: 42, b: 28, l: 36 };
+    const m = { t: 14, r: 12, b: 28, l: 36 };
     const n = data.length;
     const band = (W - m.l - m.r) / n;
-    const left = niceMax(Math.max(...data.map((x) => x.merged)), 4);
-    const right = niceMax(Math.max(...data.map((x) => x.total)), 4);
+    const left = niceMax(Math.max(...data.map((x) => Math.max(x.merged, x.opened))), 4);
     const yL = (v) => H - m.b - (v / left.max) * (H - m.t - m.b);
-    const yR = (v) => H - m.b - (v / right.max) * (H - m.t - m.b);
     const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H });
     for (let v = 0; v <= left.max; v += left.step) {
       svg.append(s('line', { x1: m.l, x2: W - m.r, y1: yL(v), y2: yL(v), stroke: C('--line-soft') }));
       svg.append(s('text', { x: m.l - 8, y: yL(v) + 4, 'text-anchor': 'end' }, String(v)));
     }
-    for (let v = 0; v <= right.max; v += right.step) svg.append(s('text', { x: W - m.r + 8, y: yR(v) + 4 }, String(v)));
     const every = Math.max(1, Math.ceil(n / Math.max(2, Math.floor((W - m.l - m.r) / 66))));
     data.forEach((x, i) => {
       const bx = m.l + i * band;
-      const bw = Math.max(2, band * 0.62);
-      svg.append(s('rect', { x: bx + (band - bw) / 2, y: yL(x.merged), width: bw, height: H - m.b - yL(x.merged), rx: 3, fill: C('--royal') }));
+      const bw = Math.max(2, band * 0.34);
+      svg.append(s('rect', { x: bx + band / 2 - bw - 1, y: yL(x.opened), width: bw, height: H - m.b - yL(x.opened), rx: 2, fill: C('--blue') }));
+      svg.append(s('rect', { x: bx + band / 2 + 1, y: yL(x.merged), width: bw, height: H - m.b - yL(x.merged), rx: 2, fill: C('--royal') }));
       if (i % every === 0) svg.append(s('text', { x: bx + band / 2, y: H - 8, 'text-anchor': 'middle' }, fmtDM(x.week)));
     });
     svg.append(s('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: C('--line') }));
-    const pts = data.map((x, i) => [m.l + i * band + band / 2, yR(x.total)]);
-    svg.append(s('path', { d: pts.map((p, i) => `${i ? 'L' : 'M'}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join(''), fill: 'none', stroke: C('--ceph-red'), 'stroke-width': 2.5 }));
-    pts.forEach((p) => svg.append(s('circle', { cx: p[0], cy: p[1], r: 3.5, fill: '#fff', stroke: C('--ceph-red'), 'stroke-width': 2 })));
     data.forEach((x, i) => {
-      const hit = s('rect', { x: m.l + i * band, y: m.t, width: band, height: H - m.t - m.b, fill: 'transparent', tabindex: 0 });
+      const hit = s('rect', { x: m.l + i * band, y: m.t, width: band, height: H - m.t - m.b, fill: 'transparent' });
       withTip(hit, `Week of ${fmtD(x.week)}: ${x.merged} merged, ${x.opened} opened, ${x.total} merged in all.`);
       svg.append(hit);
     });
@@ -369,26 +376,17 @@
     const bar = h('div', { class: 'pipeline__bar', role: 'img', 'aria-label': open.map((p) => `${p.stage}: ${p.count}`).join(', ') },
       open.map((p) => withTip(h('span', { style: `width:${(p.count / Math.max(1, total)) * 100}%;background:${stageColor(p.stage)}` }), `${p.stage}: ${p.count}`)));
     const list = h('ul', { class: 'pipeline__list' }, open.map((p) => h('li', null, h('span', { class: 'swatch', style: `background:${stageColor(p.stage)}` }), h('span', null, p.stage), h('b', null, fmtN(p.count)))));
-    $('#pipeline').replaceChildren(bar, list, h('p', { class: 'pipeline__note' }, `${fmtN(total)} open. ${fmtN(merged)} merged and ${fmtN(closed)} closed since 14 September 2026.`));
+    const approvals = d.activity.filter((a) => a.event === 'Approved').length;
+    $('#pipeline').replaceChildren(bar, list, h('p', { class: 'pipeline__note' }, `${fmtN(total)} open. ${fmtN(merged)} merged and ${fmtN(closed)} closed since 14 September 2026. ${fmtN(approvals)} approvals in the last 14 days.`));
     $('#fixes').replaceChildren(...d.fixes.map((f) => {
       const pct = f.total ? (f.merged / f.total) * 100 : 0;
       return h('div', { class: 'fix' }, h('div', { class: 'fix__head' }, h('span', null, f.label), h('b', null, `${f.merged} of ${f.total}`)), meter(pct, C('--green')));
     }));
   }
-  function renderRecent(d) {
-    const count = (ev) => d.activity.filter((a) => a.event === ev).length;
-    const stats = [['Merged', 'pull requests merged'], ['Approved', 'approvals'], ['Opened', 'pull requests opened']];
-    const merged = d.activity.filter((a) => a.event === 'Merged');
-    $('#recent').replaceChildren(
-      h('div', { class: 'recent__stats' }, stats.map(([ev, label]) => h('div', { class: 'recent__stat' }, h('b', null, fmtN(count(ev))), h('span', null, label)))),
-      merged.length ? h('p', { class: 'recent__title' }, 'Merged in the last 14 days, newest first') : null,
-      merged.length ? h('ol', { class: 'recent__list' }, merged.map((a) => h('li', null, h('time', { datetime: a.date }, fmtDM(a.date)),
-        h('a', { href: PR_URL + a.number }, '#' + a.number), h('span', { class: 't', title: a.title }, a.title)))) : h('p', { class: 'muted' }, 'Nothing merged in the last 14 days.'));
-  }
-
   /* Accuracy */
   function drawErrors(el, W, d) {
     const rows = d.audits;
+    el.setAttribute('aria-label', 'Errors found by door. ' + rows.map((r) => `${r.door}: ${r.errors} errors, ` + (r.harmful === null ? 'not graded for harm.' : `${r.harmful} harmful.`)).join(' '));
     const narrow = W < 560;
     const labelW = narrow ? 0 : 86;
     const valueW = narrow ? 0 : 180;
@@ -410,7 +408,7 @@
       else svg.append(s('text', { x: 0, y: y + barH / 2 + 4, fill: C('--ink'), 'font-weight': 600 }, r.door));
       const total = (r.errors / max) * bw;
       const harm = r.harmful === null ? 0 : (r.harmful / max) * bw;
-      const g = s('g', { tabindex: 0 });
+      const g = s('g');
       g.append(s('rect', { x: labelW, y, width: total, height: barH, rx: 4, fill: r.harmful === null ? 'url(#hatch)' : C('--blue-200'), stroke: r.harmful === null ? C('--blue-200') : null }));
       if (harm) g.append(s('rect', { x: labelW, y, width: harm, height: barH, rx: 4, fill: C('--red') }));
       withTip(g, `${r.door}: ${value}. ${fmtN(r.items)} statements, commands and examples checked.`);
@@ -438,8 +436,8 @@
       if (r.since) dates.push(h('div', null, `Since ${fmtD(r.since)}`));
       const unnamed = (String(r.prs || '').match(/#\d{5}/g) || []).some((n) => !String(r.detail).includes(n) && !String(r.title).includes(n));
       return h('tr', null,
-        h('td', null, h('span', { class: 'risk-type' }, r.type), h('span', { class: 'risk-title' }, r.title), h('div', { class: 'risk-detail' }, rich(r.detail)),
-          unnamed ? h('div', { class: 'risk-detail' }, 'See ', rich(r.prs), '.') : null),
+        h('td', null, h('span', { class: 'risk-type' }, r.type), h('span', { class: 'risk-title' }, r.title),
+          h('details', { class: 'risk-detail' }, h('summary', null, 'Details'), rich(r.detail), unnamed ? [' See ', rich(r.prs), '.'] : null)),
         h('td', null, chip(r.impact, String(r.impact).toLowerCase())),
         h('td', null, r.owner),
         h('td', null, rich(r.next_step)),
@@ -491,9 +489,9 @@
     tb.replaceChildren();
     rows.forEach((p) => {
       const active = p.state === 'Open' || p.state === 'Draft';
-      const tr = h('tr', { class: 'row', tabindex: 0, 'aria-expanded': 'false', id: 'pr-' + p.number },
+      const tr = h('tr', { class: 'row', id: 'pr-' + p.number },
         h('td', { class: 'num' }, h('a', { href: p.url }, String(p.number))),
-        h('td', { class: 'title-cell' }, p.title),
+        h('td', { class: 'title-cell' }, h('button', { type: 'button', class: 'rowbtn', 'aria-expanded': 'false' }, p.title)),
         h('td', null, p.door),
         h('td', null, chip(p.stage, STAGE_CLASS[p.stage] || 'plain')),
         h('td', null, p.branch),
@@ -512,9 +510,8 @@
       const det = h('tr', { class: 'detail', hidden: true }, h('td', { colspan: 8 },
         h('dl', { class: 'detail-grid' }, facts.map((f) => [h('dt', null, f[0]), h('dd', null, rich(f[1]))]),
           h('dt', null, 'On GitHub'), h('dd', null, h('a', { href: p.url }, `ceph/ceph#${p.number}`)))));
-      const toggle = () => { det.hidden = !det.hidden; tr.setAttribute('aria-expanded', String(!det.hidden)); };
+      const toggle = () => { det.hidden = !det.hidden; tr.classList.toggle('is-open', !det.hidden); tr.querySelector('.rowbtn').setAttribute('aria-expanded', String(!det.hidden)); };
       tr.addEventListener('click', (e) => { if (!e.target.closest('a')) toggle(); });
-      tr.addEventListener('keydown', (e) => { if (e.target === tr && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); toggle(); } });
       tb.append(tr, det);
     });
     if (!rows.length) tb.append(h('tr', null, h('td', { colspan: 8, class: 'muted' }, 'No pull request matches these filters.')));
@@ -577,7 +574,6 @@
     renderDoors(d);
     responsive($('#throughput'), (el, w) => drawThroughput(el, w, d));
     renderPipeline(d);
-    renderRecent(d);
     responsive($('#errors'), (el, w) => drawErrors(el, w, d));
     renderAccuracyStats(d);
     renderRisks(d);
