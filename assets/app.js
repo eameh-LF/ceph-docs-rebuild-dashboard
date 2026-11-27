@@ -53,7 +53,9 @@
   const fmtD = (iso) => { if (!iso) return ''; const d = toDate(iso); return `${d.getUTCDate()} ${MON[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
   const fmtDM = (iso) => { if (!iso) return ''; const d = toDate(iso); return `${d.getUTCDate()} ${MON[d.getUTCMonth()]}`; };
   const fmtLong = (iso) => { if (!iso) return ''; const d = toDate(iso); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
-  const days = (n) => (n === 0 ? 'today' : n === 1 ? 'tomorrow' : n > 0 ? `in ${n} days` : `${-n} days ago`);
+  const days = (n) => (n === 0 ? 'today' : n === 1 ? 'tomorrow' : n === -1 ? 'yesterday' : n > 0 ? `in ${n} days` : `${-n} days ago`);
+  // Days from the reader's today to a date, so that "in 5 days" stays right between refreshes.
+  const daysTo = (iso) => { const now = new Date(); return Math.round((toDate(iso) - Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())) / 86400000); };
   const chip = (label, cls) => h('span', { class: 'chip chip--' + cls }, label);
 
   /* Tooltip shared by the charts */
@@ -136,7 +138,7 @@
       h('div', { class: 'hero__window' }, [st.window, st.status_text].filter(Boolean).join('. ')),
       meter(st.pct, C('--ceph-red')),
       h('div', { class: 'hero__count' }, `${st.done} of ${st.total} deliverables done` + (st.in_review ? `, ${st.in_review} in review` : '') + (st.in_progress ? `, ${st.in_progress} in progress` : '')),
-      next ? h('div', { class: 'hero__next' }, 'Next date: ', h('strong', null, next.label), `, ${fmtDM(next.date)} (${days(next.days)})`) : null);
+      next ? h('div', { class: 'hero__next' }, 'Next date: ', h('strong', null, next.label), `, ${fmtDM(next.date)} (${days(daysTo(next.date))})`) : null);
   }
 
   /* Headline figures */
@@ -189,7 +191,7 @@
 
   function renderOverview(d) {
     $('#focus').replaceChildren(...d.focus.map((f) => h('li', null, rich(f))));
-    $('#dates').replaceChildren(...d.dates.map((x) => h('li', null, h('time', { datetime: x.date }, fmtD(x.date)), h('span', null, x.label), h('span', { class: 'days' }, days(x.days)))));
+    $('#dates').replaceChildren(...d.dates.map((x) => h('li', null, h('time', { datetime: x.date }, fmtD(x.date)), h('span', null, x.label), h('span', { class: 'days' }, days(daysTo(x.date))))));
     const mine = d.prs.filter((p) => p.stage === 'With me').sort((a, b) => (b.days_quiet || 0) - (a.days_quiet || 0) || b.number - a.number);
     $('#actions').replaceChildren(...mine.map((p) => h('li', null,
       h('a', { class: 'pr', href: p.url }, '#' + p.number),
@@ -432,7 +434,7 @@
     const tb = $('#risks-table tbody');
     tb.replaceChildren(...d.risks.map((r) => {
       const dates = [];
-      if (r.due) dates.push(h('div', { class: 'due' }, `Due ${fmtD(r.due)}` + (r.days_to_due !== null ? ` (${days(r.days_to_due)})` : '')));
+      if (r.due) dates.push(h('div', { class: 'due' }, `Due ${fmtD(r.due)} (${days(daysTo(r.due))})`));
       if (r.since) dates.push(h('div', null, `Since ${fmtD(r.since)}`));
       const unnamed = (String(r.prs || '').match(/#\d{5}/g) || []).some((n) => !String(r.detail).includes(n) && !String(r.title).includes(n));
       return h('tr', null,
