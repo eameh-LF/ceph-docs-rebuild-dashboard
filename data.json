@@ -1,8 +1,8 @@
 {
  "meta": {
-  "as_of": "2026-11-27T19:06:00Z",
-  "as_of_text": "27 November 2026, 19:06 UTC",
-  "today": "2026-11-27",
+  "as_of": "2026-11-28T01:04:00Z",
+  "as_of_text": "28 November 2026, 01:04 UTC",
+  "today": "2026-11-28",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 2,
   "steps_total": 4
@@ -45,17 +45,17 @@
   },
   "withme": {
    "label": "Next move mine",
-   "value": 10,
+   "value": 11,
    "total": 16,
-   "pct": 62.5,
+   "pct": 68.8,
    "definition": "Open PRs whose next move is mine, such as a reply to a review comment, a draft to put up for review or an approved PR to merge."
   },
   "waiting": {
    "label": "With reviewers or waiting to merge",
-   "value": 6,
+   "value": 5,
    "total": 16,
-   "pct": 37.5,
-   "definition": "Open PRs waiting for a review, a merge or another PR to land first. Approved PRs on the release branches count here until they are merged."
+   "pct": 31.2,
+   "definition": "Open PRs waiting for a review, a merge or another PR to land first. Approved PRs on the release branches count here until they are merged, and so does an approved PR on main while a second approval I asked for is still to come."
   },
   "opfixes": {
    "label": "Operate corrections merged",
@@ -98,7 +98,7 @@
   "opened_14d": 15
  },
  "focus": [
-  "This week's priority is to land #74188, approved on 27 November, so that three of the four Block worked examples can go up for review. #73368 and #74400 were approved the same day.",
+  "This week's priority is to land #74188, approved on 27 November, so that three of the four Block worked examples can go up for review. #73368 and #74400 were approved the same day, as were the last two Operate corrections, #72866 and #72867.",
   "Review confirmed on 27 November that the Squid copy of the stretch mode fix (#74301) can still go in. It needs to merge before Squid's planned end of life on 2 December.",
   "After that come the two Deploy rewrites still in draft and the last 18 Operate pages to check."
  ],
@@ -106,22 +106,22 @@
   {
    "date": "2026-12-02",
    "label": "Squid's planned end of life",
-   "days": 5
+   "days": 4
   },
   {
    "date": "2026-12-31",
    "label": "End of the planned window for step 2",
-   "days": 34
+   "days": 33
   },
   {
    "date": "2027-01-01",
    "label": "Step 3 starts",
-   "days": 35
+   "days": 34
   },
   {
    "date": "2027-04-01",
    "label": "Step 4 starts",
-   "days": 125
+   "days": 124
   }
  ],
  "steps": [
@@ -253,8 +253,8 @@
    "start": "2027-01-01",
    "end": "2027-03-31",
    "status_text": "Started early: Operate corrections mostly merged",
-   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 27 of the 31 corrections PRs have merged. CephFS, RGW and the OSD management guide have not started.",
-   "next": "Ask for the Squid copy of the stretch mode fix (#74301) to be merged before Squid's planned end of life on 2 December, as review confirmed on 27 November that Squid can still take it. Land #72866 and #72867. Then check the last 18 Operate pages, data placement first, and reshape the section.",
+   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 27 of the 31 corrections PRs have merged. The last two still open were approved on 27 November. CephFS, RGW and the OSD management guide have not started.",
+   "next": "Ask for the Squid copy of the stretch mode fix (#74301) to be merged before Squid's planned end of life on 2 December, as review confirmed on 27 November that Squid can still take it. Answer the one review suggestion on #72867, and land it and #72866, both approved on 27 November. Then check the last 18 Operate pages, data placement first, and reshape the section.",
    "done": 0,
    "in_review": 1,
    "in_progress": 0,
@@ -265,7 +265,7 @@
     {
      "item": "Operate: before reshaping it, I am correcting what is wrong first, a batch at a time, with every command checked against the source.",
      "status": "in review",
-     "prs": "Merged between 18 October and 23 November: #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741, #72861, #72862, #72863, #72864, #72865, #72868, #72869, #72883, #72917, #72918, #73009, #73010, #73011, #73012, #73013, #73015, #73017, #73117. In review: #72866, #72867. Closed on 22 November: #73014, #73016. Stretch mode fixes for the release branches, approved 25 November: #74301, #74302, #74303. Drafts: #74304, #74305, #74307."
+     "prs": "Merged between 18 October and 23 November: #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741, #72861, #72862, #72863, #72864, #72865, #72868, #72869, #72883, #72917, #72918, #73009, #73010, #73011, #73012, #73013, #73015, #73017, #73117. Approved on 27 November: #72866, #72867. Closed on 22 November: #73014, #73016. Stretch mode fixes for the release branches, approved 25 November: #74301, #74302, #74303. Drafts: #74304, #74305, #74307."
     },
     {
      "item": "Check the remaining 18 Operate pages, then reshape the section.",
@@ -389,8 +389,8 @@
    "prs_merged": 27,
    "prs_open": 8,
    "status": "Corrections mostly merged, 18 pages to check",
-   "next_step": "Land #72866 and #72867, the last two corrections PRs in review. Then check the last 18 pages, starting with the 15 data placement pages, and reshape the section.",
-   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 27 of the 31 corrections PRs have merged, and two were closed because their pages were deprecated or rewritten on main. The stretch mode fixes for the release branches are approved (#74301 to #74303) and waiting to be merged, and review confirmed on 27 November that Squid can still take its copy."
+   "next_step": "Land #72866 and #72867, the last two corrections PRs, both approved on 27 November. Then check the last 18 pages, starting with the 15 data placement pages, and reshape the section.",
+   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 27 of the 31 corrections PRs have merged, and two were closed because their pages were deprecated or rewritten on main. The last two, #72866 and #72867, were approved on 27 November. The stretch mode fixes for the release branches are approved (#74301 to #74303) and waiting to be merged, and review confirmed on 27 November that Squid can still take its copy."
   },
   {
    "area": "Door 4 Block",
@@ -546,11 +546,11 @@
  "pipeline": [
   {
    "stage": "With me",
-   "count": 10
+   "count": 11
   },
   {
    "stage": "In review",
-   "count": 2
+   "count": 0
   },
   {
    "stage": "Waiting on another PR",
@@ -558,7 +558,7 @@
   },
   {
    "stage": "Approved, awaiting merge",
-   "count": 4
+   "count": 5
   },
   {
    "stage": "Draft",
@@ -578,8 +578,8 @@
    "opened": "2026-11-27",
    "merged": "",
    "closed": "",
-   "days_open": 0,
-   "days_quiet": 0,
+   "days_open": 1,
+   "days_quiet": 1,
    "summary": "Puts the shared iSCSI deprecation warning on the cephadm iSCSI Service page and the Dashboard's iSCSI section.",
    "next": "Approved on 27 November and ready for me to merge.",
    "depends_on": "",
@@ -597,8 +597,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 2,
-   "days_quiet": 2,
+   "days_open": 3,
+   "days_quiet": 3,
    "summary": "Says on the NVMe-oF target configuration page that, from Tentacle 20.2.2, the gateways can create their own listeners.",
    "next": "I will mark it ready for review once #73368 merges.",
    "depends_on": "#73368",
@@ -616,8 +616,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 2,
-   "days_quiet": 2,
+   "days_open": 3,
+   "days_quiet": 3,
    "summary": "Adds the message label to the ceph_health_detail sample on the Prometheus module page and says which releases print it.",
    "next": "I will mark it ready for review, and once it merges the Umbrella docs will need a copy of it.",
    "depends_on": "",
@@ -635,8 +635,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 2,
-   "days_quiet": 2,
+   "days_open": 3,
+   "days_quiet": 3,
    "summary": "Adds a note to the cephadm upgrade page that says to upgrade to the latest point release and to read its release notes first.",
    "next": "I will mark it ready for review.",
    "depends_on": "",
@@ -654,8 +654,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 2,
-   "days_quiet": 2,
+   "days_open": 3,
+   "days_quiet": 3,
    "summary": "Takes the licence flag back out of the step that re-enables telemetry under TELEMETRY_CHANGED, so that accepting the licence stays an explicit step.",
    "next": "I will mark it ready for review.",
    "depends_on": "",
@@ -673,8 +673,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 2,
-   "days_quiet": 2,
+   "days_open": 3,
+   "days_quiet": 3,
    "summary": "Corrects one troubleshooting row on the Stretch Clusters page on main, to say that empty buckets of the zone type count too.",
    "next": "I will mark it ready for review.",
    "depends_on": "",
@@ -692,8 +692,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 2,
-   "days_quiet": 2,
+   "days_open": 3,
+   "days_quiet": 3,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Tentacle docs.",
    "next": "Approved and waiting to be merged into the Tentacle branch.",
    "depends_on": "",
@@ -711,8 +711,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 2,
-   "days_quiet": 2,
+   "days_open": 3,
+   "days_quiet": 3,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Umbrella docs.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -730,8 +730,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 2,
-   "days_quiet": 0,
+   "days_open": 3,
+   "days_quiet": 1,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Squid docs.",
    "next": "Approved and waiting to be merged into the Squid branch. Review confirmed on 27 November that Squid can still take it before its planned end of life on 2 December.",
    "depends_on": "",
@@ -749,8 +749,8 @@
    "opened": "2026-11-23",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 0,
+   "days_open": 5,
+   "days_quiet": 1,
    "summary": "Fixes small errors on four pages, including the minimum RBD client kernel from Tentacle and two more reasons that rbd device map can fail.",
    "next": "Approved on 27 November and ready for me to merge. Three of the four Block worked examples go up for review once it merges.",
    "depends_on": "",
@@ -768,8 +768,8 @@
    "opened": "2026-11-02",
    "merged": "",
    "closed": "",
-   "days_open": 25,
-   "days_quiet": 0,
+   "days_open": 26,
+   "days_quiet": 1,
    "summary": "Corrects the NVMe-oF gateway pages, including the deploy commands, the gateway group options and the current limits.",
    "next": "Approved on 27 November and ready for me to merge. #74308 follows once it merges.",
    "depends_on": "",
@@ -781,16 +781,16 @@
    "url": "https://github.com/ceph/ceph/pull/72867",
    "door": "Operate",
    "state": "Open",
-   "stage": "In review",
-   "review": "Awaiting review",
+   "stage": "With me",
+   "review": "Approved",
    "branch": "main",
    "opened": "2026-10-20",
    "merged": "",
    "closed": "",
-   "days_open": 38,
-   "days_quiet": 4,
+   "days_open": 39,
+   "days_quiet": 1,
    "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
-   "next": "In review, with open questions on the telemetry and progress module pages to settle before approval.",
+   "next": "Approved on its latest version on 27 November, with one suggestion on the crash module page for me to answer before it merges.",
    "depends_on": "",
    "batch": "Operate corrections: Manager pages"
   },
@@ -800,16 +800,16 @@
    "url": "https://github.com/ceph/ceph/pull/72866",
    "door": "Operate",
    "state": "Open",
-   "stage": "In review",
-   "review": "Earlier version approved",
+   "stage": "Approved, awaiting merge",
+   "review": "Approved",
    "branch": "main",
    "opened": "2026-10-20",
    "merged": "",
    "closed": "",
-   "days_open": 38,
-   "days_quiet": 4,
+   "days_open": 39,
+   "days_quiet": 1,
    "summary": "Corrects the secrets module page to say that the module arrives in Vampire, is off by default and is not yet used by cephadm or Rook.",
-   "next": "An earlier version is approved, and the latest version is waiting for review.",
+   "next": "Approved on its latest version on 27 November. I have also asked for a second approval of the latest version.",
    "depends_on": "",
    "batch": "Operate corrections: Manager pages"
   },
@@ -825,8 +825,8 @@
    "opened": "2026-10-15",
    "merged": "",
    "closed": "",
-   "days_open": 43,
-   "days_quiet": 26,
+   "days_open": 44,
+   "days_quiet": 27,
    "summary": "Rebuilds the page on deploying a new cluster as one procedure, from the requirements to a checked cluster.",
    "next": "I will mark it ready for review, and #74254, which builds on it, is meant to merge after it.",
    "depends_on": "",
@@ -844,8 +844,8 @@
    "opened": "2026-10-13",
    "merged": "",
    "closed": "",
-   "days_open": 45,
-   "days_quiet": 26,
+   "days_open": 46,
+   "days_quiet": 27,
    "summary": "Rewrites the page on converting an existing cluster to cephadm as one procedure, with checks and troubleshooting.",
    "next": "The step for tracker 74405 was added on 1 November, so I will check it and mark the draft ready for review.",
    "depends_on": "",
@@ -863,8 +863,8 @@
    "opened": "2026-10-06",
    "merged": "",
    "closed": "",
-   "days_open": 52,
-   "days_quiet": 40,
+   "days_open": 53,
+   "days_quiet": 41,
    "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -1757,8 +1757,8 @@
    "prs": "#74301",
    "since": "2026-11-25",
    "due": "2026-12-02",
-   "days_open": 2,
-   "days_to_due": 5
+   "days_open": 3,
+   "days_to_due": 4
   },
   {
    "id": "r02",
@@ -1771,7 +1771,7 @@
    "prs": "#74188",
    "since": "2026-11-27",
    "due": "",
-   "days_open": 0,
+   "days_open": 1,
    "days_to_due": null
   },
   {
@@ -1785,7 +1785,7 @@
    "prs": "#72729, #72640, #74254",
    "since": "2026-11-01",
    "due": "",
-   "days_open": 26,
+   "days_open": 27,
    "days_to_due": null
   },
   {
@@ -1799,7 +1799,7 @@
    "prs": "#72430, #74302, #74303",
    "since": "2026-10-11",
    "due": "",
-   "days_open": 47,
+   "days_open": 48,
    "days_to_due": null
   },
   {
@@ -1813,7 +1813,7 @@
    "prs": "#74150",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 4,
+   "days_open": 5,
    "days_to_due": null
   },
   {
@@ -1827,21 +1827,21 @@
    "prs": "#73368, #74308",
    "since": "2026-11-27",
    "due": "",
-   "days_open": 0,
+   "days_open": 1,
    "days_to_due": null
   },
   {
    "id": "r07",
    "type": "Dependency",
-   "title": "Last two Operate corrections in review",
-   "detail": "#72866 and #72867, which correct nine Manager module pages, are the last two Operate corrections PRs, and they hold the start of the Operate reshape. #72866 needs approval of its current version, and #72867 has questions open in review before approval.",
+   "title": "Last two Operate corrections approved",
+   "detail": "#72866 and #72867, which correct nine Manager module pages, are the last two Operate corrections PRs, and they hold the start of the Operate reshape. Both were approved on their latest versions on 27 November. On #72867 I have one review suggestion to answer, and on #72866 I have also asked for a second approval of the latest version.",
    "impact": "Medium",
-   "owner": "Reviewers",
-   "next_step": "Once both are approved as they stand and merged, I will check the last 18 Operate pages, data placement first.",
+   "owner": "Me",
+   "next_step": "I will answer the suggestion on #72867. Once both PRs merge, I will check the last 18 Operate pages, data placement first.",
    "prs": "#72866, #72867",
-   "since": "2026-11-22",
+   "since": "2026-11-27",
    "due": "",
-   "days_open": 5,
+   "days_open": 1,
    "days_to_due": null
   },
   {
@@ -1855,7 +1855,7 @@
    "prs": "#74159, #74332, #74339, #71380, #40844, #74010",
    "since": "2026-11-09",
    "due": "",
-   "days_open": 18,
+   "days_open": 19,
    "days_to_due": null
   },
   {
@@ -1869,7 +1869,7 @@
    "prs": "#69334, #70314, #72111, #72420",
    "since": "2026-10-13",
    "due": "",
-   "days_open": 45,
+   "days_open": 46,
    "days_to_due": null
   },
   {
@@ -1883,7 +1883,7 @@
    "prs": "#74310, #74400",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 4,
+   "days_open": 5,
    "days_to_due": null
   },
   {
@@ -1897,7 +1897,7 @@
    "prs": "#71609",
    "since": "2026-11-22",
    "due": "",
-   "days_open": 5,
+   "days_open": 6,
    "days_to_due": null
   },
   {
@@ -1911,7 +1911,7 @@
    "prs": "#71882",
    "since": "2026-09-30",
    "due": "",
-   "days_open": 58,
+   "days_open": 59,
    "days_to_due": null
   }
  ],
@@ -2090,6 +2090,11 @@
    "date": "2026-11-27",
    "event": "Review on #74301 confirmed that the Squid copy of the stretch mode fix can still go in before Squid's planned end of life on 2 December.",
    "prs": "#74301"
+  },
+  {
+   "date": "2026-11-27",
+   "event": "The last two Operate corrections PRs were approved on their latest versions: the secrets module page and eight more Manager module pages.",
+   "prs": "#72866, #72867"
   }
  ],
  "weekly": [
@@ -2161,6 +2166,20 @@
   }
  ],
  "activity": [
+  {
+   "at": "2026-11-27 21:49",
+   "date": "2026-11-27",
+   "number": 72866,
+   "title": "doc/mgr: correct the secrets module page",
+   "event": "Approved"
+  },
+  {
+   "at": "2026-11-27 21:46",
+   "date": "2026-11-27",
+   "number": 72867,
+   "title": "doc/mgr: correct the telemetry, crash and other module pages",
+   "event": "Approved"
+  },
   {
    "at": "2026-11-27 16:23",
    "date": "2026-11-27",
@@ -2531,13 +2550,6 @@
    "number": 72918,
    "title": "doc/cephadm: fix the monitoring, gateway, OAuth2 proxy and certificate pages",
    "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 01:46",
-   "date": "2026-11-23",
-   "number": 72867,
-   "title": "doc/mgr: correct the telemetry, crash and other module pages",
-   "event": "Review comment"
   },
   {
    "at": "2026-11-23 01:44",
