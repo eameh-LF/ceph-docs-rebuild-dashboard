@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-11-28T01:04:00Z",
-  "as_of_text": "28 November 2026, 01:04 UTC",
+  "as_of": "2026-11-28T07:02:00Z",
+  "as_of_text": "28 November 2026, 07:02 UTC",
   "today": "2026-11-28",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 2,
@@ -100,7 +100,7 @@
  "focus": [
   "This week's priority is to land #74188, approved on 27 November, so that three of the four Block worked examples can go up for review. #73368 and #74400 were approved the same day, as were the last two Operate corrections, #72866 and #72867.",
   "Review confirmed on 27 November that the Squid copy of the stretch mode fix (#74301) can still go in. It needs to merge before Squid's planned end of life on 2 December.",
-  "After that come the two Deploy rewrites still in draft and the last 18 Operate pages to check."
+  "After that come the two Deploy rewrites still in draft and the last 18 Operate pages to check. I also have a question from review to answer on #71882, about an RGW quick start for Start Here."
  ],
  "dates": [
   {
@@ -133,7 +133,7 @@
    "end": "2026-10-31",
    "status_text": "Mostly done",
    "summary": "The landing page now offers seven ways in, and every existing link still works. Start Here is rebuilt and live, and Deploy is mostly in, with 14 of its 21 pages in the new shape. Five of the seven door pages, the troubleshooting hub and the five headings inside each service are still to do, and the build change for the index and the plain-text copies is on hold.",
-   "next": "Write the five remaining door pages and the troubleshooting hub. Check the two Deploy rewrites still in draft, #72729 and #72640, and put them up for review.",
+   "next": "Write the five remaining door pages and the troubleshooting hub. Check the two Deploy rewrites still in draft, #72729 and #72640, and put them up for review. Answer the question from review on #71882 about an RGW quick start for Start Here (tracker 69767).",
    "done": 3,
    "in_review": 0,
    "in_progress": 3,
@@ -357,7 +357,7 @@
    "prs_merged": 2,
    "prs_open": 1,
    "status": "Done: rebuilt and live",
-   "next_step": "Nothing is left on main. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
+   "next_step": "I have one question from review to answer on #71882: whether Start Here should also have an RGW quick start (tracker 69767). Nothing else is left on main, and the Umbrella copy of the door (#72430) is approved and waiting to be merged.",
    "notes": "All 13 door map pages were brought into the new shape in #71882 (merged 29 September), with every command checked against the source, and #72214 (merged 6 October) fixed what a live check found after the merge. The two quick starts have not yet been run on a real host. The split of the hardware page into a principles page and four lookup pages is still open, as the community survey that was to test it is paused."
   },
   {
@@ -1740,7 +1740,7 @@
    "days_open": 11,
    "days_quiet": null,
    "summary": "Rebuilt Start Here, the landing page and the Architecture index, 22 pages in all, and the landing page now offers seven ways in.",
-   "next": "Its Umbrella copy, #72430, is approved and waiting to be merged.",
+   "next": "Its Umbrella copy, #72430, is approved and waiting to be merged. On 28 November I was asked here whether my plan includes an RGW quick start for Start Here (tracker 69767), with an offer to write one if not. I will answer on this PR.",
    "depends_on": "",
    "batch": "Start Here: rebuild"
   }
@@ -1842,6 +1842,20 @@
    "since": "2026-11-27",
    "due": "",
    "days_open": 1,
+   "days_to_due": null
+  },
+  {
+   "id": "r13",
+   "type": "Decision",
+   "title": "RGW quick start for Start Here",
+   "detail": "Tracker 69767 asks for an S3 object store quick start in Start Here. The Set Up list has a quick start for block devices but none for RGW. On 28 November I was asked on #71882 whether my plan includes one. If it does not, another contributor has offered to write it, modelled on the block device quick start.",
+   "impact": "Medium",
+   "owner": "Me",
+   "next_step": "I will answer on #71882 and agree who writes it.",
+   "prs": "#71882",
+   "since": "2026-11-28",
+   "due": "",
+   "days_open": 0,
    "days_to_due": null
   },
   {
@@ -2095,6 +2109,11 @@
    "date": "2026-11-27",
    "event": "The last two Operate corrections PRs were approved on their latest versions: the secrets module page and eight more Manager module pages.",
    "prs": "#72866, #72867"
+  },
+  {
+   "date": "2026-11-28",
+   "event": "On #71882 I was asked whether my plan includes an RGW quick start for Start Here, which tracker 69767 requests, with an offer to write it if not.",
+   "prs": "#71882"
   }
  ],
  "weekly": [
@@ -2166,6 +2185,20 @@
   }
  ],
  "activity": [
+  {
+   "at": "2026-11-28 05:32",
+   "date": "2026-11-28",
+   "number": 72730,
+   "title": "doc/cephadm: correct the Monitor service page",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-11-28 04:01",
+   "date": "2026-11-28",
+   "number": 71882,
+   "title": "doc: rebuild Start Here, the landing page and the Architecture index",
+   "event": "Review comment"
+  },
   {
    "at": "2026-11-27 21:49",
    "date": "2026-11-27",
