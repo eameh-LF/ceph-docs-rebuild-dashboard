@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-11-30T01:00:00Z",
-  "as_of_text": "30 November 2026, 01:00 UTC",
+  "as_of": "2026-11-30T12:48:00Z",
+  "as_of_text": "30 November 2026, 12:48 UTC",
   "today": "2026-11-30",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 2,
@@ -1831,20 +1831,6 @@
    "days_to_due": null
   },
   {
-   "id": "r13",
-   "type": "Decision",
-   "title": "RGW quick start for Start Here",
-   "detail": "Tracker 69767 asks for an S3 object store quick start in Start Here. The Set Up list has a quick start for block devices but none for RGW. On 28 November I was asked on #71882 whether my plan includes one. If it does not, another contributor has offered to write it, modelled on the block device quick start.",
-   "impact": "Medium",
-   "owner": "Me",
-   "next_step": "I will answer on #71882 and agree who writes it.",
-   "prs": "#71882",
-   "since": "2026-11-28",
-   "due": "",
-   "days_open": 2,
-   "days_to_due": null
-  },
-  {
    "id": "r08",
    "type": "Risk",
    "title": "Clashes with other open Block changes",
@@ -1912,6 +1898,20 @@
    "since": "2026-09-30",
    "due": "",
    "days_open": 61,
+   "days_to_due": null
+  },
+  {
+   "id": "r13",
+   "type": "Decision",
+   "title": "RGW quick start for Start Here",
+   "detail": "Tracker 69767 asks for an S3 object store quick start in Start Here. The Set Up list has a quick start for block devices but none for RGW. An RGW quick start is not part of my current work, so on 30 November I welcomed another contributor's offer to write it, modelled on the block device quick start.",
+   "impact": "Low",
+   "owner": "Me",
+   "next_step": "Decided. Another contributor writes the page, and I review it.",
+   "prs": "#71882",
+   "since": "2026-11-28",
+   "due": "",
+   "days_open": 2,
    "days_to_due": null
   }
  ],
