@@ -1,8 +1,8 @@
 {
  "meta": {
-  "as_of": "2026-11-29T07:05:00Z",
-  "as_of_text": "29 November 2026, 07:05 UTC",
-  "today": "2026-11-29",
+  "as_of": "2026-11-30T01:00:00Z",
+  "as_of_text": "30 November 2026, 01:00 UTC",
+  "today": "2026-11-30",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 2,
   "steps_total": 4
@@ -106,22 +106,22 @@
   {
    "date": "2026-12-02",
    "label": "Squid's planned end of life",
-   "days": 3
+   "days": 2
   },
   {
    "date": "2026-12-31",
    "label": "End of the planned window for step 2",
-   "days": 32
+   "days": 31
   },
   {
    "date": "2027-01-01",
    "label": "Step 3 starts",
-   "days": 33
+   "days": 32
   },
   {
    "date": "2027-04-01",
    "label": "Step 4 starts",
-   "days": 123
+   "days": 122
   }
  ],
  "steps": [
@@ -578,8 +578,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 4,
+   "days_open": 5,
+   "days_quiet": 5,
    "summary": "Says on the NVMe-oF target configuration page that, from Tentacle 20.2.2, the gateways can create their own listeners.",
    "next": "I will bring it up to date with main and mark it ready for review, now that #73368 has merged.",
    "depends_on": "",
@@ -597,8 +597,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 4,
+   "days_open": 5,
+   "days_quiet": 5,
    "summary": "Adds the message label to the ceph_health_detail sample on the Prometheus module page and says which releases print it.",
    "next": "I will mark it ready for review, and once it merges the Umbrella docs will need a copy of it.",
    "depends_on": "",
@@ -616,8 +616,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 4,
+   "days_open": 5,
+   "days_quiet": 5,
    "summary": "Adds a note to the cephadm upgrade page that says to upgrade to the latest point release and to read its release notes first.",
    "next": "I will mark it ready for review.",
    "depends_on": "",
@@ -635,8 +635,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 4,
+   "days_open": 5,
+   "days_quiet": 5,
    "summary": "Takes the licence flag back out of the step that re-enables telemetry under TELEMETRY_CHANGED, so that accepting the licence stays an explicit step.",
    "next": "I will mark it ready for review.",
    "depends_on": "",
@@ -654,8 +654,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 4,
+   "days_open": 5,
+   "days_quiet": 5,
    "summary": "Corrects one troubleshooting row on the Stretch Clusters page on main, to say that empty buckets of the zone type count too.",
    "next": "I will mark it ready for review.",
    "depends_on": "",
@@ -673,8 +673,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 4,
+   "days_open": 5,
+   "days_quiet": 5,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Tentacle docs.",
    "next": "Approved and waiting to be merged into the Tentacle branch.",
    "depends_on": "",
@@ -692,8 +692,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 4,
+   "days_open": 5,
+   "days_quiet": 5,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Umbrella docs.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -711,8 +711,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 0,
+   "days_open": 5,
+   "days_quiet": 1,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Squid docs.",
    "next": "Approved, and its merge into Squid was asked for on 29 November, ahead of Squid's planned end of life on 2 December.",
    "depends_on": "",
@@ -730,8 +730,8 @@
    "opened": "2026-10-20",
    "merged": "",
    "closed": "",
-   "days_open": 40,
-   "days_quiet": 1,
+   "days_open": 41,
+   "days_quiet": 2,
    "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
    "next": "Approved on its latest version on 27 November. Before it merges, I will bring it up to date with main, answer one suggestion on the crash module page and ask for a fresh approval.",
    "depends_on": "",
@@ -749,8 +749,8 @@
    "opened": "2026-10-15",
    "merged": "",
    "closed": "",
-   "days_open": 45,
-   "days_quiet": 28,
+   "days_open": 46,
+   "days_quiet": 29,
    "summary": "Rebuilds the page on deploying a new cluster as one procedure, from the requirements to a checked cluster.",
    "next": "I will mark it ready for review, and #74254, which builds on it, is meant to merge after it.",
    "depends_on": "",
@@ -768,8 +768,8 @@
    "opened": "2026-10-13",
    "merged": "",
    "closed": "",
-   "days_open": 47,
-   "days_quiet": 28,
+   "days_open": 48,
+   "days_quiet": 29,
    "summary": "Rewrites the page on converting an existing cluster to cephadm as one procedure, with checks and troubleshooting.",
    "next": "The step for tracker 74405 was added on 1 November, so I will check it and mark the draft ready for review.",
    "depends_on": "",
@@ -787,8 +787,8 @@
    "opened": "2026-10-06",
    "merged": "",
    "closed": "",
-   "days_open": 54,
-   "days_quiet": 42,
+   "days_open": 55,
+   "days_quiet": 43,
    "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -1757,8 +1757,8 @@
    "prs": "#74301",
    "since": "2026-11-25",
    "due": "2026-12-02",
-   "days_open": 4,
-   "days_to_due": 3
+   "days_open": 5,
+   "days_to_due": 2
   },
   {
    "id": "r02",
@@ -1771,7 +1771,7 @@
    "prs": "",
    "since": "2026-11-29",
    "due": "",
-   "days_open": 0,
+   "days_open": 1,
    "days_to_due": null
   },
   {
@@ -1785,7 +1785,7 @@
    "prs": "#72729, #72640, #74254",
    "since": "2026-11-01",
    "due": "",
-   "days_open": 28,
+   "days_open": 29,
    "days_to_due": null
   },
   {
@@ -1799,7 +1799,7 @@
    "prs": "#72430, #74302, #74303",
    "since": "2026-10-11",
    "due": "",
-   "days_open": 49,
+   "days_open": 50,
    "days_to_due": null
   },
   {
@@ -1813,7 +1813,7 @@
    "prs": "#74150",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 6,
+   "days_open": 7,
    "days_to_due": null
   },
   {
@@ -1827,7 +1827,7 @@
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
-   "days_open": 2,
+   "days_open": 3,
    "days_to_due": null
   },
   {
@@ -1841,7 +1841,7 @@
    "prs": "#71882",
    "since": "2026-11-28",
    "due": "",
-   "days_open": 1,
+   "days_open": 2,
    "days_to_due": null
   },
   {
@@ -1855,7 +1855,7 @@
    "prs": "#74159, #74332, #74339, #71380, #40844, #74010",
    "since": "2026-11-09",
    "due": "",
-   "days_open": 20,
+   "days_open": 21,
    "days_to_due": null
   },
   {
@@ -1869,7 +1869,7 @@
    "prs": "#69334, #70314, #72111, #72420",
    "since": "2026-10-13",
    "due": "",
-   "days_open": 47,
+   "days_open": 48,
    "days_to_due": null
   },
   {
@@ -1883,7 +1883,7 @@
    "prs": "#74310, #74400",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 6,
+   "days_open": 7,
    "days_to_due": null
   },
   {
@@ -1897,7 +1897,7 @@
    "prs": "#71609",
    "since": "2026-11-22",
    "due": "",
-   "days_open": 7,
+   "days_open": 8,
    "days_to_due": null
   },
   {
@@ -1911,7 +1911,7 @@
    "prs": "#71882",
    "since": "2026-09-30",
    "due": "",
-   "days_open": 60,
+   "days_open": 61,
    "days_to_due": null
   }
  ],
@@ -2172,6 +2172,12 @@
    "week": "2026-11-23",
    "merged": 20,
    "opened": 15,
+   "merged_total": 48
+  },
+  {
+   "week": "2026-11-30",
+   "merged": 0,
+   "opened": 0,
    "merged_total": 48
   }
  ],
