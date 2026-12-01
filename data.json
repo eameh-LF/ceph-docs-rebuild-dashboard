@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-01T01:11:00Z",
-  "as_of_text": "1 December 2026, 01:11 UTC",
+  "as_of": "2026-12-01T07:04:00Z",
+  "as_of_text": "1 December 2026, 07:04 UTC",
   "today": "2026-12-01",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 2,
@@ -45,16 +45,16 @@
   },
   "withme": {
    "label": "Next move mine",
-   "value": 4,
+   "value": 5,
    "total": 9,
-   "pct": 44.4,
+   "pct": 55.6,
    "definition": "Open PRs whose next move is mine, such as a reply to a review comment, a draft to put up for review or an approved PR to merge."
   },
   "waiting": {
    "label": "With reviewers or waiting to merge",
-   "value": 5,
+   "value": 4,
    "total": 9,
-   "pct": 55.6,
+   "pct": 44.4,
    "definition": "Open PRs waiting for a review, a merge or another PR to land first. Approved PRs on the release branches count here until they are merged."
   },
   "opfixes": {
@@ -98,9 +98,9 @@
   "opened_14d": 17
  },
  "focus": [
-  "On 30 November I merged the five follow-ups of 25 November. That night I also made the changes requested on the two Block worked example PRs and on #72867, brought #74511 and #72867 up to date with main, and asked for fresh approvals.",
-  "This week's priority is to land the worked examples and #72867 once they are approved again, after one more update of #74511 and #72867 with main. The Squid copy of the stretch mode fix (#74301) needs to merge before Squid's planned end of life on 2 December, and its merge was asked for on 29 November.",
-  "The latest docs on docs.ceph.com have not refreshed since the afternoon of 30 November, so recent merges are not yet published there. Next come the fourth worked example, once #74150 merges, the two Deploy rewrites still in draft and the last 18 Operate pages to check."
+  "On 1 December another contributor's change to the kernel module page (#74150) merged, so the fourth Block worked example is mine to start. The same day the reviewer confirmed that #74510, with the settings and exclusive locks examples, is ready to merge.",
+  "This week's priority is to land the worked examples and #72867. #74511 and #72867 each need one more update with main before they can merge. The Squid copy of the stretch mode fix (#74301) needs to merge before Squid's planned end of life on 2 December, and its merge was asked for on 29 November.",
+  "The latest docs on docs.ceph.com have not refreshed since the afternoon of 30 November, so recent merges are not yet published there. Next come the kernel module example, my review of the RGW quick start for Start Here (#74514), the two Deploy rewrites still in draft and the last 18 Operate pages to check."
  ],
  "dates": [
   {
@@ -133,7 +133,7 @@
    "end": "2026-10-31",
    "status_text": "Mostly done",
    "summary": "The landing page now offers seven ways in, and every existing link still works. Start Here is rebuilt and live, and Deploy is mostly in, with 14 of its 21 pages in the new shape. Five of the seven door pages, the troubleshooting hub and the five headings inside each service are still to do, and the build change for the index and the plain-text copies is on hold.",
-   "next": "Write the five remaining door pages and the troubleshooting hub. Check the two Deploy rewrites still in draft, #72729 and #72640, and put them up for review. Review the RGW quick start for Start Here when it is up (tracker 69767).",
+   "next": "Write the five remaining door pages and the troubleshooting hub. Check the two Deploy rewrites still in draft, #72729 and #72640, and put them up for review. Review the RGW quick start for Start Here (tracker 69767), now up in #74514.",
    "done": 3,
    "in_review": 0,
    "in_progress": 3,
@@ -195,8 +195,8 @@
    "start": "2026-11-01",
    "end": "2026-12-31",
    "status_text": "In progress: worked examples in review",
-   "summary": "Mapping the 43 Block pages on 1 November found errors on the live pages, so corrections came first. All 9 corrections PRs have merged, the last two on 29 November. Three of the four worked examples went up for review on 30 November and were approved the same day, with small requests. I made the requested changes that night and asked for fresh approvals. The page splits, the troubleshooting page and the shared procedures have not started.",
-   "next": "Land #74510 and #74511 once they are approved again, after one more update of #74511 with main. The fourth worked example follows #74150, which I approved on 1 December. The other 39 pages then follow in the same shape.",
+   "summary": "Mapping the 43 Block pages on 1 November found errors on the live pages, so corrections came first. All 9 corrections PRs have merged, the last two on 29 November. Three of the four worked examples went up for review on 30 November and were approved the same day, with small requests. I made the requested changes that night, and on 1 December #74510 was confirmed ready to merge. The fourth example, the kernel module page, can start now that #74150 has merged. The page splits, the troubleshooting page and the shared procedures have not started.",
+   "next": "Merge #74510, and land #74511 after one more update with main. Reshape the kernel module page as the fourth worked example. The other 39 pages then follow in the same shape.",
    "done": 1,
    "in_review": 0,
    "in_progress": 1,
@@ -212,7 +212,7 @@
     {
      "item": "Four pages will be the worked examples for the rest: the Block door page, a concept page on exclusive locks, a reference page on the librbd settings, and a procedure page on the kernel module.",
      "status": "in progress",
-     "prs": "#74510 and #74511 (approved 30 November with small requests, changes made the same day)"
+     "prs": "#74510 (confirmed ready to merge on 1 December) and #74511 (one more update with main to come). The kernel module page is next, now that #74150 has merged."
     },
     {
      "item": "Nine long pages become about thirty, one task each, in the new page structure.",
@@ -253,8 +253,8 @@
    "start": "2027-01-01",
    "end": "2027-03-31",
    "status_text": "Started early: Operate corrections mostly merged",
-   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 28 of the 31 corrections PRs have merged. The last one still open was brought up to date with main on 30 November, with its one review suggestion taken, and it needs one more update and a fresh approval. CephFS, RGW and the OSD management guide have not started.",
-   "next": "Bring #72867 up to date with main once more and ask for a fresh approval. The Squid copy of the stretch mode fix (#74301) needs to merge before Squid's planned end of life on 2 December, and its merge was asked for on 29 November. Then check the last 18 Operate pages, data placement first, and reshape the section.",
+   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 28 of the 31 corrections PRs have merged. The last one still open was brought up to date with main on 30 November, with its one review suggestion taken, and it needs one more update with main before it can merge. CephFS, RGW and the OSD management guide have not started.",
+   "next": "Bring #72867 up to date with main once more. The Squid copy of the stretch mode fix (#74301) needs to merge before Squid's planned end of life on 2 December, and its merge was asked for on 29 November. Then check the last 18 Operate pages, data placement first, and reshape the section.",
    "done": 0,
    "in_review": 1,
    "in_progress": 0,
@@ -265,7 +265,7 @@
     {
      "item": "Operate: before reshaping it, I am correcting what is wrong first, a batch at a time, with every command checked against the source.",
      "status": "in review",
-     "prs": "Merged between 18 October and 29 November: #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741, #72861, #72862, #72863, #72864, #72865, #72866, #72868, #72869, #72883, #72917, #72918, #73009, #73010, #73011, #73012, #73013, #73015, #73017, #73117. Brought up to date with main on 30 November, waiting for one more update and a fresh approval: #72867. Closed on 22 November: #73014, #73016. Stretch mode fixes for the release branches, approved 25 November: #74301, #74302, #74303. Follow-ups merged on 30 November: #74304, #74305, #74307."
+     "prs": "Merged between 18 October and 29 November: #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741, #72861, #72862, #72863, #72864, #72865, #72866, #72868, #72869, #72883, #72917, #72918, #73009, #73010, #73011, #73012, #73013, #73015, #73017, #73117. Brought up to date with main on 30 November, and needing one more update before it can merge: #72867. Closed on 22 November: #73014, #73016. Stretch mode fixes for the release branches, approved 25 November: #74301, #74302, #74303. Follow-ups merged on 30 November: #74304, #74305, #74307."
     },
     {
      "item": "Check the remaining 18 Operate pages, then reshape the section.",
@@ -357,7 +357,7 @@
    "prs_merged": 2,
    "prs_open": 1,
    "status": "Done: rebuilt and live",
-   "next_step": "Nothing is left on main. On 30 November I answered the question from review on #71882: an RGW quick start for Start Here (tracker 69767) is not part of my current work, so another contributor will write it and I will review it. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
+   "next_step": "Nothing is left on main. On 30 November I answered the question from review on #71882: an RGW quick start for Start Here (tracker 69767) is not part of my current work, so another contributor has written it. It is now up for review in #74514, and I will review it. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
    "notes": "All 13 door map pages were brought into the new shape in #71882 (merged 29 September), with every command checked against the source, and #72214 (merged 6 October) fixed what a live check found after the merge. The two quick starts have not yet been run on a real host. The split of the hardware page into a principles page and four lookup pages is still open, as the community survey that was to test it is paused."
   },
   {
@@ -389,8 +389,8 @@
    "prs_merged": 31,
    "prs_open": 4,
    "status": "Corrections mostly merged, 18 pages to check",
-   "next_step": "Bring #72867, the last corrections PR, up to date with main once more and ask for a fresh approval. Then check the last 18 pages, starting with the 15 data placement pages, and reshape the section.",
-   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 28 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, was brought up to date with main on 30 November, with its one review suggestion taken, and it needs one more update and a fresh approval. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. The stretch mode fixes for the release branches are approved (#74301 to #74303) and waiting to be merged, and review confirmed on 27 November that Squid can still take its copy."
+   "next_step": "Bring #72867, the last corrections PR, up to date with main once more. Then check the last 18 pages, starting with the 15 data placement pages, and reshape the section.",
+   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 28 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, was brought up to date with main on 30 November, with its one review suggestion taken, and it needs one more update with main before it can merge. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. The stretch mode fixes for the release branches are approved (#74301 to #74303) and waiting to be merged, and review confirmed on 27 November that Squid can still take its copy."
   },
   {
    "area": "Door 4 Block",
@@ -405,8 +405,8 @@
    "prs_merged": 11,
    "prs_open": 2,
    "status": "All checked, worked examples in review",
-   "next_step": "Land the two worked example PRs once they are approved again, after one more update of #74511 with main. The fourth example follows #74150. The other 39 pages then follow in the same shape.",
-   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. The fourth, the kernel module page, follows #74150, which changes the same page and which I approved on 1 December."
+   "next_step": "Merge #74510, which was confirmed ready to merge on 1 December, and land #74511 after one more update with main. Reshape the kernel module page as the fourth example, now that #74150 has merged. The other 39 pages then follow in the same shape.",
+   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. The fourth, the kernel module page, can now start: #74150, which changes the same page and which I approved, merged on 1 December."
   },
   {
    "area": "Door 4 File",
@@ -546,11 +546,11 @@
  "pipeline": [
   {
    "stage": "With me",
-   "count": 4
+   "count": 5
   },
   {
    "stage": "In review",
-   "count": 1
+   "count": 0
   },
   {
    "stage": "Waiting on another PR",
@@ -579,9 +579,9 @@
    "merged": "",
    "closed": "",
    "days_open": 1,
-   "days_quiet": 1,
+   "days_quiet": 0,
    "summary": "Rebuilds the Ceph Block Device page, the door to the Block pages, so that readers can see what the pages cover and go straight to the one they need.",
-   "next": "On 30 November I made the requested wording change, brought it up to date with main and asked for a fresh approval. It will need bringing up to date with main once more before it can merge.",
+   "next": "On 30 November I made the requested wording change and brought it up to date with main. It needs one more update with main before it can merge, and that step is mine.",
    "depends_on": "",
    "batch": "Block: worked examples"
   },
@@ -591,16 +591,16 @@
    "url": "https://github.com/ceph/ceph/pull/74510",
    "door": "Block",
    "state": "Open",
-   "stage": "In review",
+   "stage": "With me",
    "review": "Earlier version approved",
    "branch": "main",
    "opened": "2026-11-30",
    "merged": "",
    "closed": "",
    "days_open": 1,
-   "days_quiet": 1,
+   "days_quiet": 0,
    "summary": "Rewrites the librbd settings page and the exclusive locks page, two of the Block worked examples. The settings page puts the cache policies, image features and QoS limits in tables, and the locks page sets out how the lock moves between clients.",
-   "next": "I made the two requested changes on the settings page on 30 November and asked for a fresh approval.",
+   "next": "I made the two requested changes on the settings page on 30 November, and on 1 December the reviewer confirmed that it is ready to merge. The next step is mine.",
    "depends_on": "",
    "batch": "Block: worked examples"
   },
@@ -674,9 +674,9 @@
    "merged": "",
    "closed": "",
    "days_open": 42,
-   "days_quiet": 1,
+   "days_quiet": 0,
    "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
-   "next": "On 30 November I brought it up to date with main, took the suggestion on the crash module page and asked for a fresh approval. It will need bringing up to date with main once more before it can merge.",
+   "next": "On 30 November I brought it up to date with main and took the suggestion on the crash module page. The next step is mine: one more update with main before it can merge.",
    "depends_on": "",
    "batch": "Operate corrections: Manager pages"
   },
@@ -1778,7 +1778,7 @@
    "days_open": 11,
    "days_quiet": null,
    "summary": "Rebuilt Start Here, the landing page and the Architecture index, 22 pages in all, and the landing page now offers seven ways in.",
-   "next": "Its Umbrella copy, #72430, is approved and waiting to be merged. On 30 November I answered the question here about an RGW quick start for Start Here (tracker 69767). It is not part of my current work, so another contributor will write it, and I will review it.",
+   "next": "Its Umbrella copy, #72430, is approved and waiting to be merged. On 30 November I answered the question here about an RGW quick start for Start Here (tracker 69767). It is not part of my current work, so another contributor has written it, and it is now up for review in #74514. I will review it.",
    "depends_on": "",
    "batch": "Start Here: rebuild"
   }
@@ -1802,10 +1802,10 @@
    "id": "r02",
    "type": "Dependency",
    "title": "Block reshape depends on the worked examples",
-   "detail": "The other 39 Block pages will follow the shape of four worked examples. Three went up for review on 30 November, in #74510 and #74511, and both PRs were approved the same day with small requests. I made the requested changes that night and asked for fresh approvals. The fourth example, the kernel module page, waits on #74150.",
+   "detail": "The other 39 Block pages will follow the shape of four worked examples. Three went up for review on 30 November, in #74510 and #74511, and both PRs were approved the same day with small requests. I made the requested changes that night. On 1 December the reviewer confirmed that #74510 is ready to merge, and #74511 needs one more update with main. The fourth example, the kernel module page, is mine to start now that #74150 has merged.",
    "impact": "High",
    "owner": "Me",
-   "next_step": "I will bring #74511 up to date with main once more, and merge both PRs once they are approved again.",
+   "next_step": "I will merge #74510, bring #74511 up to date with main once more, and start the kernel module page.",
    "prs": "#74510, #74511",
    "since": "2026-11-30",
    "due": "",
@@ -1855,27 +1855,13 @@
    "days_to_due": null
   },
   {
-   "id": "r05",
-   "type": "Dependency",
-   "title": "Kernel module example waiting on #74150",
-   "detail": "The fourth Block worked example, a procedure page on the kernel module, reshapes a page that another contributor's #74150 also changes. I reviewed #74150 on 30 November, my point was taken up the same day, and I approved it on 1 December. The example starts once #74150 merges.",
-   "impact": "Medium",
-   "owner": "Another contributor",
-   "next_step": "Once #74150 merges, I will reshape the kernel module page as the procedure example.",
-   "prs": "#74150",
-   "since": "2026-11-30",
-   "due": "",
-   "days_open": 1,
-   "days_to_due": null
-  },
-  {
    "id": "r07",
    "type": "Dependency",
    "title": "Last Operate correction needs one more update",
-   "detail": "#72867, which corrects eight Manager module pages, is the last open Operate corrections PR, and it holds the start of the Operate reshape. On 30 November I brought it up to date with main, took its one review suggestion and asked for a fresh approval. It will need bringing up to date with main once more before it can merge.",
+   "detail": "#72867, which corrects eight Manager module pages, is the last open Operate corrections PR, and it holds the start of the Operate reshape. On 30 November I brought it up to date with main and took its one review suggestion. It will need bringing up to date with main once more before it can merge.",
    "impact": "Medium",
    "owner": "Me",
-   "next_step": "I will bring #72867 up to date with main once more and ask for a fresh approval. Once it merges, I will check the last 18 Operate pages, data placement first.",
+   "next_step": "I will bring #72867 up to date with main once more. Once it merges, I will check the last 18 Operate pages, data placement first.",
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
@@ -1956,11 +1942,11 @@
    "id": "r13",
    "type": "Decision",
    "title": "RGW quick start for Start Here",
-   "detail": "Tracker 69767 asks for an S3 object store quick start in Start Here. The Set Up list has a quick start for block devices but none for RGW. An RGW quick start is not part of my current work, so on 30 November I welcomed another contributor's offer to write it, modelled on the block device quick start.",
+   "detail": "Tracker 69767 asks for an S3 object store quick start in Start Here. The Set Up list has a quick start for block devices but none for RGW. An RGW quick start is not part of my current work, so on 30 November I welcomed another contributor's offer to write it, modelled on the block device quick start. The page went up for review in #74514 on 1 December.",
    "impact": "Low",
    "owner": "Me",
-   "next_step": "Decided. Another contributor writes the page, and I review it.",
-   "prs": "#71882",
+   "next_step": "Decided. I will review the page in #74514.",
+   "prs": "#71882, #74514",
    "since": "2026-11-28",
    "due": "",
    "days_open": 3,
@@ -2187,6 +2173,16 @@
    "date": "2026-12-01",
    "event": "I approved #74150, which changes the kernel module page that the fourth worked example will reshape.",
    "prs": "#74150"
+  },
+  {
+   "date": "2026-12-01",
+   "event": "Another contributor's change to the kernel module page merged, so the fourth Block worked example can start. The same day, #74510 was confirmed ready to merge.",
+   "prs": "#74150, #74510"
+  },
+  {
+   "date": "2026-12-01",
+   "event": "The RGW quick start for Start Here, which I offered to review, went up for review.",
+   "prs": "#74514, #71882"
   }
  ],
  "weekly": [
@@ -2264,6 +2260,34 @@
   }
  ],
  "activity": [
+  {
+   "at": "2026-12-01 02:42",
+   "date": "2026-12-01",
+   "number": 71882,
+   "title": "doc: rebuild Start Here, the landing page and the Architecture index",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-12-01 01:31",
+   "date": "2026-12-01",
+   "number": 72867,
+   "title": "doc/mgr: correct the telemetry, crash and other module pages",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-12-01 01:27",
+   "date": "2026-12-01",
+   "number": 74510,
+   "title": "doc/rbd: rewrite the librbd settings and exclusive locks pages",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-12-01 01:26",
+   "date": "2026-12-01",
+   "number": 74511,
+   "title": "doc/rbd: rebuild the Ceph Block Device page",
+   "event": "Review comment"
+  },
   {
    "at": "2026-11-30 23:32",
    "date": "2026-11-30",
@@ -2395,13 +2419,6 @@
    "date": "2026-11-28",
    "number": 72730,
    "title": "doc/cephadm: correct the Monitor service page",
-   "event": "Review comment"
-  },
-  {
-   "at": "2026-11-28 04:01",
-   "date": "2026-11-28",
-   "number": 71882,
-   "title": "doc: rebuild Start Here, the landing page and the Architecture index",
    "event": "Review comment"
   },
   {
