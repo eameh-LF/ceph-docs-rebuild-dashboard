@@ -1,8 +1,8 @@
 {
  "meta": {
-  "as_of": "2026-12-01T19:07:00Z",
-  "as_of_text": "1 December 2026, 19:07 UTC",
-  "today": "2026-12-01",
+  "as_of": "2026-12-02T07:05:00Z",
+  "as_of_text": "2 December 2026, 07:05 UTC",
+  "today": "2026-12-02",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 2,
   "steps_total": 4
@@ -99,29 +99,29 @@
  },
  "focus": [
   "On 1 December I merged #74510, so the librbd settings and exclusive locks pages are the first Block pages in the new shape on main. Both are now live on docs.ceph.com. Another contributor's change to the kernel module page (#74150) merged the same day, and I have started the fourth worked example on that page.",
-  "This week's priority is to land #74511 and #72867. Each needs one more update with main, which can now go ahead, and #72867 has one review suggestion for me to answer. The Squid copy of the stretch mode fix (#74301) needs to merge before Squid's planned end of life on 2 December, and its merge was asked for on 29 November.",
-  "The latest docs on docs.ceph.com refreshed again on 1 December, so my recent merges, #74510 among them, are now published there. Next come the kernel module example, my review of the RGW quick start for Start Here (#74514), the two Deploy rewrites still in draft and the last 18 Operate pages to check."
+  "This week's priority is to land #74511 and #72867. Each needs one more update with main, which can now go ahead, and each has one review point for me to answer. The Squid copy of the stretch mode fix (#74301) needs to merge before Squid's planned end of life on 2 December, and its merge was asked for on 29 November.",
+  "The latest docs on docs.ceph.com refreshed again on 1 December, so my recent merges, #74510 among them, are now published there, and a check of the live pages that evening was clean. Next come the kernel module example, my review of the RGW quick start for Start Here (#74514), the two Deploy rewrites still in draft and the last 18 Operate pages to check."
  ],
  "dates": [
   {
    "date": "2026-12-02",
    "label": "Squid's planned end of life",
-   "days": 1
+   "days": 0
   },
   {
    "date": "2026-12-31",
    "label": "End of the planned window for step 2",
-   "days": 30
+   "days": 29
   },
   {
    "date": "2027-01-01",
    "label": "Step 3 starts",
-   "days": 31
+   "days": 30
   },
   {
    "date": "2027-04-01",
    "label": "Step 4 starts",
-   "days": 121
+   "days": 120
   }
  ],
  "steps": [
@@ -195,8 +195,8 @@
    "start": "2026-11-01",
    "end": "2026-12-31",
    "status_text": "In progress: first worked examples merged",
-   "summary": "Mapping the 43 Block pages on 1 November found errors on the live pages, so corrections came first. All 9 corrections PRs have merged, the last two on 29 November. Three of the four worked examples went up for review on 30 November and were approved the same day, with small requests. I made the requested changes that night. On 1 December I merged #74510, so the librbd settings and exclusive locks pages are the first Block pages in the new shape on main, and both are now live on docs.ceph.com. The door page in #74511 needs one more update with main, which can now go ahead, and I have started the fourth example, the kernel module page. The page splits, the troubleshooting page and the shared procedures have not started.",
-   "next": "Land #74511 after one more update with main. Finish the kernel module page as the fourth worked example. The other 39 pages then follow in the same shape.",
+   "summary": "Mapping the 43 Block pages on 1 November found errors on the live pages, so corrections came first. All 9 corrections PRs have merged, the last two on 29 November. Three of the four worked examples went up for review on 30 November and were approved the same day, with small requests. I made the requested changes that night. On 1 December I merged #74510, so the librbd settings and exclusive locks pages are the first Block pages in the new shape on main, and both are now live on docs.ceph.com. The door page in #74511 has a review question of 2 December for me to answer and needs one more update with main, which can now go ahead. I have started the fourth example, the kernel module page. The page splits, the troubleshooting page and the shared procedures have not started.",
+   "next": "Answer the review question on #74511 and land it after one more update with main. Finish the kernel module page as the fourth worked example. The other 39 pages then follow in the same shape.",
    "done": 1,
    "in_review": 0,
    "in_progress": 1,
@@ -212,7 +212,7 @@
     {
      "item": "Four pages will be the worked examples for the rest: the Block door page, a concept page on exclusive locks, a reference page on the librbd settings, and a procedure page on the kernel module.",
      "status": "in progress",
-     "prs": "#74510 (merged 1 December) and #74511 (one more update with main to come). The kernel module page is under way, now that #74150 has merged."
+     "prs": "#74510 (merged 1 December) and #74511 (a review question to answer, and one more update with main to come). The kernel module page is under way, now that #74150 has merged."
     },
     {
      "item": "Nine long pages become about thirty, one task each, in the new page structure.",
@@ -253,7 +253,7 @@
    "start": "2027-01-01",
    "end": "2027-03-31",
    "status_text": "Started early: Operate corrections mostly merged",
-   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 28 of the 31 corrections PRs have merged. The last one still open was brought up to date with main on 30 November, with the review suggestion of 27 November taken, and it needs one more update with main, which can now go ahead. A review suggestion of 1 December is mine to answer. CephFS, RGW and the OSD management guide have not started.",
+   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 28 of the 31 corrections PRs have merged. The last one still open was brought up to date with main on 30 November, with the review suggestion of 27 November taken, and it needs one more update with main, which can now go ahead. A review suggestion of 1 December, which a second reviewer supported on 2 December, is mine to answer. CephFS, RGW and the OSD management guide have not started.",
    "next": "Answer the review suggestion on #72867 and bring it up to date with main once more. The Squid copy of the stretch mode fix (#74301) needs to merge before Squid's planned end of life on 2 December, and its merge was asked for on 29 November. Then check the last 18 Operate pages, data placement first, and reshape the section.",
    "done": 0,
    "in_review": 1,
@@ -405,7 +405,7 @@
    "prs_merged": 12,
    "prs_open": 1,
    "status": "All checked, 2 of 43 pages in the new shape",
-   "next_step": "Land #74511 after one more update with main. Finish the kernel module page as the fourth example, which I started on 1 December. The other 39 pages then follow in the same shape.",
+   "next_step": "Answer the review question on #74511 and land it after one more update with main. Finish the kernel module page as the fourth example, which I started on 1 December. The other 39 pages then follow in the same shape.",
    "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. The fourth, the kernel module page, is under way: #74150, which changes the same page and which I approved, merged on 1 December."
   },
   {
@@ -573,15 +573,15 @@
    "door": "Docs tooling",
    "state": "Open",
    "stage": "With me",
-   "review": "Awaiting review",
+   "review": "Approved",
    "branch": "main",
    "opened": "2026-12-01",
    "merged": "",
    "closed": "",
-   "days_open": 0,
+   "days_open": 1,
    "days_quiet": 0,
    "summary": "Adds the Ceph Release Manager page to the table of contents of the developer docs, so that the docs build passes again and the latest docs on docs.ceph.com can refresh.",
-   "next": "The same change reached main on 1 December in #74684, and the latest docs on docs.ceph.com have refreshed. This PR now adds nothing to main.",
+   "next": "Approved on 2 December. The same change reached main on 1 December in #74684, so this PR adds nothing to main, and the latest docs on docs.ceph.com have refreshed.",
    "depends_on": "",
    "batch": "Live check follow-ups"
   },
@@ -597,10 +597,10 @@
    "opened": "2026-11-30",
    "merged": "",
    "closed": "",
-   "days_open": 1,
+   "days_open": 2,
    "days_quiet": 0,
    "summary": "Rebuilds the Ceph Block Device page, the door to the Block pages, so that readers can see what the pages cover and go straight to the one they need.",
-   "next": "It needs one more update with main, which can now go ahead.",
+   "next": "A review question of 2 December is mine to answer, and it needs one more update with main, which can now go ahead.",
    "depends_on": "",
    "batch": "Block: worked examples"
   },
@@ -616,8 +616,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 6,
-   "days_quiet": 6,
+   "days_open": 7,
+   "days_quiet": 7,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Tentacle docs.",
    "next": "Approved and waiting to be merged into the Tentacle branch.",
    "depends_on": "",
@@ -635,8 +635,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 6,
-   "days_quiet": 6,
+   "days_open": 7,
+   "days_quiet": 7,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Umbrella docs.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -654,8 +654,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 6,
-   "days_quiet": 0,
+   "days_open": 7,
+   "days_quiet": 1,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Squid docs.",
    "next": "Approved, and its merge into Squid was asked for on 29 November, ahead of Squid's planned end of life on 2 December.",
    "depends_on": "",
@@ -673,10 +673,10 @@
    "opened": "2026-10-20",
    "merged": "",
    "closed": "",
-   "days_open": 42,
+   "days_open": 43,
    "days_quiet": 0,
    "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
-   "next": "One more update with main can now go ahead, and one review suggestion of 1 December is mine to answer.",
+   "next": "A review suggestion of 1 December, which a second reviewer supported on 2 December, is mine to answer. One more update with main can now go ahead.",
    "depends_on": "",
    "batch": "Operate corrections: Manager pages"
   },
@@ -692,8 +692,8 @@
    "opened": "2026-10-15",
    "merged": "",
    "closed": "",
-   "days_open": 47,
-   "days_quiet": 30,
+   "days_open": 48,
+   "days_quiet": 31,
    "summary": "Rebuilds the page on deploying a new cluster as one procedure, from the requirements to a checked cluster.",
    "next": "I will mark it ready for review, and #74254, which builds on it, is meant to merge after it.",
    "depends_on": "",
@@ -711,8 +711,8 @@
    "opened": "2026-10-13",
    "merged": "",
    "closed": "",
-   "days_open": 49,
-   "days_quiet": 30,
+   "days_open": 50,
+   "days_quiet": 31,
    "summary": "Rewrites the page on converting an existing cluster to cephadm as one procedure, with checks and troubleshooting.",
    "next": "The step for tracker 74405 was added on 1 November, so I will check it and mark the draft ready for review.",
    "depends_on": "",
@@ -730,8 +730,8 @@
    "opened": "2026-10-06",
    "merged": "",
    "closed": "",
-   "days_open": 56,
-   "days_quiet": 44,
+   "days_open": 57,
+   "days_quiet": 45,
    "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -1814,21 +1814,21 @@
    "prs": "#74301",
    "since": "2026-11-25",
    "due": "2026-12-02",
-   "days_open": 6,
-   "days_to_due": 1
+   "days_open": 7,
+   "days_to_due": 0
   },
   {
    "id": "r02",
    "type": "Dependency",
    "title": "Block reshape depends on the worked examples",
-   "detail": "The other 39 Block pages will follow the shape of four worked examples. Two of them, the librbd settings and exclusive locks pages, merged on 1 December in #74510 and are the first Block pages in the new shape on main. The Block door page in #74511 needs one more update with main, which can now go ahead. I have started the fourth, the kernel module page, now that #74150 has merged.",
+   "detail": "The other 39 Block pages will follow the shape of four worked examples. Two of them, the librbd settings and exclusive locks pages, merged on 1 December in #74510 and are the first Block pages in the new shape on main. The Block door page in #74511 has a review question of 2 December for me to answer, and it needs one more update with main, which can now go ahead. I have started the fourth, the kernel module page, now that #74150 has merged.",
    "impact": "High",
    "owner": "Me",
-   "next_step": "I will bring #74511 up to date with main and finish the kernel module page.",
+   "next_step": "I will answer the review question on #74511, bring it up to date with main and finish the kernel module page.",
    "prs": "#74510, #74511",
    "since": "2026-11-30",
    "due": "",
-   "days_open": 1,
+   "days_open": 2,
    "days_to_due": null
   },
   {
@@ -1842,7 +1842,7 @@
    "prs": "#72729, #72640, #74254",
    "since": "2026-11-01",
    "due": "",
-   "days_open": 30,
+   "days_open": 31,
    "days_to_due": null
   },
   {
@@ -1856,21 +1856,21 @@
    "prs": "#72430, #74302, #74303",
    "since": "2026-10-11",
    "due": "",
-   "days_open": 51,
+   "days_open": 52,
    "days_to_due": null
   },
   {
    "id": "r07",
    "type": "Dependency",
    "title": "Last Operate correction needs one more update",
-   "detail": "#72867, which corrects eight Manager module pages, is the last open Operate corrections PR, and it holds the start of the Operate reshape. On 30 November I brought it up to date with main and took the review suggestion of 27 November. It needs one more update with main, which can now go ahead, and a review suggestion of 1 December is mine to answer.",
+   "detail": "#72867, which corrects eight Manager module pages, is the last open Operate corrections PR, and it holds the start of the Operate reshape. On 30 November I brought it up to date with main and took the review suggestion of 27 November. It needs one more update with main, which can now go ahead, and a review suggestion of 1 December, which a second reviewer supported on 2 December, is mine to answer.",
    "impact": "Medium",
    "owner": "Me",
    "next_step": "I will answer the review suggestion and bring #72867 up to date with main. Once it merges, I will check the last 18 Operate pages, data placement first.",
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
-   "days_open": 4,
+   "days_open": 5,
    "days_to_due": null
   },
   {
@@ -1884,7 +1884,7 @@
    "prs": "#71380, #40844",
    "since": "2026-11-09",
    "due": "",
-   "days_open": 22,
+   "days_open": 23,
    "days_to_due": null
   },
   {
@@ -1898,7 +1898,7 @@
    "prs": "#69334, #70314, #72111, #72420",
    "since": "2026-10-13",
    "due": "",
-   "days_open": 49,
+   "days_open": 50,
    "days_to_due": null
   },
   {
@@ -1912,7 +1912,7 @@
    "prs": "#74310, #74400",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 8,
+   "days_open": 9,
    "days_to_due": null
   },
   {
@@ -1926,7 +1926,7 @@
    "prs": "#71609",
    "since": "2026-11-22",
    "due": "",
-   "days_open": 9,
+   "days_open": 10,
    "days_to_due": null
   },
   {
@@ -1940,7 +1940,7 @@
    "prs": "#71882",
    "since": "2026-09-30",
    "due": "",
-   "days_open": 62,
+   "days_open": 63,
    "days_to_due": null
   },
   {
@@ -1954,7 +1954,7 @@
    "prs": "#71882, #74514",
    "since": "2026-11-28",
    "due": "",
-   "days_open": 3,
+   "days_open": 4,
    "days_to_due": null
   }
  ],
@@ -2203,6 +2203,16 @@
    "date": "2026-12-01",
    "event": "The same one-line fix as my #74673 merged in #74684, and the latest docs on docs.ceph.com refreshed, so my merges of 30 November and 1 December are now published there.",
    "prs": "#74684, #74673"
+  },
+  {
+   "date": "2026-12-01",
+   "event": "A check of the live pages that evening found my merges of 30 November and 1 December published, with no navigation or link problems.",
+   "prs": "#74304, #74305, #74306, #74307, #74308, #74510"
+  },
+  {
+   "date": "2026-12-02",
+   "event": "Reviews came in on three of my PRs. #74673 was approved, though it now adds nothing to main. On #72867 a second reviewer supported the review suggestion of 1 December, and on #74511 a review question came for me to answer.",
+   "prs": "#74673, #72867, #74511"
   }
  ],
  "weekly": [
@@ -2281,6 +2291,27 @@
  ],
  "activity": [
   {
+   "at": "2026-12-02 05:18",
+   "date": "2026-12-02",
+   "number": 74511,
+   "title": "doc/rbd: rebuild the Ceph Block Device page",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-12-02 05:17",
+   "date": "2026-12-02",
+   "number": 72867,
+   "title": "doc/mgr: correct the telemetry, crash and other module pages",
+   "event": "Review comment"
+  },
+  {
+   "at": "2026-12-02 05:14",
+   "date": "2026-12-02",
+   "number": 74673,
+   "title": "doc/dev: add the Ceph Release Manager page to the toctree",
+   "event": "Approved"
+  },
+  {
    "at": "2026-12-01 14:29",
    "date": "2026-12-01",
    "number": 72867,
@@ -2309,24 +2340,10 @@
    "event": "Review comment"
   },
   {
-   "at": "2026-12-01 01:31",
-   "date": "2026-12-01",
-   "number": 72867,
-   "title": "doc/mgr: correct the telemetry, crash and other module pages",
-   "event": "Review comment"
-  },
-  {
    "at": "2026-12-01 01:27",
    "date": "2026-12-01",
    "number": 74510,
    "title": "doc/rbd: rewrite the librbd settings and exclusive locks pages",
-   "event": "Review comment"
-  },
-  {
-   "at": "2026-12-01 01:26",
-   "date": "2026-12-01",
-   "number": 74511,
-   "title": "doc/rbd: rebuild the Ceph Block Device page",
    "event": "Review comment"
   },
   {
