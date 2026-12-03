@@ -1,8 +1,8 @@
 {
  "meta": {
-  "as_of": "2026-12-02T13:07:00Z",
-  "as_of_text": "2 December 2026, 13:07 UTC",
-  "today": "2026-12-02",
+  "as_of": "2026-12-03T00:50:00Z",
+  "as_of_text": "3 December 2026, 00:50 UTC",
+  "today": "2026-12-03",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 2,
   "steps_total": 4
@@ -45,16 +45,16 @@
   },
   "withme": {
    "label": "Next move mine",
-   "value": 2,
+   "value": 3,
    "total": 9,
-   "pct": 22.2,
+   "pct": 33.3,
    "definition": "Open PRs whose next move is mine, such as a reply to a review comment, a draft to put up for review or an approved PR to merge."
   },
   "waiting": {
    "label": "With reviewers or waiting to merge",
-   "value": 7,
+   "value": 6,
    "total": 9,
-   "pct": 77.8,
+   "pct": 66.7,
    "definition": "Open PRs waiting for a review, a merge or another PR to land first. Approved PRs on the release branches count here until they are merged."
   },
   "opfixes": {
@@ -99,29 +99,24 @@
  },
  "focus": [
   "On 2 December I answered the review points on #74511 and #72867 and brought both up to date with main, so both are in review again. I also opened #74741, which corrects two facts on the kernel module page before I reshape it as the fourth Block worked example, and I closed #74673, as the same change had already reached main.",
-  "This week's priority is to land #74511, #72867 and #74741 once they are approved. The Squid copy of the stretch mode fix (#74301) needs to merge before Squid's planned end of life on 2 December, and its merge was asked for on 29 November.",
+  "This week's priority is to land #74511, #72867 and #74741 once they are approved. The Squid copy of the stretch mode fix (#74301) did not merge before Squid's planned end of life on 2 December, and I will decide whether to close it.",
   "#74510, merged on 1 December, made the librbd settings and exclusive locks pages the first Block pages in the new shape on main, and both are live on docs.ceph.com. Next come the kernel module example, my review of the RGW quick start for Start Here (#74514), the two Deploy rewrites still in draft and the last 18 Operate pages to check."
  ],
  "dates": [
   {
-   "date": "2026-12-02",
-   "label": "Squid's planned end of life",
-   "days": 0
-  },
-  {
    "date": "2026-12-31",
    "label": "End of the planned window for step 2",
-   "days": 29
+   "days": 28
   },
   {
    "date": "2027-01-01",
    "label": "Step 3 starts",
-   "days": 30
+   "days": 29
   },
   {
    "date": "2027-04-01",
    "label": "Step 4 starts",
-   "days": 120
+   "days": 119
   }
  ],
  "steps": [
@@ -254,7 +249,7 @@
    "end": "2027-03-31",
    "status_text": "Started early: Operate corrections mostly merged",
    "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 28 of the 31 corrections PRs have merged. The last one still open, #72867, was brought up to date with main again on 2 December, with the review suggestion of 1 December taken, and it is in review again. CephFS, RGW and the OSD management guide have not started.",
-   "next": "Land #72867 once it is approved. The Squid copy of the stretch mode fix (#74301) needs to merge before Squid's planned end of life on 2 December, and its merge was asked for on 29 November. Then check the last 18 Operate pages, data placement first, and reshape the section.",
+   "next": "Land #72867 once it is approved. The Squid copy of the stretch mode fix (#74301) did not merge before Squid's planned end of life on 2 December, and I will decide whether to close it. Then check the last 18 Operate pages, data placement first, and reshape the section.",
    "done": 0,
    "in_review": 1,
    "in_progress": 0,
@@ -546,7 +541,7 @@
  "pipeline": [
   {
    "stage": "With me",
-   "count": 2
+   "count": 3
   },
   {
    "stage": "In review",
@@ -558,7 +553,7 @@
   },
   {
    "stage": "Approved, awaiting merge",
-   "count": 4
+   "count": 3
   },
   {
    "stage": "Draft",
@@ -578,8 +573,8 @@
    "opened": "2026-12-02",
    "merged": "",
    "closed": "",
-   "days_open": 0,
-   "days_quiet": 0,
+   "days_open": 1,
+   "days_quiet": 1,
    "summary": "Corrects two facts on the kernel module page for clients on Tentacle or later. A new note says what mapping an image needs: a client kernel from Linux 5.11, or a distribution kernel with the same support, and Monitors with v2 addresses. The kernel log example under Cluster Features now shows the lines that those kernels print.",
    "next": "In review. Once it has merged, I will reshape the kernel module page as the fourth Block worked example.",
    "depends_on": "",
@@ -597,8 +592,8 @@
    "opened": "2026-11-30",
    "merged": "",
    "closed": "",
-   "days_open": 2,
-   "days_quiet": 0,
+   "days_open": 3,
+   "days_quiet": 1,
    "summary": "Rebuilds the Ceph Block Device page, the door to the Block pages, so that readers can see what the pages cover and go straight to the one they need.",
    "next": "On 2 December I answered the review question and brought it up to date with main. It is in review again.",
    "depends_on": "",
@@ -616,8 +611,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 7,
-   "days_quiet": 7,
+   "days_open": 8,
+   "days_quiet": 8,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Tentacle docs.",
    "next": "Approved and waiting to be merged into the Tentacle branch.",
    "depends_on": "",
@@ -635,8 +630,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 7,
-   "days_quiet": 7,
+   "days_open": 8,
+   "days_quiet": 8,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Umbrella docs.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -648,14 +643,14 @@
    "url": "https://github.com/ceph/ceph/pull/74301",
    "door": "Operate",
    "state": "Open",
-   "stage": "Approved, awaiting merge",
+   "stage": "With me",
    "review": "Approved",
    "branch": "Squid",
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 7,
-   "days_quiet": 1,
+   "days_open": 8,
+   "days_quiet": 2,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Squid docs.",
    "next": "Approved, and its merge into Squid was asked for on 29 November, ahead of Squid's planned end of life on 2 December.",
    "depends_on": "",
@@ -673,8 +668,8 @@
    "opened": "2026-10-20",
    "merged": "",
    "closed": "",
-   "days_open": 43,
-   "days_quiet": 0,
+   "days_open": 44,
+   "days_quiet": 1,
    "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
    "next": "On 2 December I took the review suggestion of 1 December and brought it up to date with main. It is in review again.",
    "depends_on": "",
@@ -692,8 +687,8 @@
    "opened": "2026-10-15",
    "merged": "",
    "closed": "",
-   "days_open": 48,
-   "days_quiet": 31,
+   "days_open": 49,
+   "days_quiet": 32,
    "summary": "Rebuilds the page on deploying a new cluster as one procedure, from the requirements to a checked cluster.",
    "next": "I will mark it ready for review, and #74254, which builds on it, is meant to merge after it.",
    "depends_on": "",
@@ -711,8 +706,8 @@
    "opened": "2026-10-13",
    "merged": "",
    "closed": "",
-   "days_open": 50,
-   "days_quiet": 31,
+   "days_open": 51,
+   "days_quiet": 32,
    "summary": "Rewrites the page on converting an existing cluster to cephadm as one procedure, with checks and troubleshooting.",
    "next": "The step for tracker 74405 was added on 1 November, so I will check it and mark the draft ready for review.",
    "depends_on": "",
@@ -730,8 +725,8 @@
    "opened": "2026-10-06",
    "merged": "",
    "closed": "",
-   "days_open": 57,
-   "days_quiet": 45,
+   "days_open": 58,
+   "days_quiet": 46,
    "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -1824,17 +1819,17 @@
  "risks": [
   {
    "id": "r01",
-   "type": "Risk",
-   "title": "Squid stretch mode fix before end of life",
-   "detail": "#74301 carries the approved stretch mode corrections to the Squid docs. Several Squid backports were closed on 27 November, but review confirmed the same day that Squid can still take this one. Squid reaches its planned end of life on 2 December, and if #74301 has not merged by then, the Squid docs are likely to keep the uncorrected Stretch Clusters page.",
+   "type": "Issue",
+   "title": "Squid stretch mode fix did not merge before end of life",
+   "detail": "#74301 carries the approved stretch mode corrections to the Squid docs. Several Squid backports were closed on 27 November, but review confirmed the same day that Squid can still take this one. Squid reached its planned end of life on 2 December before #74301 merged, so the Squid docs are likely to keep the uncorrected Stretch Clusters page unless it still merges.",
    "impact": "High",
-   "owner": "Release team",
-   "next_step": "I asked for it to be merged into Squid on 29 November. If it has not merged by 2 December, I will decide whether to close it.",
+   "owner": "Me",
+   "next_step": "I asked for it to be merged into Squid on 29 November. It did not merge by 2 December, so I will decide whether to close it.",
    "prs": "#74301",
    "since": "2026-11-25",
    "due": "2026-12-02",
-   "days_open": 7,
-   "days_to_due": 0
+   "days_open": 8,
+   "days_to_due": -1
   },
   {
    "id": "r02",
@@ -1847,7 +1842,7 @@
    "prs": "#74510, #74511, #74741",
    "since": "2026-11-30",
    "due": "",
-   "days_open": 2,
+   "days_open": 3,
    "days_to_due": null
   },
   {
@@ -1861,7 +1856,7 @@
    "prs": "#72729, #72640, #74254",
    "since": "2026-11-01",
    "due": "",
-   "days_open": 31,
+   "days_open": 32,
    "days_to_due": null
   },
   {
@@ -1875,7 +1870,7 @@
    "prs": "#72430, #74302, #74303",
    "since": "2026-10-11",
    "due": "",
-   "days_open": 52,
+   "days_open": 53,
    "days_to_due": null
   },
   {
@@ -1889,7 +1884,7 @@
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
-   "days_open": 5,
+   "days_open": 6,
    "days_to_due": null
   },
   {
@@ -1903,7 +1898,7 @@
    "prs": "#71380, #40844",
    "since": "2026-11-09",
    "due": "",
-   "days_open": 23,
+   "days_open": 24,
    "days_to_due": null
   },
   {
@@ -1917,7 +1912,7 @@
    "prs": "#69334, #70314, #72111, #72420",
    "since": "2026-10-13",
    "due": "",
-   "days_open": 50,
+   "days_open": 51,
    "days_to_due": null
   },
   {
@@ -1931,7 +1926,7 @@
    "prs": "#74310, #74400",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 9,
+   "days_open": 10,
    "days_to_due": null
   },
   {
@@ -1945,7 +1940,7 @@
    "prs": "#71609",
    "since": "2026-11-22",
    "due": "",
-   "days_open": 10,
+   "days_open": 11,
    "days_to_due": null
   },
   {
@@ -1959,7 +1954,7 @@
    "prs": "#71882",
    "since": "2026-09-30",
    "due": "",
-   "days_open": 63,
+   "days_open": 64,
    "days_to_due": null
   },
   {
@@ -1973,7 +1968,7 @@
    "prs": "#71882, #74514",
    "since": "2026-11-28",
    "due": "",
-   "days_open": 4,
+   "days_open": 5,
    "days_to_due": null
   }
  ],
