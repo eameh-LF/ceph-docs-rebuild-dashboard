@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-03T07:05:00Z",
-  "as_of_text": "3 December 2026, 07:05 UTC",
+  "as_of": "2026-12-03T13:05:00Z",
+  "as_of_text": "3 December 2026, 13:05 UTC",
   "today": "2026-12-03",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 2,
@@ -31,30 +31,30 @@
   },
   "merged": {
    "label": "Pull requests merged",
-   "value": 55,
+   "value": 56,
    "total": 66,
-   "pct": 83.3,
+   "pct": 84.8,
    "definition": "PRs I have opened on ceph/ceph since the proposal of 14 September 2026 that have merged, out of all I have opened since then. PRs closed without merging stay in the total."
   },
   "open": {
    "label": "Open pull requests",
-   "value": 8,
+   "value": 6,
    "total": 66,
-   "pct": 12.1,
+   "pct": 9.1,
    "definition": "PRs I have opened since 14 September 2026 that are still open, drafts and release branch copies included."
   },
   "withme": {
    "label": "Next move mine",
-   "value": 5,
-   "total": 8,
-   "pct": 62.5,
+   "value": 2,
+   "total": 6,
+   "pct": 33.3,
    "definition": "Open PRs whose next move is mine, such as a reply to a review comment, a draft to put up for review or an approved PR to merge."
   },
   "waiting": {
    "label": "With reviewers or waiting to merge",
-   "value": 3,
-   "total": 8,
-   "pct": 37.5,
+   "value": 4,
+   "total": 6,
+   "pct": 66.7,
    "definition": "Open PRs waiting for a review, a merge or another PR to land first. Approved PRs on the release branches count here until they are merged."
   },
   "opfixes": {
@@ -66,9 +66,9 @@
   },
   "blockfixes": {
    "label": "Block corrections merged",
-   "value": 9,
+   "value": 10,
    "total": 10,
-   "pct": 90.0,
+   "pct": 100.0,
    "definition": "Corrections PRs for the Block pages that have merged, out of all that were opened for those pages. Follow-ups that build on a correction are not counted."
   },
   "errors": {
@@ -88,18 +88,18 @@
   "drafts": {
    "label": "Drafts",
    "value": 2,
-   "total": 8,
-   "pct": 25.0,
+   "total": 6,
+   "pct": 33.3,
    "definition": ""
   }
  },
  "deltas": {
-  "merged_14d": 34,
+  "merged_14d": 35,
   "opened_14d": 19
  },
  "focus": [
-  "On 3 December #74511 merged, so the Block door page is the third Block page in the new shape on main, and it is live on docs.ceph.com. The same day #74741, the correction to the kernel module page, was approved, and #72867 was approved with review suggestions to address before it merges.",
-  "This week's priority is to merge #74741 and put the kernel module page up for review in its new shape, as the fourth Block worked example, and to address the review suggestions on #72867 so that it can merge. The Squid copy of the stretch mode fix (#74301) did not merge before Squid's planned end of life on 2 December, and I will decide whether to close it.",
+  "On 3 December #74511 merged, so the Block door page is the third Block page in the new shape on main, and it is live on docs.ceph.com. The same day #74741, the correction to the kernel module page, merged and is live, and I addressed the review suggestions on #72867, so it is in review again. I also closed the Squid copy of the stretch mode fix (#74301), as Squid had passed its planned end of life.",
+  "This week's priority is to put the kernel module page up for review in its new shape, as the fourth Block worked example, and to merge #72867 once the updated version is approved.",
   "Next come my review of the RGW quick start for Start Here (#74514), the two Deploy rewrites still in draft and the last 18 Operate pages to check."
  ],
  "dates": [
@@ -190,8 +190,8 @@
    "start": "2026-11-01",
    "end": "2026-12-31",
    "status_text": "In progress: three of four worked examples merged",
-   "summary": "Mapping the 43 Block pages on 1 November found errors on the live pages, so corrections came first. All 9 corrections PRs from that mapping have merged, the last two on 29 November. Three of the four worked examples went up for review on 30 November and were approved the same day, with small requests. I made the requested changes that night. On 1 December I merged #74510, so the librbd settings and exclusive locks pages are the first Block pages in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on the door page in #74511 and brought it up to date with main, and it merged on 3 December, so it is now live too. For the fourth example, the kernel module page, #74741 corrects two facts first. It went up for review on 2 December and was approved on 3 December. The page splits, the troubleshooting page and the shared procedures have not started.",
-   "next": "Merge #74741, then put the kernel module page up for review in its new shape as the fourth worked example. The other 39 pages then follow in the same shape.",
+   "summary": "Mapping the 43 Block pages on 1 November found errors on the live pages, so corrections came first. All 9 corrections PRs from that mapping have merged, the last two on 29 November. Three of the four worked examples went up for review on 30 November and were approved the same day, with small requests. I made the requested changes that night. On 1 December I merged #74510, so the librbd settings and exclusive locks pages are the first Block pages in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on the door page in #74511 and brought it up to date with main, and it merged on 3 December, so it is now live too. For the fourth example, the kernel module page, #74741 corrected two facts first. It went up for review on 2 December and merged on 3 December, so all 10 Block corrections PRs have merged. The page splits, the troubleshooting page and the shared procedures have not started.",
+   "next": "Put the kernel module page up for review in its new shape as the fourth worked example. The other 39 pages then follow in the same shape.",
    "done": 1,
    "in_review": 0,
    "in_progress": 1,
@@ -207,7 +207,7 @@
     {
      "item": "Four pages will be the worked examples for the rest: the Block door page, a concept page on exclusive locks, a reference page on the librbd settings, and a procedure page on the kernel module.",
      "status": "in progress",
-     "prs": "#74510 (merged 1 December), #74511 (merged 3 December) and #74741 (a correction to the kernel module page, approved 3 December). The kernel module page is reshaped after #74741."
+     "prs": "#74510 (merged 1 December), #74511 (merged 3 December) and #74741 (a correction to the kernel module page, merged 3 December). The kernel module page is reshaped next."
     },
     {
      "item": "Nine long pages become about thirty, one task each, in the new page structure.",
@@ -248,8 +248,8 @@
    "start": "2027-01-01",
    "end": "2027-03-31",
    "status_text": "Started early: Operate corrections mostly merged",
-   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 28 of the 31 corrections PRs have merged. The last one still open, #72867, was brought up to date with main again on 2 December, with the review suggestion of 1 December taken, and it was approved on 3 December with review suggestions to address before it merges. CephFS, RGW and the OSD management guide have not started.",
-   "next": "Address the review suggestions on #72867 and merge it. The Squid copy of the stretch mode fix (#74301) did not merge before Squid's planned end of life on 2 December, and I will decide whether to close it. Then check the last 18 Operate pages, data placement first, and reshape the section.",
+   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 28 of the 31 corrections PRs have merged. The last one still open, #72867, was brought up to date with main again on 2 December, with the review suggestion of 1 December taken, and it was approved on 3 December with review suggestions to address before it merges. I addressed them the same day, so it is in review again. The Squid copy of the stretch mode fix, #74301, was closed on 3 December, as Squid had passed its planned end of life. CephFS, RGW and the OSD management guide have not started.",
+   "next": "Merge #72867 once the updated version is approved. Then check the last 18 Operate pages, data placement first, and reshape the section.",
    "done": 0,
    "in_review": 1,
    "in_progress": 0,
@@ -260,7 +260,7 @@
     {
      "item": "Operate: before reshaping it, I am correcting what is wrong first, a batch at a time, with every command checked against the source.",
      "status": "in review",
-     "prs": "Merged between 18 October and 29 November: #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741, #72861, #72862, #72863, #72864, #72865, #72866, #72868, #72869, #72883, #72917, #72918, #73009, #73010, #73011, #73012, #73013, #73015, #73017, #73117. Approved on 3 December, with review suggestions to address: #72867. Closed on 22 November: #73014, #73016. Stretch mode fixes for the release branches, approved 25 November: #74301, #74302, #74303. Follow-ups merged on 30 November: #74304, #74305, #74307."
+     "prs": "Merged between 18 October and 29 November: #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741, #72861, #72862, #72863, #72864, #72865, #72866, #72868, #72869, #72883, #72917, #72918, #73009, #73010, #73011, #73012, #73013, #73015, #73017, #73117. In review again, after I addressed the review suggestions of 3 December: #72867. Closed on 22 November: #73014, #73016. Stretch mode fixes for the release branches, approved 25 November: #74302 and #74303, and #74301, closed on 3 December after Squid's planned end of life. Follow-ups merged on 30 November: #74304, #74305, #74307."
     },
     {
      "item": "Check the remaining 18 Operate pages, then reshape the section.",
@@ -382,10 +382,10 @@
    "pct_checked": 75.0,
    "pct_reshaped": 0.0,
    "prs_merged": 31,
-   "prs_open": 4,
+   "prs_open": 3,
    "status": "Corrections mostly merged, 18 pages to check",
-   "next_step": "Address the review suggestions on #72867, the last corrections PR, and merge it. Then check the last 18 pages, starting with the 15 data placement pages, and reshape the section.",
-   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 28 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, was brought up to date with main again on 2 December, with the review suggestions of 27 November and 1 December taken, and it was approved on 3 December with review suggestions to address before it merges. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. The stretch mode fixes for the release branches are approved (#74301 to #74303). The Umbrella and Tentacle copies are waiting to be merged. The Squid copy did not merge before Squid's planned end of life on 2 December, so I will decide whether to close it."
+   "next_step": "Merge #72867, the last corrections PR, once the updated version is approved. Then check the last 18 pages, starting with the 15 data placement pages, and reshape the section.",
+   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 28 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, was brought up to date with main again on 2 December, with the review suggestions of 27 November and 1 December taken, and it was approved on 3 December with review suggestions to address before it merges. I addressed them the same day, so it is in review again. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. The stretch mode fixes for the release branches are approved (#74301 to #74303). The Umbrella and Tentacle copies are waiting to be merged. The Squid copy did not merge before Squid's planned end of life on 2 December, and I closed it on 3 December."
   },
   {
    "area": "Door 4 Block",
@@ -397,11 +397,11 @@
    "remaining": 0,
    "pct_checked": 100.0,
    "pct_reshaped": 7.0,
-   "prs_merged": 13,
-   "prs_open": 1,
+   "prs_merged": 14,
+   "prs_open": 0,
    "status": "All checked, 3 of 43 pages in the new shape",
-   "next_step": "Merge #74741, then put the kernel module page up for review in its new shape, as the fourth example. The other 39 pages then follow in the same shape.",
-   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth, the kernel module page, is under way: drafting it found two facts on the live page to correct first, and #74741 went up for review on 2 December and was approved on 3 December."
+   "next_step": "Put the kernel module page up for review in its new shape, as the fourth example. The other 39 pages then follow in the same shape.",
+   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth, the kernel module page, is under way: drafting it found two facts on the live page to correct first, and #74741, which corrects them, went up for review on 2 December and merged on 3 December."
   },
   {
    "area": "Door 4 File",
@@ -534,18 +534,18 @@
   },
   {
    "label": "Block",
-   "merged": 9,
+   "merged": 10,
    "total": 10
   }
  ],
  "pipeline": [
   {
    "stage": "With me",
-   "count": 5
+   "count": 2
   },
   {
    "stage": "In review",
-   "count": 0
+   "count": 1
   },
   {
    "stage": "Waiting on another PR",
@@ -561,25 +561,6 @@
   }
  ],
  "prs": [
-  {
-   "number": 74741,
-   "title": "doc/rbd: correct the Kernel Module Operations page",
-   "url": "https://github.com/ceph/ceph/pull/74741",
-   "door": "Block",
-   "state": "Open",
-   "stage": "With me",
-   "review": "Approved",
-   "branch": "main",
-   "opened": "2026-12-02",
-   "merged": "",
-   "closed": "",
-   "days_open": 1,
-   "days_quiet": 0,
-   "summary": "Corrects two facts on the kernel module page for clients on Tentacle or later. A new note says what mapping an image needs: a client kernel from Linux 5.11, or a distribution kernel with the same support, and Monitors with v2 addresses. The kernel log example under Cluster Features now shows the lines that those kernels print.",
-   "next": "Approved on 3 December. I will merge it, then reshape the kernel module page as the fourth Block worked example.",
-   "depends_on": "",
-   "batch": "Block corrections: small fixes"
-  },
   {
    "number": 74303,
    "title": "tentacle: doc/rados: correct the Stretch Clusters page",
@@ -619,32 +600,13 @@
    "batch": "Operate corrections: stretch mode"
   },
   {
-   "number": 74301,
-   "title": "squid: doc/rados: correct the Stretch Clusters page",
-   "url": "https://github.com/ceph/ceph/pull/74301",
-   "door": "Operate",
-   "state": "Open",
-   "stage": "With me",
-   "review": "Approved",
-   "branch": "Squid",
-   "opened": "2026-11-25",
-   "merged": "",
-   "closed": "",
-   "days_open": 8,
-   "days_quiet": 0,
-   "summary": "Brings the Stretch Clusters corrections from #73016 to the Squid docs.",
-   "next": "It did not merge before Squid's planned end of life on 2 December. On 3 December a reviewer suggested closing it, and I will decide whether to do so.",
-   "depends_on": "",
-   "batch": "Operate corrections: stretch mode"
-  },
-  {
    "number": 72867,
    "title": "doc/mgr: correct the telemetry, crash and other module pages",
    "url": "https://github.com/ceph/ceph/pull/72867",
    "door": "Operate",
    "state": "Open",
-   "stage": "With me",
-   "review": "Approved",
+   "stage": "In review",
+   "review": "Earlier version approved",
    "branch": "main",
    "opened": "2026-10-20",
    "merged": "",
@@ -652,7 +614,7 @@
    "days_open": 44,
    "days_quiet": 0,
    "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
-   "next": "Approved on 3 December, with review suggestions to address before it merges. Those are mine to do next.",
+   "next": "I addressed the review suggestions of 3 December the same day, so it is in review again. I will merge it once the updated version is approved.",
    "depends_on": "",
    "batch": "Operate corrections: Manager pages"
   },
@@ -712,6 +674,25 @@
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
    "batch": "Start Here: rebuild"
+  },
+  {
+   "number": 74741,
+   "title": "doc/rbd: correct the Kernel Module Operations page",
+   "url": "https://github.com/ceph/ceph/pull/74741",
+   "door": "Block",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-12-02",
+   "merged": "2026-12-03",
+   "closed": "",
+   "days_open": 1,
+   "days_quiet": null,
+   "summary": "Corrected two facts on the kernel module page for clients on Tentacle or later. A new note says what mapping an image needs: a client kernel from Linux 5.11, or a distribution kernel with the same support, and Monitors with v2 addresses. The kernel log example under Cluster Features now shows the lines that those kernels print.",
+   "next": "Merged on 3 December and now live on docs.ceph.com. Next I will put the kernel module page up for review in its new shape, as the fourth Block worked example.",
+   "depends_on": "",
+   "batch": "Block corrections: small fixes"
   },
   {
    "number": 74673,
@@ -900,6 +881,25 @@
    "days_quiet": null,
    "summary": "Corrected one troubleshooting row on the Stretch Clusters page on main, to say that empty buckets of the zone type count too.",
    "next": "",
+   "depends_on": "",
+   "batch": "Operate corrections: stretch mode"
+  },
+  {
+   "number": 74301,
+   "title": "squid: doc/rados: correct the Stretch Clusters page",
+   "url": "https://github.com/ceph/ceph/pull/74301",
+   "door": "Operate",
+   "state": "Closed",
+   "stage": "Closed",
+   "review": "",
+   "branch": "Squid",
+   "opened": "2026-11-25",
+   "merged": "",
+   "closed": "2026-12-03",
+   "days_open": 8,
+   "days_quiet": null,
+   "summary": "Proposed bringing the Stretch Clusters corrections from #73016 to the Squid docs.",
+   "next": "Closed on 3 December, as a reviewer suggested, because Squid had passed its planned end of life before it merged.",
    "depends_on": "",
    "batch": "Operate corrections: stretch mode"
   },
@@ -1818,27 +1818,13 @@
  ],
  "risks": [
   {
-   "id": "r01",
-   "type": "Issue",
-   "title": "Squid stretch mode fix did not merge before end of life",
-   "detail": "#74301 carries the approved stretch mode corrections to the Squid docs. Several Squid backports were closed on 27 November, but review confirmed the same day that Squid can still take this one. Squid reached its planned end of life on 2 December before #74301 merged, so the Squid docs are likely to keep the uncorrected Stretch Clusters page unless it still merges. On 3 December a reviewer suggested closing it.",
-   "impact": "High",
-   "owner": "Me",
-   "next_step": "I asked for it to be merged into Squid on 29 November, and it did not merge by 2 December. A reviewer suggested closing it on 3 December, and I will decide whether to close it.",
-   "prs": "#74301",
-   "since": "2026-11-25",
-   "due": "2026-12-02",
-   "days_open": 8,
-   "days_to_due": -1
-  },
-  {
    "id": "r02",
    "type": "Dependency",
    "title": "Block reshape depends on the worked examples",
-   "detail": "The other 39 Block pages will follow the shape of four worked examples. Three of them are now on main and live on docs.ceph.com: the librbd settings and exclusive locks pages, merged on 1 December in #74510, and the Block door page, merged on 3 December in #74511. Before I reshape the fourth, the kernel module page, #74741 corrects two facts on it. It was approved on 3 December.",
+   "detail": "The other 39 Block pages will follow the shape of four worked examples. Three of them are on main and live on docs.ceph.com: the librbd settings and exclusive locks pages, merged on 1 December in #74510, and the Block door page, merged on 3 December in #74511. The fourth is the kernel module page. #74741, which corrected two facts on it first, merged on 3 December, so the page can now go up for review in its new shape.",
    "impact": "High",
    "owner": "Me",
-   "next_step": "I will merge #74741, then put the kernel module page up for review in its new shape.",
+   "next_step": "I will put the kernel module page up for review in its new shape.",
    "prs": "#74510, #74511, #74741",
    "since": "2026-11-30",
    "due": "",
@@ -1876,11 +1862,11 @@
   {
    "id": "r07",
    "type": "Dependency",
-   "title": "Last Operate correction approved, with suggestions to address",
-   "detail": "#72867, which corrects eight Manager module pages, is the last open Operate corrections PR, and it holds the start of the Operate reshape. It was approved on 3 December, with review suggestions to address before it merges.",
+   "title": "Last Operate correction in review again",
+   "detail": "#72867, which corrects eight Manager module pages, is the last open Operate corrections PR, and it holds the start of the Operate reshape. It was approved on 3 December with review suggestions to address before it merges. I addressed them the same day, so the updated version is in review again.",
    "impact": "Medium",
    "owner": "Me",
-   "next_step": "I will address the review suggestions, then merge it. Then I will check the last 18 Operate pages, data placement first.",
+   "next_step": "I will merge it once the updated version is approved. Then I will check the last 18 Operate pages, data placement first.",
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
@@ -2257,6 +2243,21 @@
    "date": "2026-12-03",
    "event": "The correction to the kernel module page was approved, and #72867 was approved with review suggestions to address before it merges.",
    "prs": "#74741, #72867"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "The correction to the kernel module page merged and is live on docs.ceph.com. All 10 Block corrections PRs have now merged, and the kernel module page can go up for review in its new shape.",
+   "prs": "#74741"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "I closed the Squid copy of the stretch mode fix, as a reviewer suggested, because Squid had passed its planned end of life.",
+   "prs": "#74301"
+  },
+  {
+   "date": "2026-12-03",
+   "event": "I addressed the review suggestions on #72867, so it is in review again.",
+   "prs": "#72867"
   }
  ],
  "weekly": [
@@ -2328,12 +2329,26 @@
   },
   {
    "week": "2026-11-30",
-   "merged": 7,
+   "merged": 8,
    "opened": 4,
-   "merged_total": 55
+   "merged_total": 56
   }
  ],
  "activity": [
+  {
+   "at": "2026-12-03 09:29",
+   "date": "2026-12-03",
+   "number": 74741,
+   "title": "doc/rbd: correct the Kernel Module Operations page",
+   "event": "Merged"
+  },
+  {
+   "at": "2026-12-03 09:29",
+   "date": "2026-12-03",
+   "number": 74301,
+   "title": "squid: doc/rados: correct the Stretch Clusters page",
+   "event": "Closed"
+  },
   {
    "at": "2026-12-03 04:57",
    "date": "2026-12-03",
