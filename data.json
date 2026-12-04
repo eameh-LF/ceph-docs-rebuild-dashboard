@@ -1,33 +1,37 @@
 {
  "meta": {
-  "as_of": "2026-12-04T10:43:00Z",
-  "as_of_text": "4 December 2026, 10:43 UTC",
+  "as_of": "2026-12-04T13:21:00Z",
+  "as_of_text": "4 December 2026, 13:21 UTC",
   "today": "2026-12-04",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
-  "current_step": 2,
+  "current_step": 1,
+  "current_steps": [
+   1,
+   2
+  ],
   "steps_total": 4
  },
  "kpis": {
   "overall": {
    "label": "Plan deliverables done",
-   "value": 4,
-   "total": 29,
-   "pct": 13.8,
-   "definition": "Deliverables listed under the four steps of the plan that are done, out of all of them. A deliverable that is in review or in progress does not count as done."
+   "value": 5,
+   "total": 33,
+   "pct": 15.2,
+   "definition": "Deliverables listed under the four steps of the plan, as revised on 4 December 2026, that are done, out of all of them. A deliverable that is in review or in progress does not count as done."
   },
   "newshape": {
    "label": "Pages in the new shape",
    "value": 31,
    "total": 616,
    "pct": 5.0,
-   "definition": "Door map pages whose file on main carries the page type line in its header, out of all the pages the door map counts. New pages that the door map does not list are left out."
+   "definition": "Door map pages whose file on main carries the page type line in its header, out of all the pages the door map counts. It covers both kinds of work that the revised plan counts apart: pages rewritten in full, and pages described with a page type and a one-line description, with their text unchanged. New pages that the door map does not list are left out."
   },
   "checked": {
    "label": "Pages checked",
    "value": 131,
    "total": 616,
    "pct": 21.3,
-   "definition": "Door map pages whose facts have been checked against the Ceph source page by page, in an audit or while being rewritten, out of all the pages the door map counts. Checked does not always mean corrected: some corrections are still in review, and a few pages were left as they are after their check."
+   "definition": "Door map pages whose facts have been checked against the Ceph source page by page, in an audit or while being rewritten, out of all the pages the door map counts. Under the revised plan, a page gets a full check only when it is rewritten, so describing a page does not count here. Checked does not always mean corrected: some corrections are still in review, and a few pages were left as they are after their check."
   },
   "merged": {
    "label": "Pull requests merged",
@@ -45,16 +49,16 @@
   },
   "withme": {
    "label": "Next move mine",
-   "value": 3,
+   "value": 2,
    "total": 7,
-   "pct": 42.9,
+   "pct": 28.6,
    "definition": "Open PRs whose next move is mine, such as a reply to a review comment, a draft to put up for review or an approved PR to merge."
   },
   "waiting": {
    "label": "With reviewers or waiting to merge",
-   "value": 4,
+   "value": 5,
    "total": 7,
-   "pct": 57.1,
+   "pct": 71.4,
    "definition": "Open PRs waiting for a review, a merge or another PR to land first. Approved PRs on the release branches count here until they are merged."
   },
   "opfixes": {
@@ -98,197 +102,227 @@
   "opened_14d": 21
  },
  "focus": [
-  "On 3 December #74511 merged, so the Block door page is the third Block page in the new shape on main, and it is live on docs.ceph.com. The same day #74741, the correction to the kernel module page, merged and is live. I opened two small corrections that follow from it, #74794 for the block device quick start and #74798 for the DNS lookup page. #74794 was approved and merged the same day, and it is live. I also closed the Squid copy of the stretch mode fix (#74301), as Squid had passed its planned end of life.",
-  "This week's priority is to put the kernel module page up for review in its new shape, as the fourth Block worked example. I will also answer the two new review comments on #72867 so that it can merge once it is approved.",
-  "Next come my review of the RGW quick start for Start Here (#74514), the two Deploy rewrites still in draft and the last 18 Operate pages to check."
+  "On 4 December I published revised dates for the plan on the plan site. I now keep to the proposal's own split, in one pass. I rewrite only the pages the door map marks for rewriting, about 90 still to do, a group at a time. Every other page gains a page type and a one-line description in batches, with its text unchanged, and I count the two kinds of work apart.",
+  "The new dates are 28 February 2027 for the front door, 31 March 2027 for Block, 31 May 2027 for describing the other user-facing pages, 31 October 2027 to finish and lock it in, and 31 January 2029 for the last rewrites. On 15 February 2027 I will measure what the first description batch and the first Block group took, and reset the later dates once.",
+  "This month I will put up the kernel module page in its new shape and a batch that describes the other 29 Block pages. I keep no more than four of my PRs open on main, so both go up once #72867 and #74798 have merged. On 4 December I answered the last two review comments on #72867, and it is in review again."
  ],
  "dates": [
   {
    "date": "2026-12-31",
-   "label": "End of the planned window for step 2",
+   "label": "Block's December work waits for two PRs to merge",
    "days": 27
   },
   {
-   "date": "2027-01-01",
-   "label": "Step 3 starts",
-   "days": 28
+   "date": "2027-01-15",
+   "label": "Two Deploy rewrites still in draft",
+   "days": 42
+  },
+  {
+   "date": "2027-02-15",
+   "label": "Revised dates rest on rates not yet measured",
+   "days": 73
+  },
+  {
+   "date": "2027-02-28",
+   "label": "End of the planned window for step 1",
+   "days": 86
+  },
+  {
+   "date": "2027-03-31",
+   "label": "End of the planned window for step 2",
+   "days": 117
   },
   {
    "date": "2027-04-01",
-   "label": "Step 4 starts",
+   "label": "Step 3 starts",
    "days": 118
+  },
+  {
+   "date": "2027-06-01",
+   "label": "Step 4 starts",
+   "days": 179
   }
  ],
  "steps": [
   {
    "step": 1,
    "name": "The new front door",
-   "window": "Sep to Oct 2026",
+   "window": "Sep 2026 to Feb 2027",
    "start": "2026-09-14",
-   "end": "2026-10-31",
-   "status_text": "Mostly done",
-   "summary": "The landing page now offers seven ways in, and every existing link still works. Start Here is rebuilt and live, and Deploy is mostly in, with 14 of its 21 pages in the new shape. Five of the seven door pages, the troubleshooting hub and the five headings inside each service are still to do, and the build change for the index and the plain-text copies is on hold.",
-   "next": "Write the five remaining door pages and the troubleshooting hub. Check the two Deploy rewrites still in draft, #72729 and #72640, and put them up for review. Review the RGW quick start for Start Here (tracker 69767), now up in #74514.",
+   "end": "2027-02-28",
+   "status_text": "Mostly done, due by 28 February 2027",
+   "summary": "The landing page offers seven ways in, and every existing link still works. Start Here is live with all 13 of its pages and six new ones, and Deploy is mostly in, with 14 of its 21 pages in the new shape. Two of the seven door pages exist, for Start Here and Deploy. The revised plan moves the end of this step from October 2026 to 28 February 2027. Four more door pages come in January, and the Troubleshoot door page, which is also the troubleshooting hub, in early February. Each service's pages are now grouped by what the reader is doing, then Learn and Look Up, as on the Block page, instead of under five fixed headings. The build change for the index and the plain-text copies moves to step 4, and the hardware survey is dropped.",
+   "next": "In January I will check the two Deploy drafts, #72729 and #72640, put them up for review, and write the door pages for Operate, Storage services, Reference and Develop. The Troubleshoot door page follows in early February.",
    "done": 3,
    "in_review": 0,
    "in_progress": 3,
-   "not_started": 3,
-   "total": 9,
-   "pct": 33,
+   "not_started": 2,
+   "total": 8,
+   "pct": 38,
    "deliverables": [
     {
-     "item": "Rewrite the landing page: seven clear ways in, instead of a feature list.",
+     "item": "Rewrite the landing page: seven ways in, instead of a feature list.",
      "status": "done",
      "prs": "#71882 (merged 29 September), #72564 (merged 13 October), #72430 (Umbrella copy, approved)"
     },
     {
-     "item": "Add seven door pages that point at the existing pages where they already sit. No files move.",
-     "status": "in progress",
-     "prs": "#71882 (Start Here, merged 29 September), #72230 (Deploy, merged 9 October)"
-    },
-    {
-     "item": "Group each service's pages under the same five headings.",
-     "status": "not started",
-     "prs": ""
-    },
-    {
-     "item": "Add one troubleshooting page linking the seven that exist today.",
-     "status": "not started",
-     "prs": ""
-    },
-    {
-     "item": "One build change switches on the index and the plain-text copies.",
-     "status": "not started",
-     "prs": ""
-    },
-    {
-     "item": "Agree the page structure, and walk the map through with the docs team before anything moves.",
-     "status": "in progress",
-     "prs": "#71882 (merged 29 September)"
-    },
-    {
-     "item": "Door 1, Start Here, is rebuilt and live: 22 pages, counting the landing page and the Architecture pages.",
+     "item": "Start Here: all 13 pages, plus six new ones.",
      "status": "done",
      "prs": "#71882 (merged 29 September), #72214 (merged 6 October), #72430 (Umbrella copy, approved)"
     },
     {
-     "item": "Door 2, Deploy, is mostly in.",
+     "item": "Settle the page header in the review of the first door: a one-line description and a page type.",
+     "status": "done",
+     "prs": "#71882 (merged 29 September)"
+    },
+    {
+     "item": "Deploy: 14 of its 21 pages in the new shape, and my two drafts, deploying a new cluster and converting a cluster, checked and put up for review in January.",
      "status": "in progress",
      "prs": "#72230, #72231, #72232 and #72233 (merged 9 October), #72564 (merged 13 October), #72639 (merged 1 November), #72641 (merged 21 November), #74306 (merged 30 November), #72729 and #72640 (drafts)"
     },
     {
-     "item": "Outcome: docs.ceph.com opens on seven clear ways in, and every existing link still works.",
-     "status": "done",
-     "prs": "#71882 (merged 29 September)"
+     "item": "Door pages that list the pages behind each door where they already sit: Start Here and Deploy are done, and Operate, Storage services, Reference and Develop follow in January.",
+     "status": "in progress",
+     "prs": "#71882 (Start Here, merged 29 September), #72230 (Deploy, merged 9 October)"
+    },
+    {
+     "item": "Early February: the Troubleshoot door page, which is also the troubleshooting hub, taking a reader from a symptom to the page that deals with it.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "A walk-through of the door map, the marked pages and the revised dates with the docs team, in December or early January.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Outcome: by 28 February 2027, each of the seven ways in on docs.ceph.com opens a door page, Troubleshoot opens one page that takes a reader from a symptom to the page that deals with it, the pages on deploying a new cluster and converting a cluster are in the new shape, and every existing link still works.",
+     "status": "in progress",
+     "prs": "#71882 (merged 29 September), #72230 (merged 9 October)"
     }
    ]
   },
   {
    "step": 2,
    "name": "First service rebuilt: Block",
-   "window": "Nov to Dec 2026",
+   "window": "Nov 2026 to Mar 2027",
    "start": "2026-11-01",
-   "end": "2026-12-31",
-   "status_text": "In progress: three of four worked examples merged",
-   "summary": "Mapping the 43 Block pages on 1 November found errors on the live pages, so corrections came first. All 9 corrections PRs from that mapping have merged, the last two on 29 November. Three of the four worked examples went up for review on 30 November and were approved the same day, with small requests. I made the requested changes that night. On 1 December I merged #74510, so the librbd settings and exclusive locks pages are the first Block pages in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on the door page in #74511 and brought it up to date with main, and it merged on 3 December, so it is now live too. For the fourth example, the kernel module page, #74741 corrected two facts first. It went up for review on 2 December and merged on 3 December, so all 10 Block corrections PRs have merged. The same day I opened two follow-ups, #74794 and #74798, which bring the block device quick start and the DNS lookup page in line with it. #74794 merged the same day, and #74798 is in review. The page splits, the troubleshooting page and the shared procedures have not started.",
-   "next": "Put the kernel module page up for review in its new shape as the fourth worked example. The other 39 pages then follow in the same shape.",
-   "done": 1,
+   "end": "2027-03-31",
+   "status_text": "Corrections done, three of four worked examples merged, due by 31 March 2027",
+   "summary": "All 43 Block pages in the door map were checked against the source and corrected, in 10 PRs merged between 23 November and 3 December. Three of the four worked examples are on main and live: the librbd settings and exclusive locks pages (#74510) and the Block door page (#74511). The 12 iSCSI pages carry one shared deprecation warning. The revised plan moves the end of this step from December 2026 to 31 March 2027 and follows the proposal's split. The 12 Block pages marked for rewriting are rewritten in three groups from January to March, and the other 29 gain a page type and a one-line description in one batch in December, with their text unchanged. This replaces what my progress page said on 26 November, that the other 39 Block pages would follow in the same shape.",
+   "next": "In December I will put up the kernel module page in its new shape, as the fourth worked example, and the batch that describes the other 29 Block pages. Both go up once #72867 and #74798 have merged. The first group, basic commands and snapshots, follows in January.",
+   "done": 2,
    "in_review": 0,
-   "in_progress": 1,
-   "not_started": 6,
-   "total": 8,
-   "pct": 12,
+   "in_progress": 2,
+   "not_started": 5,
+   "total": 9,
+   "pct": 22,
    "deliverables": [
     {
-     "item": "Mapping the Block pages on 1 November turned up errors on the live pages, so I put the corrections first.",
+     "item": "All 43 Block pages in the door map checked against the source and corrected.",
      "status": "done",
-     "prs": "#73369 and #73370 (merged 23 November), #74228, #74229, #74230 and #74231 (merged 26 November), #74310 (merged 27 November), #73368 and #74188 (merged 29 November), follow-ups #74400 (merged 29 November) and #74308 (merged 30 November)"
+     "prs": "#73369 and #73370 (merged 23 November), #74228, #74229, #74230 and #74231 (merged 26 November), #74310 (merged 27 November), #73368 and #74188 (merged 29 November), #74741 (merged 3 December), follow-ups #74400 (merged 29 November) and #74308 (merged 30 November)"
     },
     {
-     "item": "Four pages will be the worked examples for the rest: the Block door page, a concept page on exclusive locks, a reference page on the librbd settings, and a procedure page on the kernel module.",
+     "item": "Four worked examples: the Block door page, exclusive locks, the librbd settings and, in December, the kernel module page.",
      "status": "in progress",
-     "prs": "#74510 (merged 1 December), #74511 (merged 3 December) and #74741 (a correction to the kernel module page, merged 3 December). The kernel module page is reshaped next."
+     "prs": "#74510 (merged 1 December), #74511 (merged 3 December), #74741 (a correction to the kernel module page, merged 3 December)"
     },
     {
-     "item": "Nine long pages become about thirty, one task each, in the new page structure.",
+     "item": "The 12 iSCSI pages carry one shared deprecation warning, and keep it until the gateway leaves the code.",
+     "status": "done",
+     "prs": "#74310 (merged 27 November), #74400 (merged 29 November)"
+    },
+    {
+     "item": "December: the other 29 Block pages gain a page type and a one-line description in one batch, with their text unchanged.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "Write the troubleshooting pages that are missing.",
+     "item": "January to March: the 12 Block pages marked for rewriting, in three groups: basic commands and snapshots, then mirroring, live migration and encryption, then the two cache pages, Windows, Kubernetes and Nomad.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "Everything else moves across with metadata added.",
+     "item": "Pool creation and the client user steps each written once, in the first group, and included in the pages that are rewritten.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "iSCSI collapses into one retirement page pointing at NVMe-oF.",
-     "status": "not started",
-     "prs": "#74310 (deprecation warning on all 11 iSCSI pages, merged 27 November), #74400 (the same warning on the cephadm and dashboard pages, merged 29 November)"
-    },
-    {
-     "item": "Repeated procedures written once, and redirects for anything that splits.",
+     "item": "A Block troubleshooting page, built from the 22 failures recorded on 23 November.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "Outcome: one complete section in the new form, beside the old, and a checklist others can follow.",
+     "item": "The checklist for a page in the new shape, published in the contributor guide.",
      "status": "not started",
      "prs": ""
+    },
+    {
+     "item": "Outcome: by 31 March 2027, every Block page is listed on the Block page with a line on what it is for and carries that line as its description, the long ones are split one task per page, Block has a troubleshooting page, and the contributor guide carries the checklist.",
+     "status": "in progress",
+     "prs": "#74511 (merged 3 December)"
     }
    ]
   },
   {
    "step": 3,
-   "name": "The other services and Operate",
-   "window": "Jan to Mar 2027",
-   "start": "2027-01-01",
-   "end": "2027-03-31",
-   "status_text": "Started early: Operate corrections mostly merged",
-   "summary": "Operate (72 pages) was mapped on 14 October and is being corrected before it is reshaped. 54 of its pages are checked, and 28 of the 31 corrections PRs have merged. The last one still open, #72867, was brought up to date with main again on 2 December, with the review suggestion of 1 December taken, and it was approved on 3 December with review suggestions to address before it merges. I addressed them the same day, and two more review comments came later that day for me to answer. The Squid copy of the stretch mode fix, #74301, was closed on 3 December, as Squid had passed its planned end of life. CephFS, RGW and the OSD management guide have not started.",
-   "next": "Answer the two new review comments on #72867, and merge it once it is approved. Then check the last 18 Operate pages, data placement first, and reshape the section.",
+   "name": "The rest of the services and Operate",
+   "window": "Apr 2027 to Jan 2029",
+   "start": "2027-04-01",
+   "end": "2029-01-31",
+   "status_text": "Started early with Operate corrections, pages described by 31 May 2027, rewrites by 31 January 2029",
+   "summary": "Operate was mapped on 14 October, and I checked 54 of its 72 pages against the source and sent corrections a batch at a time. 28 of the 31 correction PRs have merged and two were closed. The last, #72867, has been in review again since 4 December. The revised plan splits the rest of this step in two. In April and May 2027, File and Object each get one short scan for harmful errors only, and the 179 other user-facing pages not marked for rewriting gain a page type and a one-line description in batches. From October 2027 the marked pages are rewritten a group at a time: the troubleshooting pages by 31 December 2027, Operate by 30 June 2028, File by 31 October 2028 and Object by 31 January 2029. Troubleshoot and Operate now come before CephFS, and I no longer check the last 18 Operate pages as a separate step.",
+   "next": "I will merge #72867 once it is approved. The rest of this step starts in April 2027, with the scans of File and Object and the first description batches.",
    "done": 0,
    "in_review": 1,
    "in_progress": 0,
-   "not_started": 6,
-   "total": 7,
+   "not_started": 8,
+   "total": 9,
    "pct": 0,
    "deliverables": [
     {
-     "item": "Operate: before reshaping it, I am correcting what is wrong first, a batch at a time, with every command checked against the source.",
+     "item": "Operate: 54 of its 72 pages checked against the source and corrected, a batch at a time.",
      "status": "in review",
-     "prs": "Merged between 18 October and 29 November: #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741, #72861, #72862, #72863, #72864, #72865, #72866, #72868, #72869, #72883, #72917, #72918, #73009, #73010, #73011, #73012, #73013, #73015, #73017, #73117. In review, with two review comments of 3 December for me to answer: #72867. Closed on 22 November: #73014, #73016. Stretch mode fixes for the release branches, approved 25 November: #74302 and #74303, and #74301, closed on 3 December after Squid's planned end of life. Follow-ups merged on 30 November: #74304, #74305, #74307. Follow-up in review since 3 December: #74798."
+     "prs": "Merged between 18 October and 29 November: #72730, #72731, #72732, #72733, #72734, #72735, #72736, #72737, #72741, #72861, #72862, #72863, #72864, #72865, #72866, #72868, #72869, #72883, #72917, #72918, #73009, #73010, #73011, #73012, #73013, #73015, #73017, #73117. In review again since 4 December: #72867. Closed on 22 November: #73014, #73016. Stretch mode fixes for the release branches, approved 25 November: #74302 and #74303, and #74301, closed on 3 December after Squid's planned end of life. Follow-ups merged on 30 November: #74304, #74305, #74307. Follow-up in review since 3 December: #74798."
     },
     {
-     "item": "Check the remaining 18 Operate pages, then reshape the section.",
+     "item": "April and May 2027: File and Object each get one short scan for harmful errors only, with the fixes in one small PR per section.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "Cluster operations and deployment, where the duplicated install and upgrade steps finally merge.",
+     "item": "April and May 2027: the 179 other user-facing pages not marked for rewriting gain a page type and a one-line description, in batches of about 30, with their text unchanged.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "CephFS first: its pages are already grouped this way.",
+     "item": "File and Object open on contents pages grouped by what the reader is doing, and the Deploy page lists the five places where upgrades live today.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "Then RGW, which leads on reference generated from the code.",
+     "item": "From October 2027: the troubleshooting pages rewritten first, by 31 December 2027.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "The OSD management guide: the material exists today, scattered across the docs.",
+     "item": "Then Operate's 18 marked pages, data placement first, with an OSD management guide, by 30 June 2028.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "Outcome: the user-facing tree fully in the new shape.",
+     "item": "Then File's 20 marked pages, by 31 October 2028.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Then Object's remaining 19 marked pages and the Crimson page, planned with its maintainers, by 31 January 2029.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Outcome: by 31 May 2027, every page in Deploy, Operate, Block, File, Object, Kubernetes and Troubleshoot is listed on its door or service page with a line on what it is for, and then the long pages become one task per page, door by door.",
      "status": "not started",
      "prs": ""
     }
@@ -297,41 +331,51 @@
   {
    "step": 4,
    "name": "Finish and lock it in",
-   "window": "Apr to Jun 2027",
-   "start": "2027-04-01",
-   "end": "2027-06-30",
-   "status_text": "Not started",
-   "summary": "Nothing has started, as planned. Two PRs by another contributor that touch the build merged on 30 November: #74013 makes the Read the Docs build fail on any warning, and #74010 adds a link check.",
-   "next": "Starts once the user-facing doors are in the new shape in step 3.",
+   "window": "Jun to Oct 2027",
+   "start": "2027-06-01",
+   "end": "2027-10-31",
+   "status_text": "Not started, due by 31 October 2027",
+   "summary": "Nothing of mine has started, apart from one Develop page rewritten with Start Here. The revised plan moves the end of this step from June to 31 October 2027, and the step no longer waits for the rewrites in step 3, as the sidebar, the build check and the index need pages described, not rewritten. Publishing options and commands as data leaves the dated plan. Two PRs by another contributor that touch the build merged on 30 November: #74013 makes the Read the Docs build fail on any warning, and #74010 adds a link check.",
+   "next": "This step starts in June 2027, after the description batches of April and May.",
    "done": 0,
    "in_review": 0,
    "in_progress": 0,
-   "not_started": 5,
-   "total": 5,
+   "not_started": 7,
+   "total": 7,
    "pct": 0,
    "deliverables": [
     {
-     "item": "Developer docs into one track, and the operator pages hiding there move out.",
+     "item": "Reference and Develop: their 309 pages not marked for rewriting gain a page type and a one-line description, in batches of about 30, with their text unchanged.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "Old navigation retired on main. Release branches keep theirs until end of life.",
+     "item": "Their 12 marked pages rewritten, among them one guide to writing the docs instead of three.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "Checks in the build for metadata, anchors and page shape.",
+     "item": "Old navigation retired on main: the sidebar switches from 25 component entries to the seven doors. Release branches keep theirs until end of life.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "Pages added since their door's batch gain a page type and a description in one last batch.",
+     "status": "not started",
+     "prs": ""
+    },
+    {
+     "item": "A build check that stops a new page without a page type or description.",
      "status": "not started",
      "prs": "#74013 and #74010 (related, by another contributor, merged 30 November)"
     },
     {
-     "item": "Options and commands published as data, from the same source the pages use.",
+     "item": "The build change for an index of every page and a plain-text copy of each, moved from step 1.",
      "status": "not started",
      "prs": ""
     },
     {
-     "item": "Outcome: a rebuilt docs.ceph.com, and checks that keep it that way.",
+     "item": "Outcome: by 31 October 2027, docs.ceph.com shows seven doors in its sidebar instead of 25 entries, every page apart from about 60 still to be rewritten carries a page type and a one-line description, the site serves an index of every page and a plain-text copy of each, and the build stops a new page without them.",
      "status": "not started",
      "prs": ""
     }
@@ -353,7 +397,7 @@
    "prs_open": 1,
    "status": "Done: rebuilt and live",
    "next_step": "Nothing is left on main. On 30 November I answered the question from review on #71882: an RGW quick start for Start Here (tracker 69767) is not part of my current work, so another contributor has written it. It is now up for review in #74514, and I will review it. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
-   "notes": "All 13 door map pages were brought into the new shape in #71882 (merged 29 September), with every command checked against the source, and #72214 (merged 6 October) fixed what a live check found after the merge. The two quick starts have not yet been run on a real host. The split of the hardware page into a principles page and four lookup pages is still open, as the community survey that was to test it is paused."
+   "notes": "All 13 door map pages carry a page type since #71882 (merged 29 September). I rewrote 4 of them, the landing page among them, and described the 9 architecture pages with a page type and a one-line description, as the revised plan counts the two kinds of work apart. Every command was checked against the source, and #72214 (merged 6 October) fixed what a live check found after the merge. The two quick starts have not yet been run on a real host. The split of the hardware page into a principles page and four lookup pages stays as merged, and the revised plan drops the community survey that was to test it."
   },
   {
    "area": "Door 2 Deploy",
@@ -368,8 +412,8 @@
    "prs_merged": 9,
    "prs_open": 2,
    "status": "Mostly in: 14 of 21 pages in the new shape",
-   "next_step": "Check the two cephadm rewrites still in draft and put them up for review: #72729 (deploying a new cluster) and #72640 (converting a cluster). The cephadm landing page follows, and the upgrade page comes last, after the open PRs that change the same lines.",
-   "notes": "20 of the 21 pages are checked against the source, all but the FreeBSD page, whose current text is its port maintainer's own rewrite (#71899). Corrections are on main for 16 of the 20, and four are still to correct: converting a cluster (#72640), the cephadm landing page, Rook and Crimson. Rook stays as it is while tracker 79939 discusses removing the Rook module, and Crimson is reshaped only with its maintainers' agreement. #74306, merged on 30 November, added a note on upgrading to the latest point release to the upgrade page."
+   "next_step": "In January I will check the two cephadm rewrites still in draft, #72729 (deploying a new cluster) and #72640 (converting a cluster), and put them up for review. If either is not ready by mid-January, it moves to step 3 with the last Deploy pages. Under the revised plan, merging the upgrade steps is deferred, and the Deploy page will list the five places where upgrades live today.",
+   "notes": "20 of the 21 pages are checked against the source, all but the FreeBSD page, whose current text is its port maintainer's own rewrite (#71899). Corrections are on main for 16 of the 20, and four are still to correct: converting a cluster (#72640), the cephadm landing page, Rook and Crimson. Rook stays as it is while tracker 79939 discusses removing the Rook module. Under the revised plan, the Crimson page is rewritten in the last group of step 3, planned with its maintainers. #74306, merged on 30 November, added a note on upgrading to the latest point release to the upgrade page."
   },
   {
    "area": "Door 3 Operate",
@@ -383,9 +427,9 @@
    "pct_reshaped": 0.0,
    "prs_merged": 31,
    "prs_open": 4,
-   "status": "Corrections mostly merged, 18 pages to check",
-   "next_step": "Answer the two new review comments on #72867, the last corrections PR, and merge it once it is approved. Then check the last 18 pages, starting with the 15 data placement pages, and reshape the section.",
-   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 28 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, was brought up to date with main again on 2 December, with the review suggestions of 27 November and 1 December taken, and it was approved on 3 December with review suggestions to address before it merges. I addressed them the same day, and two more review comments came later that day for me to answer. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. #74798, opened on 3 December, corrects what the DNS lookup page says that mapping an image needs. The stretch mode fixes for the release branches are approved (#74301 to #74303). The Umbrella and Tentacle copies are waiting to be merged. The Squid copy did not merge before Squid's planned end of life on 2 December, and I closed it on 3 December."
+   "status": "Corrections mostly merged",
+   "next_step": "I will merge #72867, the last corrections PR, once it is approved. Under the revised plan, the Operate pages not marked for rewriting gain a page type and a one-line description in April and May 2027, and the 18 marked pages are rewritten after the troubleshooting pages, data placement first, by 30 June 2028.",
+   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 28 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, was brought up to date with main again on 2 December, with the review suggestions of 27 November and 1 December taken, and it was approved on 3 December with review suggestions to address before it merges. I addressed them the same day, and on 4 December I answered two more review comments of 3 December, so it is in review again. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. #74798, opened on 3 December, corrects what the DNS lookup page says that mapping an image needs. The stretch mode fixes for the release branches are approved (#74301 to #74303). The Umbrella and Tentacle copies are waiting to be merged. The Squid copy did not merge before Squid's planned end of life on 2 December, and I closed it on 3 December. I no longer check the remaining 18 Operate pages as a separate step. Five of them are marked for rewriting and are checked then, and the rest gain a page type and a one-line description in April and May 2027."
   },
   {
    "area": "Door 4 Block",
@@ -400,7 +444,7 @@
    "prs_merged": 15,
    "prs_open": 0,
    "status": "All checked, 3 of 43 pages in the new shape",
-   "next_step": "Put the kernel module page up for review in its new shape, as the fourth example. The other 39 pages then follow in the same shape.",
+   "next_step": "In December I will put up the kernel module page in its new shape, as the fourth worked example, and a batch that gives the other 29 Block pages a page type and a one-line description. Both go up once #72867 and #74798 have merged. From January to March I rewrite the 12 marked Block pages in three groups.",
    "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth, the kernel module page, is under way: drafting it found two facts on the live page to correct first, and #74741, which corrects them, went up for review on 2 December and merged on 3 December. On 3 December I also opened #74794, which brings the troubleshooting entry on the block device quick start in line with #74741. It was approved and merged the same day, and it is live."
   },
   {
@@ -416,7 +460,7 @@
    "prs_merged": 0,
    "prs_open": 0,
    "status": "Not started",
-   "next_step": "Starts in step 3 (Q1 2027 in the plan), CephFS first, as its index already groups its pages this way.",
+   "next_step": "Under the revised plan, File gets one short scan for harmful errors only in April and May 2027, and its pages not marked for rewriting gain a page type and a one-line description. It then opens on a contents page grouped by what the reader is doing. Its 20 marked pages are rewritten by 31 October 2028.",
    "notes": "No page has been checked page by page or reshaped yet. Two spot fixes touched the FS volumes page (#72883, #73367). The door map counts the 57 CephFS pages plus 6 related pages from cephadm and the Manager."
   },
   {
@@ -432,7 +476,7 @@
    "prs_merged": 0,
    "prs_open": 0,
    "status": "Not started",
-   "next_step": "Follows CephFS in step 3.",
+   "next_step": "Under the revised plan, Object gets one short scan for harmful errors only in April and May 2027, and its pages not marked for rewriting gain a page type and a one-line description. It then opens on a contents page grouped by what the reader is doing. Its remaining 19 marked pages are rewritten last, by 31 January 2029.",
    "notes": "No page has been checked page by page or reshaped yet. Spot fixes touched the cephadm RGW service page (#72869) and a link on the Full RGW Object Dedup page (#72214). The door map counts the 76 RGW pages plus the cephadm and Manager RGW pages."
   },
   {
@@ -448,7 +492,7 @@
    "prs_merged": 0,
    "prs_open": 0,
    "status": "Not started",
-   "next_step": "These six pages get their page type with the other services in step 3, as the door map says they already have the proposed shape.",
+   "next_step": "Under the revised plan, these six pages gain a page type and a one-line description with the other user-facing pages in April and May 2027, as the door map says they already have the proposed shape.",
    "notes": "No page has been checked or reshaped since the proposal. The door map names these pages as the model for the Kubernetes service and for pages about external integrations: a Learn page with a scope statement, then one Set up page per backend."
   },
   {
@@ -464,7 +508,7 @@
    "prs_merged": 0,
    "prs_open": 0,
    "status": "Not started",
-   "next_step": "Write the door page and the troubleshooting hub, two step 1 items still to do.",
+   "next_step": "The Troubleshoot door page, which is also the troubleshooting hub, comes in early February 2027. Under the revised plan, its long pages are the first to be rewritten from October 2027, done by 31 December 2027.",
    "notes": "No page has been checked page by page or reshaped yet. Spot fixes touched the health checks, cephadm troubleshooting and OSD troubleshooting pages (#72883 and #74305, #72741, #72214). The Block re-check of 23 November lists 22 failures, each with its error text, for a Block troubleshooting page."
   },
   {
@@ -480,7 +524,7 @@
    "prs_merged": 0,
    "prs_open": 0,
    "status": "Not started",
-   "next_step": "The door page comes in step 1, and options and commands are published as data in step 4.",
+   "next_step": "The door page comes in January. Under the revised plan, its pages not marked for rewriting gain a page type and a one-line description in step 4, by 31 October 2027. Publishing options and commands as data leaves the dated plan.",
    "notes": "No page has been checked page by page or reshaped yet. The changes so far are small: new glossary entries for cephadm and keyring (#71882), fixes to the ceph man page and the Manager CLI API page (#72883), and a link label on the Monitor configuration reference (#72564)."
   },
   {
@@ -496,7 +540,7 @@
    "prs_merged": 0,
    "prs_open": 0,
    "status": "Not started, one page done with Start Here",
-   "next_step": "The door page comes in step 1, and the developer docs become one track in step 4.",
+   "next_step": "The door page comes in January. Under the revised plan, its pages not marked for rewriting gain a page type and a one-line description in step 4, by 31 October 2027, and the three guides to writing the docs become one.",
    "notes": "Only one page is done: the community channels page, rewritten in #71882 and fixed in #72214. The Documenting Ceph page had a link fix in #72214."
   }
  ],
@@ -541,11 +585,11 @@
  "pipeline": [
   {
    "stage": "With me",
-   "count": 3
+   "count": 2
   },
   {
    "stage": "In review",
-   "count": 1
+   "count": 2
   },
   {
    "stage": "Waiting on another PR",
@@ -624,16 +668,16 @@
    "url": "https://github.com/ceph/ceph/pull/72867",
    "door": "Operate",
    "state": "Open",
-   "stage": "With me",
+   "stage": "In review",
    "review": "Earlier version approved",
    "branch": "main",
    "opened": "2026-10-20",
    "merged": "",
    "closed": "",
    "days_open": 45,
-   "days_quiet": 1,
+   "days_quiet": 0,
    "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
-   "next": "Two more review comments came on 3 December, on the influx and progress pages. I will answer them, and merge it once it is approved.",
+   "next": "I answered the two review comments of 3 December on 4 December and updated one page, so it is in review again. I will merge it once it is approved.",
    "depends_on": "",
    "batch": "Operate corrections: Manager pages"
   },
@@ -652,7 +696,7 @@
    "days_open": 50,
    "days_quiet": 33,
    "summary": "Rebuilds the page on deploying a new cluster as one procedure, from the requirements to a checked cluster.",
-   "next": "I will mark it ready for review, and #74254, which builds on it, is meant to merge after it.",
+   "next": "In January I will put it up for review, and #74254, which builds on it, is meant to merge after it.",
    "depends_on": "",
    "batch": "Deploy: cephadm pages"
   },
@@ -671,7 +715,7 @@
    "days_open": 52,
    "days_quiet": 33,
    "summary": "Rewrites the page on converting an existing cluster to cephadm as one procedure, with checks and troubleshooting.",
-   "next": "The step for tracker 74405 was added on 1 November, so I will check it and mark the draft ready for review.",
+   "next": "The step for tracker 74405 was added on 1 November. In January I will check it and put the draft up for review.",
    "depends_on": "",
    "batch": "Deploy: cephadm pages"
   },
@@ -1858,30 +1902,30 @@
   {
    "id": "r02",
    "type": "Dependency",
-   "title": "Block reshape depends on the worked examples",
-   "detail": "The other 39 Block pages will follow the shape of four worked examples. Three of them are on main and live on docs.ceph.com: the librbd settings and exclusive locks pages, merged on 1 December in #74510, and the Block door page, merged on 3 December in #74511. The fourth is the kernel module page. #74741, which corrected two facts on it first, merged on 3 December, so the page can now go up for review in its new shape.",
+   "title": "Block's December work waits for two PRs to merge",
+   "detail": "Under the revised plan, two Block PRs go up in December: the kernel module page in its new shape, the fourth worked example, and a batch that gives the other 29 Block pages a page type and a one-line description, with their text unchanged. I keep no more than four of my PRs open on main, and four are open, so both go up once #72867 and #74798 have merged. The other three worked examples are on main and live on docs.ceph.com.",
    "impact": "High",
    "owner": "Me",
-   "next_step": "I will put the kernel module page up for review in its new shape.",
-   "prs": "#74510, #74511, #74741",
-   "since": "2026-11-30",
-   "due": "",
-   "days_open": 4,
-   "days_to_due": null
+   "next_step": "I will put both up as soon as #72867 and #74798 have merged.",
+   "prs": "#72867, #74798, #74510, #74511",
+   "since": "2026-12-04",
+   "due": "2026-12-31",
+   "days_open": 0,
+   "days_to_due": 27
   },
   {
    "id": "r03",
    "type": "Issue",
    "title": "Two Deploy rewrites still in draft",
-   "detail": "The rewrites of two Deploy pages are still drafts: deploying a new cluster (#72729), and converting a cluster to cephadm (#72640), which gained the missing step for tracker 74405 on 1 November. Another contributor's #74254 is built on #72729 and asks to merge after it.",
+   "detail": "The rewrites of two Deploy pages are still drafts: deploying a new cluster (#72729), and converting a cluster to cephadm (#72640), which gained the missing step for tracker 74405 on 1 November. Another contributor's #74254 is built on #72729 and asks to merge after it. The revised plan puts both drafts up for review in January. If either is not ready by mid-January, it moves to step 3 with the last Deploy pages.",
    "impact": "Medium",
    "owner": "Me",
-   "next_step": "I will check the commits added to #72640 on 1 November, then put both drafts up for review.",
+   "next_step": "In January I will check both drafts, including the commits added to #72640 on 1 November, and put them up for review.",
    "prs": "#72729, #72640, #74254",
    "since": "2026-11-01",
-   "due": "",
+   "due": "2027-01-15",
    "days_open": 33,
-   "days_to_due": null
+   "days_to_due": 42
   },
   {
    "id": "r04",
@@ -1900,11 +1944,11 @@
   {
    "id": "r07",
    "type": "Dependency",
-   "title": "Last Operate correction: two review comments to answer",
-   "detail": "#72867, which corrects eight Manager module pages, is the last open Operate corrections PR, and it holds the start of the Operate reshape. It was approved on 3 December with review suggestions to address before it merges, and I addressed them the same day. Two more review comments came later that day, on the influx and progress pages, and they are mine to answer.",
+   "title": "Last Operate correction in review",
+   "detail": "#72867, which corrects eight Manager module pages, is the last open Operate corrections PR. It was approved on 3 December with review suggestions to address before it merges, and I addressed them the same day. On 4 December I answered two more review comments of 3 December and updated one page, so it is in review again. As I keep no more than four PRs open on main, the December Block work goes up once it and #74798 have merged.",
    "impact": "Medium",
    "owner": "Me",
-   "next_step": "I will answer the two review comments, and merge it once it is approved. Then I will check the last 18 Operate pages, data placement first.",
+   "next_step": "I will merge it once it is approved.",
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
@@ -1912,13 +1956,27 @@
    "days_to_due": null
   },
   {
+   "id": "r15",
+   "type": "Risk",
+   "title": "Revised dates rest on rates not yet measured",
+   "detail": "The revised dates assume 3,000 lines of old text rewritten a month and 10 pages described a working day. The description pace has not yet been timed. The pages left to rewrite are about three times as long on average as those I rewrote first, and most have never been checked. Each date has a margin of two to five weeks.",
+   "impact": "Medium",
+   "owner": "Me",
+   "next_step": "On 15 February 2027 I will measure what the first description batch and the first Block group took, reset every later date once, in either direction, and put the new dates on the progress page by 28 February 2027.",
+   "prs": "",
+   "since": "2026-12-04",
+   "due": "2027-02-15",
+   "days_open": 0,
+   "days_to_due": 73
+  },
+  {
    "id": "r08",
    "type": "Risk",
    "title": "Clashes with other open Block changes",
-   "detail": "Other contributors have open PRs on the live migration and man page index pages. Reshaping those pages while these PRs are open could cause clashes. The open changes to the OpenStack and mirroring pages, and the link change on the Block door page, merged on 30 November.",
+   "detail": "Other contributors have open PRs on the live migration and man page index pages. Under the revised plan, the live migration page is rewritten in the February group, once the other change to that page has landed. The man page index page only gains a page type and a one-line description in the December batch. The open changes to the OpenStack and mirroring pages, and the link change on the Block door page, merged on 30 November.",
    "impact": "Low",
    "owner": "Me",
-   "next_step": "I will reshape those two pages last.",
+   "next_step": "I will rewrite the live migration page in February, after the other change to it has landed.",
    "prs": "#71380, #40844",
    "since": "2026-11-09",
    "due": "",
@@ -1929,10 +1987,10 @@
    "id": "r09",
    "type": "Dependency",
    "title": "Remaining Deploy pages tied to other work",
-   "detail": "Open PRs by other contributors change the cephadm upgrade page, and tracker 79939 discusses removing the Rook Manager module. The Crimson page is reshaped only with its maintainers' agreement.",
+   "detail": "Open PRs by other contributors change the cephadm upgrade page, and tracker 79939 discusses removing the Rook Manager module. Under the revised plan, merging the upgrade steps is deferred. The upgrade page gains a page type and a one-line description with its text unchanged, and the Deploy page gets one entry that lists the five places where upgrades live today. The Crimson page is rewritten in the last group of step 3, planned with its maintainers.",
    "impact": "Low",
-   "owner": "Another contributor",
-   "next_step": "I will rewrite the upgrade page after those PRs land, and leave the Rook page as it is until tracker 79939 is settled.",
+   "owner": "Me",
+   "next_step": "I will leave the Rook page as it is until tracker 79939 is settled, and plan the Crimson page with its maintainers when its group comes.",
    "prs": "#69334, #70314, #72111, #72420",
    "since": "2026-10-13",
    "due": "",
@@ -1942,11 +2000,11 @@
   {
    "id": "r10",
    "type": "Decision",
-   "title": "Open Block shape decisions",
-   "detail": "The plan collapses the 11 iSCSI pages into one retirement page, but #74310 instead put a shared deprecation warning on each, and #74400, merged on 29 November, added it to the cephadm and dashboard pages. Where the Nomad page lives, and who checks the Windows and NVMe-oF ESX pages, are also still to decide.",
+   "title": "Block shape decisions",
+   "detail": "The revised plan of 4 December settles the open Block shape calls. The iSCSI pages keep the shared deprecation warning from #74310 and #74400 and gain a page type and a one-line description in December. One retirement page replaces them when the gateway leaves the code. The Kubernetes and Nomad pages are rewritten in March and listed under Kubernetes. Before I split the Windows pages, I will let their maintainers know. The NVMe-oF pages gain a description in December.",
    "impact": "Low",
    "owner": "Me",
-   "next_step": "Three of the four worked examples are now on main, so I will settle these next, before the other Block pages are reshaped.",
+   "next_step": "Decided. These follow in the Block work from December to March.",
    "prs": "#74310, #74400",
    "since": "2026-11-23",
    "due": "",
@@ -1970,11 +2028,11 @@
   {
    "id": "r12",
    "type": "Decision",
-   "title": "Two paused Step 1 items",
-   "detail": "The hardware page split into a principles page and four lookup pages was to be tested with a community survey, which is paused, and old links into the moved sections land at the top of the hardware page until the split is settled. The build change that adds an index and a plain-text copy of each page is on hold.",
+   "title": "Hardware split and the index build change",
+   "detail": "The revised plan of 4 December settles two Step 1 items that were paused. The community survey on the hardware page is dropped, and the split of that page into a principles page and four lookup pages stays as merged. The build change that adds an index of every page and a plain-text copy of each moves to step 4, due by 31 October 2027. It needs a new build extension and the agreement of the docs team, so I will propose it with a preview build first.",
    "impact": "Low",
    "owner": "Me",
-   "next_step": "I will settle the hardware split with the docs team, with or without the survey, and decide whether the build change returns once more doors are in the new shape.",
+   "next_step": "Decided. I will propose the build extension in step 4.",
    "prs": "#71882",
    "since": "2026-09-30",
    "due": "",
@@ -2316,6 +2374,16 @@
    "date": "2026-12-03",
    "event": "The correction to the block device quick start merged and is live on docs.ceph.com.",
    "prs": "#74794"
+  },
+  {
+   "date": "2026-12-04",
+   "event": "I answered the last two review comments on #72867 and updated one page, so it is in review again.",
+   "prs": "#72867"
+  },
+  {
+   "date": "2026-12-04",
+   "event": "I published revised dates for the plan on the plan site. I now rewrite only the pages marked for rewriting, a group at a time, and every other page gains a page type and a one-line description in batches, counted apart. The front door is due by 28 February 2027, Block by 31 March 2027, the other user-facing pages described by 31 May 2027, the finish by 31 October 2027 and the last rewrites by 31 January 2029, with a checkpoint on 15 February 2027.",
+   "prs": ""
   }
  ],
  "weekly": [

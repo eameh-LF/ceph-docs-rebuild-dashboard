@@ -117,7 +117,9 @@
     const lead = $('#lead');
     const b = (t) => h('strong', null, t);
     lead.replaceChildren();
-    if (m.current_step) append(lead, [b(`Step ${m.current_step} of ${m.steps_total}`), ' of the plan is under way. ']);
+    const cs = m.current_steps || (m.current_step ? [m.current_step] : []);
+    if (cs.length > 1) append(lead, [b(`Steps ${cs.slice(0, -1).join(', ')} and ${cs[cs.length - 1]} of ${m.steps_total}`), ' of the plan are under way. ']);
+    else if (cs.length) append(lead, [b(`Step ${cs[0]} of ${m.steps_total}`), ' of the plan is under way. ']);
     append(lead, [b(fmtN(k.checked.value)), ` of the ${fmtN(k.checked.total)} pages in the door map (${fmtP(k.checked.pct)}%) have been checked against the source, and `,
       b(fmtN(k.newshape.value)), ` (${fmtP(k.newshape.pct)}%) are in the new shape. `,
       b(fmtN(k.merged.value)), ` of my ${fmtN(k.merged.total)} pull requests have merged`]);
@@ -135,7 +137,7 @@
     const left = Math.max(0, daysTo(st.end));
     const used = Math.max(0, Math.min(100, ((len - left - 1) / len) * 100));
     side.replaceChildren(
-      h('div', { class: 'hero__label' }, 'Current step'),
+      h('div', { class: 'hero__label' }, (d.meta.current_steps || []).length > 1 ? 'Ends next' : 'Current step'),
       h('div', { class: 'hero__step' }, `Step ${st.step} of ${d.meta.steps_total}`),
       h('div', { class: 'hero__name' }, st.name),
       h('div', { class: 'hero__window' }, [st.window, st.status_text].filter(Boolean).join('. ')),
@@ -275,7 +277,7 @@
   }
   function renderSteps(d) {
     $('#steps').replaceChildren(...d.steps.map((st) => {
-      const current = st.step === d.meta.current_step;
+      const current = (d.meta.current_steps || [d.meta.current_step]).includes(st.step);
       const det = h('details', { class: 'step' + (current ? ' step--current' : ''), id: 'step-' + st.step, open: current });
       const counts = [`${st.done} of ${st.total} done`];
       if (st.in_review) counts.push(`${st.in_review} in review`);
