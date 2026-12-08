@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-08T09:04:00Z",
-  "as_of_text": "8 December 2026, 09:04 UTC",
+  "as_of": "2026-12-08T10:08:00Z",
+  "as_of_text": "8 December 2026, 10:08 UTC",
   "today": "2026-12-08",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -396,7 +396,7 @@
    "prs_merged": 2,
    "prs_open": 1,
    "status": "Done: rebuilt and live",
-   "next_step": "Nothing is left on main. On 30 November I answered the question from review on #71882: an RGW quick start for Start Here (tracker 69767) is not part of my current work, so another contributor has written it. It is now up for review in #74514, and I will review it. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
+   "next_step": "Nothing is left on main. On 30 November I answered the question from review on #71882: an RGW quick start for Start Here (tracker 69767) is not part of my current work, so another contributor has written it. It is up for review in #74514, and I reviewed it on 8 December. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
    "notes": "All 13 door map pages carry a page type since #71882 (merged 29 September). I rewrote 4 of them, the landing page among them, and described the 9 architecture pages with a page type and a one-line description, as the revised plan counts the two kinds of work apart. Every command was checked against the source, and #72214 (merged 6 October) fixed what a live check found after the merge. The two quick starts have not yet been run on a real host. The split of the hardware page into a principles page and four lookup pages stays as merged, and the revised plan drops the community survey that was to test it."
   },
   {
@@ -618,7 +618,7 @@
    "merged": "",
    "closed": "",
    "days_open": 5,
-   "days_quiet": 5,
+   "days_quiet": 0,
    "summary": "Corrects what the DNS lookup page says that mapping an image needs from DNS SRV records. The map works with records on either port, as it gives the kernel the Monitor addresses from the monitor map. The line on the default ms_mode is removed, as it does not hold for every kernel CephFS mount.",
    "next": "In review. I will merge it once it is approved.",
    "depends_on": "",
@@ -675,7 +675,7 @@
    "merged": "",
    "closed": "",
    "days_open": 49,
-   "days_quiet": 4,
+   "days_quiet": 0,
    "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
    "next": "I answered the two review comments of 3 December on 4 December and updated one page, so it is in review again. I will merge it once it is approved.",
    "depends_on": "",
@@ -732,7 +732,7 @@
    "merged": "",
    "closed": "",
    "days_open": 63,
-   "days_quiet": 51,
+   "days_quiet": 0,
    "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -1893,7 +1893,7 @@
    "days_open": 11,
    "days_quiet": null,
    "summary": "Rebuilt Start Here, the landing page and the Architecture index, 22 pages in all, and the landing page now offers seven ways in.",
-   "next": "Its Umbrella copy, #72430, is approved and waiting to be merged. On 30 November I answered the question here about an RGW quick start for Start Here (tracker 69767). It is not part of my current work, so another contributor has written it, and it is now up for review in #74514. I will review it.",
+   "next": "Its Umbrella copy, #72430, is approved and waiting to be merged. On 30 November I answered the question here about an RGW quick start for Start Here (tracker 69767). It is not part of my current work, so another contributor has written it, and it is up for review in #74514. I reviewed it on 8 December and approved it with one optional suggestion.",
    "depends_on": "",
    "batch": "Start Here: rebuild"
   }
@@ -2046,7 +2046,7 @@
    "detail": "Tracker 69767 asks for an S3 object store quick start in Start Here. The Set Up list has a quick start for block devices but none for RGW. An RGW quick start is not part of my current work, so on 30 November I welcomed another contributor's offer to write it, modelled on the block device quick start. The page went up for review in #74514 on 1 December.",
    "impact": "Low",
    "owner": "Me",
-   "next_step": "Decided. I will review the page in #74514.",
+   "next_step": "Decided. I reviewed the page in #74514 on 8 December and approved it with one optional suggestion.",
    "prs": "#71882, #74514",
    "since": "2026-11-28",
    "due": "",
@@ -2384,6 +2384,11 @@
    "date": "2026-12-04",
    "event": "I published revised dates for the plan on the plan site. I now rewrite only the pages marked for rewriting, a group at a time, and every other page gains a page type and a one-line description in batches, counted apart. The front door is due by 28 February 2027, Block by 31 March 2027, the other user-facing pages described by 31 May 2027, the finish by 31 October 2027 and the last rewrites by 31 January 2029, with a checkpoint on 15 February 2027.",
    "prs": ""
+  },
+  {
+   "date": "2026-12-08",
+   "event": "I reviewed the RGW quick start for Start Here in #74514 and approved it with one optional suggestion.",
+   "prs": "#74514"
   }
  ],
  "weekly": [
