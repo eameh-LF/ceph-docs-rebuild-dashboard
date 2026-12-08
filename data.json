@@ -1,8 +1,8 @@
 {
  "meta": {
-  "as_of": "2026-12-06T16:12:00Z",
-  "as_of_text": "6 December 2026, 16:12 UTC",
-  "today": "2026-12-06",
+  "as_of": "2026-12-08T09:04:00Z",
+  "as_of_text": "8 December 2026, 09:04 UTC",
+  "today": "2026-12-08",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
   "current_steps": [
@@ -98,8 +98,8 @@
   }
  },
  "deltas": {
-  "merged_14d": 29,
-  "opened_14d": 21
+  "merged_14d": 18,
+  "opened_14d": 16
  },
  "focus": [
   "On 4 December I published revised dates for the plan on the plan site. I now keep to the proposal's own split, in one pass. I rewrite only the pages the door map marks for rewriting, about 90 still to do, a group at a time. Every other page gains a page type and a one-line description in batches, with its text unchanged, and I count the two kinds of work apart.",
@@ -110,37 +110,37 @@
   {
    "date": "2026-12-31",
    "label": "Block's December work waits for two PRs to merge",
-   "days": 25
+   "days": 23
   },
   {
    "date": "2027-01-15",
    "label": "Two Deploy rewrites still in draft",
-   "days": 40
+   "days": 38
   },
   {
    "date": "2027-02-15",
    "label": "Revised dates rest on rates not yet measured",
-   "days": 71
+   "days": 69
   },
   {
    "date": "2027-02-28",
    "label": "End of the planned window for step 1",
-   "days": 84
+   "days": 82
   },
   {
    "date": "2027-03-31",
    "label": "End of the planned window for step 2",
-   "days": 115
+   "days": 113
   },
   {
    "date": "2027-04-01",
    "label": "Step 3 starts",
-   "days": 116
+   "days": 114
   },
   {
    "date": "2027-06-01",
    "label": "Step 4 starts",
-   "days": 177
+   "days": 175
   }
  ],
  "steps": [
@@ -617,8 +617,8 @@
    "opened": "2026-12-03",
    "merged": "",
    "closed": "",
-   "days_open": 3,
-   "days_quiet": 3,
+   "days_open": 5,
+   "days_quiet": 5,
    "summary": "Corrects what the DNS lookup page says that mapping an image needs from DNS SRV records. The map works with records on either port, as it gives the kernel the Monitor addresses from the monitor map. The line on the default ms_mode is removed, as it does not hold for every kernel CephFS mount.",
    "next": "In review. I will merge it once it is approved.",
    "depends_on": "",
@@ -636,8 +636,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 11,
-   "days_quiet": 11,
+   "days_open": 13,
+   "days_quiet": 13,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Tentacle docs.",
    "next": "Approved and waiting to be merged into the Tentacle branch.",
    "depends_on": "",
@@ -655,8 +655,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 11,
-   "days_quiet": 11,
+   "days_open": 13,
+   "days_quiet": 13,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Umbrella docs.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -674,8 +674,8 @@
    "opened": "2026-10-20",
    "merged": "",
    "closed": "",
-   "days_open": 47,
-   "days_quiet": 2,
+   "days_open": 49,
+   "days_quiet": 4,
    "summary": "Corrects eight Manager module pages: telemetry, crash, insights, iostat, progress, influx, telegraf and alerts.",
    "next": "I answered the two review comments of 3 December on 4 December and updated one page, so it is in review again. I will merge it once it is approved.",
    "depends_on": "",
@@ -693,8 +693,8 @@
    "opened": "2026-10-15",
    "merged": "",
    "closed": "",
-   "days_open": 52,
-   "days_quiet": 35,
+   "days_open": 54,
+   "days_quiet": 37,
    "summary": "Rebuilds the page on deploying a new cluster as one procedure, from the requirements to a checked cluster.",
    "next": "In January I will put it up for review, and #74254, which builds on it, is meant to merge after it.",
    "depends_on": "",
@@ -712,8 +712,8 @@
    "opened": "2026-10-13",
    "merged": "",
    "closed": "",
-   "days_open": 54,
-   "days_quiet": 35,
+   "days_open": 56,
+   "days_quiet": 37,
    "summary": "Rewrites the page on converting an existing cluster to cephadm as one procedure, with checks and troubleshooting.",
    "next": "The step for tracker 74405 was added on 1 November. In January I will check it and put the draft up for review.",
    "depends_on": "",
@@ -731,8 +731,8 @@
    "opened": "2026-10-06",
    "merged": "",
    "closed": "",
-   "days_open": 61,
-   "days_quiet": 49,
+   "days_open": 63,
+   "days_quiet": 51,
    "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -1910,8 +1910,8 @@
    "prs": "#72867, #74798, #74510, #74511",
    "since": "2026-12-04",
    "due": "2026-12-31",
-   "days_open": 2,
-   "days_to_due": 25
+   "days_open": 4,
+   "days_to_due": 23
   },
   {
    "id": "r03",
@@ -1924,8 +1924,8 @@
    "prs": "#72729, #72640, #74254",
    "since": "2026-11-01",
    "due": "2027-01-15",
-   "days_open": 35,
-   "days_to_due": 40
+   "days_open": 37,
+   "days_to_due": 38
   },
   {
    "id": "r04",
@@ -1938,7 +1938,7 @@
    "prs": "#72430, #74302, #74303",
    "since": "2026-10-11",
    "due": "",
-   "days_open": 56,
+   "days_open": 58,
    "days_to_due": null
   },
   {
@@ -1952,7 +1952,7 @@
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
-   "days_open": 9,
+   "days_open": 11,
    "days_to_due": null
   },
   {
@@ -1966,8 +1966,8 @@
    "prs": "",
    "since": "2026-12-04",
    "due": "2027-02-15",
-   "days_open": 2,
-   "days_to_due": 71
+   "days_open": 4,
+   "days_to_due": 69
   },
   {
    "id": "r08",
@@ -1980,7 +1980,7 @@
    "prs": "#71380, #40844",
    "since": "2026-11-09",
    "due": "",
-   "days_open": 27,
+   "days_open": 29,
    "days_to_due": null
   },
   {
@@ -1994,7 +1994,7 @@
    "prs": "#69334, #70314, #72111, #72420",
    "since": "2026-10-13",
    "due": "",
-   "days_open": 54,
+   "days_open": 56,
    "days_to_due": null
   },
   {
@@ -2008,7 +2008,7 @@
    "prs": "#74310, #74400",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 13,
+   "days_open": 15,
    "days_to_due": null
   },
   {
@@ -2022,7 +2022,7 @@
    "prs": "#71609",
    "since": "2026-11-22",
    "due": "",
-   "days_open": 14,
+   "days_open": 16,
    "days_to_due": null
   },
   {
@@ -2036,7 +2036,7 @@
    "prs": "#71882",
    "since": "2026-09-30",
    "due": "",
-   "days_open": 67,
+   "days_open": 69,
    "days_to_due": null
   },
   {
@@ -2050,7 +2050,7 @@
    "prs": "#71882, #74514",
    "since": "2026-11-28",
    "due": "",
-   "days_open": 8,
+   "days_open": 10,
    "days_to_due": null
   }
  ],
@@ -2457,6 +2457,12 @@
    "week": "2026-11-30",
    "merged": 9,
    "opened": 6,
+   "merged_total": 57
+  },
+  {
+   "week": "2026-12-07",
+   "merged": 0,
+   "opened": 0,
    "merged_total": 57
   }
  ],
@@ -2950,230 +2956,6 @@
    "number": 74301,
    "title": "squid: doc/rados: correct the Stretch Clusters page",
    "event": "Opened"
-  },
-  {
-   "at": "2026-11-23 23:49",
-   "date": "2026-11-23",
-   "number": 74231,
-   "title": "doc/cephadm: correct the iSCSI Service page on credentials and TLS",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-11-23 23:49",
-   "date": "2026-11-23",
-   "number": 74230,
-   "title": "doc/rbd: correct the Librbd (Python) page",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-11-23 23:49",
-   "date": "2026-11-23",
-   "number": 74229,
-   "title": "doc: correct the QEMU, libvirt, OpenStack, Windows and install pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-11-23 23:49",
-   "date": "2026-11-23",
-   "number": 74228,
-   "title": "doc/rbd: add warnings and corrections to seven block device pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-11-23 11:33",
-   "date": "2026-11-23",
-   "number": 73370,
-   "title": "doc/rbd: correct the QEMU, libvirt, OpenStack, CloudStack and Nomad pages",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:33",
-   "date": "2026-11-23",
-   "number": 73369,
-   "title": "doc/rbd: correct the core block device pages",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:33",
-   "date": "2026-11-23",
-   "number": 73367,
-   "title": "doc: fix issues found on recently corrected pages",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:33",
-   "date": "2026-11-23",
-   "number": 73017,
-   "title": "doc/rados: correct the client and OSD release flag pages",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:33",
-   "date": "2026-11-23",
-   "number": 73015,
-   "title": "doc/rados: correct the user management page",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:33",
-   "date": "2026-11-23",
-   "number": 72918,
-   "title": "doc/cephadm: fix the monitoring, gateway, OAuth2 proxy and certificate pages",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:33",
-   "date": "2026-11-23",
-   "number": 72732,
-   "title": "doc/cephadm: correct the version tracking page",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:32",
-   "date": "2026-11-23",
-   "number": 72864,
-   "title": "doc/mgr: correct the Manager administration, localpool and hub pages",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:32",
-   "date": "2026-11-23",
-   "number": 72863,
-   "title": "doc: correct the Prometheus module and monitoring overview pages",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:32",
-   "date": "2026-11-23",
-   "number": 72862,
-   "title": "doc/mgr: correct the Dashboard page, second half",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:32",
-   "date": "2026-11-23",
-   "number": 72861,
-   "title": "doc/mgr: correct the Dashboard page, first half",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-23 11:21",
-   "date": "2026-11-23",
-   "number": 74188,
-   "title": "doc: fix small errors found while checking the block device pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-11-23 03:16",
-   "date": "2026-11-23",
-   "number": 72732,
-   "title": "doc/cephadm: correct the version tracking page",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 03:15",
-   "date": "2026-11-23",
-   "number": 73367,
-   "title": "doc: fix issues found on recently corrected pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 03:13",
-   "date": "2026-11-23",
-   "number": 73017,
-   "title": "doc/rados: correct the client and OSD release flag pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 01:48",
-   "date": "2026-11-23",
-   "number": 73370,
-   "title": "doc/rbd: correct the QEMU, libvirt, OpenStack, CloudStack and Nomad pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 01:48",
-   "date": "2026-11-23",
-   "number": 73369,
-   "title": "doc/rbd: correct the core block device pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 01:47",
-   "date": "2026-11-23",
-   "number": 73015,
-   "title": "doc/rados: correct the user management page",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 01:47",
-   "date": "2026-11-23",
-   "number": 72918,
-   "title": "doc/cephadm: fix the monitoring, gateway, OAuth2 proxy and certificate pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 01:44",
-   "date": "2026-11-23",
-   "number": 72864,
-   "title": "doc/mgr: correct the Manager administration, localpool and hub pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 01:44",
-   "date": "2026-11-23",
-   "number": 72863,
-   "title": "doc: correct the Prometheus module and monitoring overview pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 01:42",
-   "date": "2026-11-23",
-   "number": 72862,
-   "title": "doc/mgr: correct the Dashboard page, second half",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-23 01:42",
-   "date": "2026-11-23",
-   "number": 72861,
-   "title": "doc/mgr: correct the Dashboard page, first half",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-22 23:42",
-   "date": "2026-11-22",
-   "number": 73014,
-   "title": "doc/rados: correct the cache tiering page",
-   "event": "Closed"
-  },
-  {
-   "at": "2026-11-22 23:41",
-   "date": "2026-11-22",
-   "number": 73016,
-   "title": "doc/rados: correct the stretch mode page",
-   "event": "Closed"
-  },
-  {
-   "at": "2026-11-22 00:00",
-   "date": "2026-11-22",
-   "number": 73117,
-   "title": "doc/mgr: list the Manager messenger throttle options",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-22 00:00",
-   "date": "2026-11-22",
-   "number": 73010,
-   "title": "doc/rados: correct the common settings and storage devices pages",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-22 00:00",
-   "date": "2026-11-22",
-   "number": 72917,
-   "title": "doc/cephadm: fix the OSD, host management and operations pages",
-   "event": "Merged"
   }
  ]
 }
