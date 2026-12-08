@@ -221,20 +221,36 @@
     const top = 28;
     const bottom = 26;
     const x0 = labelW + 6;
-    const x1 = W - 96;
-    const start = toDate('2026-09-01');
-    const end = toDate('2027-07-01');
+    const busyOf = (st) => (st.in_review || 0) + (st.in_progress || 0);
+    const endedOf = (st) => toDate(st.end) < today && st.done < st.total;
+    const countOf = (st) => `${st.done} of ${st.total} done` + (busyOf(st) ? `, ${busyOf(st)} under way` : '') + (endedOf(st) ? ', window ended' : '');
+    // The right gutter carries each bar's count, so make it wide enough for the longest one.
+    const gutter = Math.max(96, Math.min(Math.max(...steps.map((st) => countOf(st).length)) * 6.8 + 14, W * 0.32));
+    const x1 = W - gutter;
+    // The axis follows the data: whole months from the earliest start to the end of the latest end,
+    // so a step that runs past the old fixed window stays inside the chart.
+    const firstOf = (dt) => new Date(Date.UTC(dt.getUTCFullYear(), dt.getUTCMonth(), 1));
+    const nextOf = (dt) => new Date(Date.UTC(dt.getUTCFullYear(), dt.getUTCMonth() + 1, 1));
+    const start = firstOf(new Date(Math.min(+today, ...steps.map((st) => +toDate(st.start)))));
+    const end = nextOf(new Date(Math.max(+today, ...steps.map((st) => +toDate(st.end)))));
     const x = (dt) => x0 + ((dt - start) / (end - start)) * (x1 - x0);
     const H = top + steps.length * rowH + bottom;
     const svg = s('svg', { viewBox: `0 0 ${W} ${H}`, width: W, height: H });
-    for (let m = new Date(start); m <= end; m = new Date(Date.UTC(m.getUTCFullYear(), m.getUTCMonth() + 1, 1))) {
+    const months = [];
+    for (let m = new Date(start); m < end; m = nextOf(m)) months.push(m);
+    // Name every nth month, so the labels never collide however long the plan runs.
+    // The widest tick carries a year ("Sep 2026"), so that is the spacing to clear.
+    const every = Math.max(1, Math.ceil(64 / ((x1 - x0) / Math.max(1, months.length))));
+    let shownYear = 0;
+    months.forEach((m, i) => {
+      if (i % every !== 0) return;
       const X = x(m);
       svg.append(s('line', { x1: X, x2: X, y1: top - 8, y2: H - bottom + 4, stroke: C('--line-soft') }));
-      if (m < end && (!narrow || m.getUTCMonth() % 2 === 0)) {
-        const first = !narrow && (m.getUTCMonth() === 0 || +m === +start);
-        svg.append(s('text', { x: X + 4, y: 14, 'font-weight': first ? 600 : 400 }, MON[m.getUTCMonth()] + (first ? ' ' + m.getUTCFullYear() : '')));
-      }
-    }
+      const first = m.getUTCFullYear() !== shownYear;
+      shownYear = m.getUTCFullYear();
+      svg.append(s('text', { x: X + 4, y: 14, 'font-weight': first ? 600 : 400 }, MON[m.getUTCMonth()] + (first ? ' ' + m.getUTCFullYear() : '')));
+    });
+    svg.append(s('line', { x1: x(end), x2: x(end), y1: top - 8, y2: H - bottom + 4, stroke: C('--line-soft') }));
     const T = x(today);
     svg.append(s('line', { x1: T, x2: T, y1: top - 8, y2: H - bottom + 4, stroke: C('--ceph-red'), 'stroke-width': 2, 'stroke-dasharray': '4 3' }));
     const anchor = T > W - 100 ? 'end' : 'start';
@@ -254,11 +270,11 @@
       }
       g.append(s('rect', { x: xs, y, width: Math.max(2, xe - xs), height: barH, rx: 6, fill: C('--blue-100'), stroke: C('--blue-200') }));
       const doneW = ((xe - xs) * (st.pct || 0)) / 100;
-      const busy = (st.in_review || 0) + (st.in_progress || 0);
+      const busy = busyOf(st);
       if (busy) g.append(s('rect', { x: xs, y, width: doneW + ((xe - xs) * busy) / st.total, height: barH, rx: 6, fill: C('--blue') }));
       if (doneW > 0) g.append(s('rect', { x: xs, y, width: doneW, height: barH, rx: 6, fill: C('--royal') }));
-      const ended = toDate(st.end) < today && st.done < st.total;
-      g.append(s('text', { x: xe + 6, y: y + barH / 2 + 4, fill: ended ? C('--amber') : C('--ink-2'), 'font-weight': 600 }, `${st.done} of ${st.total} done` + (busy ? `, ${busy} under way` : '') + (ended ? ', window ended' : '')));
+      const ended = endedOf(st);
+      g.append(s('text', { x: xe + 6, y: y + barH / 2 + 4, fill: ended ? C('--amber') : C('--ink-2'), 'font-weight': 600 }, clip(countOf(st), W - xe - 10, 12)));
       withTip(g, `Step ${st.step}, ${st.name} (${st.window}): ${st.done} of ${st.total} deliverables done` +
         (st.in_review ? `, ${st.in_review} in review` : '') + (st.in_progress ? `, ${st.in_progress} in progress` : '') + '.');
       const open = () => { const det = document.getElementById('step-' + st.step); if (det) { det.open = true; det.scrollIntoView({ block: 'start' }); } };
