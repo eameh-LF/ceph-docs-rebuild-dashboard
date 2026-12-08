@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-08T15:14:00Z",
-  "as_of_text": "8 December 2026, 15:14 UTC",
+  "as_of": "2026-12-08T16:13:00Z",
+  "as_of_text": "8 December 2026, 16:13 UTC",
   "today": "2026-12-08",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -213,8 +213,8 @@
    "next": "In December I will put up the kernel module page in its new shape, as the fourth worked example, and the batch that describes the other 29 Block pages. The kernel module page goes up as soon as one of my four open PRs on main has merged. Since 8 December a description batch does not count towards the four, and one batch is open at a time. The first group, basic commands and snapshots, follows in January.",
    "done": 2,
    "in_review": 0,
-   "in_progress": 2,
-   "not_started": 5,
+   "in_progress": 4,
+   "not_started": 3,
    "total": 9,
    "pct": 22,
    "deliverables": [
@@ -235,12 +235,12 @@
     },
     {
      "item": "December: the other 29 Block pages gain a page type and a one-line description in one batch, with their text unchanged.",
-     "status": "not started",
+     "status": "in progress",
      "prs": ""
     },
     {
      "item": "January to March: the 12 Block pages marked for rewriting, in three groups: basic commands and snapshots, then mirroring, live migration and encryption, then the two cache pages, Windows, Kubernetes and Nomad.",
-     "status": "not started",
+     "status": "in progress",
      "prs": ""
     },
     {
@@ -276,8 +276,8 @@
    "next": "I will merge #72867 once it is approved. The Deploy and Operate description batches start in December 2026, one at a time. The rest of this step starts in April 2027, with the scans of File and Object and the other description batches.",
    "done": 0,
    "in_review": 1,
-   "in_progress": 0,
-   "not_started": 8,
+   "in_progress": 1,
+   "not_started": 7,
    "total": 9,
    "pct": 0,
    "deliverables": [
@@ -293,7 +293,7 @@
     },
     {
      "item": "April and May 2027: the 179 other user-facing pages not marked for rewriting gain a page type and a one-line description, in batches of about 30, with their text unchanged. Deploy and Operate start early, in December 2026.",
-     "status": "not started",
+     "status": "in progress",
      "prs": ""
     },
     {
