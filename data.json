@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-08T11:16:00Z",
-  "as_of_text": "8 December 2026, 11:16 UTC",
+  "as_of": "2026-12-08T13:10:00Z",
+  "as_of_text": "8 December 2026, 13:10 UTC",
   "today": "2026-12-08",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -413,7 +413,7 @@
    "prs_open": 2,
    "status": "Mostly in: 14 of 21 pages in the new shape",
    "next_step": "In January I will check the two cephadm rewrites still in draft, #72729 (deploying a new cluster) and #72640 (converting a cluster), and put them up for review. If either is not ready by mid-January, it moves to step 3 with the last Deploy pages. Under the revised plan, merging the upgrade steps is deferred, and the Deploy page will list the five places where upgrades live today.",
-   "notes": "20 of the 21 pages are checked against the source, all but the FreeBSD page, whose current text is its port maintainer's own rewrite (#71899). Corrections are on main for 16 of the 20, and four are still to correct: converting a cluster (#72640), the cephadm landing page, Rook and Crimson. Rook stays as it is while tracker 79939 discusses removing the Rook module. Under the revised plan, the Crimson page is rewritten in the last group of step 3, planned with its maintainers. #74306, merged on 30 November, added a note on upgrading to the latest point release to the upgrade page."
+   "notes": "20 of the 21 pages are checked against the source, all but the FreeBSD page, whose current text is its port maintainer's own rewrite (#71899). Corrections are on main for 16 of the 20, and four are still to correct: converting a cluster (#72640), the cephadm landing page, Rook and Crimson. Rook stays as it is while tracker 79939 discusses removing the Rook module. Under the revised plan, the Crimson page is rewritten in the last group of step 3, planned with its maintainers. #74306, merged on 30 November, added a note on upgrading to the latest point release to the upgrade page. On 8 December I rechecked the two draft rewrites, deploying a new cluster (#72729) and converting a cluster (#72640), against the source and wrote their corrections. I also wrote and checked a page type and a one-line description for four more Deploy pages."
   },
   {
    "area": "Door 3 Operate",
@@ -429,7 +429,7 @@
    "prs_open": 4,
    "status": "Corrections mostly merged",
    "next_step": "I will merge #72867, the last corrections PR, once it is approved. Under the revised plan, the Operate pages not marked for rewriting gain a page type and a one-line description in April and May 2027, and the 18 marked pages are rewritten after the troubleshooting pages, data placement first, by 30 June 2028.",
-   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 28 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, was brought up to date with main again on 2 December, with the review suggestions of 27 November and 1 December taken, and it was approved on 3 December with review suggestions to address before it merges. I addressed them the same day, and on 4 December I answered two more review comments of 3 December, so it is in review again. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. #74798, opened on 3 December, corrects what the DNS lookup page says that mapping an image needs. The stretch mode fixes for the release branches are approved (#74301 to #74303). The Umbrella and Tentacle copies are waiting to be merged. The Squid copy did not merge before Squid's planned end of life on 2 December, and I closed it on 3 December. I no longer check the remaining 18 Operate pages as a separate step. Five of them are marked for rewriting and are checked then, and the rest gain a page type and a one-line description in April and May 2027."
+   "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 28 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, was brought up to date with main again on 2 December, with the review suggestions of 27 November and 1 December taken, and it was approved on 3 December with review suggestions to address before it merges. I addressed them the same day, and on 4 December I answered two more review comments of 3 December, so it is in review again. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. #74798, opened on 3 December, corrects what the DNS lookup page says that mapping an image needs. The stretch mode fixes for the release branches are approved (#74301 to #74303). The Umbrella and Tentacle copies are waiting to be merged. The Squid copy did not merge before Squid's planned end of life on 2 December, and I closed it on 3 December. I no longer check the remaining 18 Operate pages as a separate step. Five of them are marked for rewriting and are checked then, and the rest gain a page type and a one-line description in April and May 2027. On 8 December I wrote and checked a page type and a one-line description for 44 Operate pages, with their text left as it is."
   },
   {
    "area": "Door 4 Block",
@@ -445,7 +445,7 @@
    "prs_open": 0,
    "status": "All checked, 3 of 43 pages in the new shape",
    "next_step": "In December I will put up the kernel module page in its new shape, as the fourth worked example, and a batch that gives the other 29 Block pages a page type and a one-line description. Both go up once #72867 and #74798 have merged. From January to March I rewrite the 12 marked Block pages in three groups.",
-   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth is the kernel module page. Drafting it found two facts on the live page to correct first, and #74741, which corrects them, went up for review on 2 December and merged on 3 December. On 3 December I also opened #74794, which brings the troubleshooting entry on the block device quick start in line with #74741. It was approved and merged the same day, and it is live. On 8 December I finished writing the kernel module page in its new shape and checked it against the source. It goes up for review once #72867 and #74798 have merged."
+   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth is the kernel module page. Drafting it found two facts on the live page to correct first, and #74741, which corrects them, went up for review on 2 December and merged on 3 December. On 3 December I also opened #74794, which brings the troubleshooting entry on the block device quick start in line with #74741. It was approved and merged the same day, and it is live. On 8 December I finished writing the kernel module page in its new shape and checked it against the source. It goes up for review once #72867 and #74798 have merged. On the same day I rewrote the basic commands page and the snapshots page, the first Block group, and checked them against the source."
   },
   {
    "area": "Door 4 File",
@@ -2394,6 +2394,21 @@
    "date": "2026-12-08",
    "event": "I finished writing the kernel module page, the fourth Block worked example, in its new shape and checked it against the source.",
    "prs": ""
+  },
+  {
+   "date": "2026-12-08",
+   "event": "I wrote and checked a page type and a one-line description for 44 Operate pages and four Deploy pages, with their text left as it is.",
+   "prs": ""
+  },
+  {
+   "date": "2026-12-08",
+   "event": "I rewrote the basic commands page and the snapshots page, the first Block group, and checked them against the source.",
+   "prs": ""
+  },
+  {
+   "date": "2026-12-08",
+   "event": "I rechecked the two Deploy draft rewrites against the source and wrote their corrections.",
+   "prs": "#72640, #72729"
   }
  ],
  "weekly": [
