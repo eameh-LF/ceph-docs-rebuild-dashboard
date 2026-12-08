@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-08T10:08:00Z",
-  "as_of_text": "8 December 2026, 10:08 UTC",
+  "as_of": "2026-12-08T11:16:00Z",
+  "as_of_text": "8 December 2026, 11:16 UTC",
   "today": "2026-12-08",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -445,7 +445,7 @@
    "prs_open": 0,
    "status": "All checked, 3 of 43 pages in the new shape",
    "next_step": "In December I will put up the kernel module page in its new shape, as the fourth worked example, and a batch that gives the other 29 Block pages a page type and a one-line description. Both go up once #72867 and #74798 have merged. From January to March I rewrite the 12 marked Block pages in three groups.",
-   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth, the kernel module page, is under way: drafting it found two facts on the live page to correct first, and #74741, which corrects them, went up for review on 2 December and merged on 3 December. On 3 December I also opened #74794, which brings the troubleshooting entry on the block device quick start in line with #74741. It was approved and merged the same day, and it is live."
+   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth is the kernel module page. Drafting it found two facts on the live page to correct first, and #74741, which corrects them, went up for review on 2 December and merged on 3 December. On 3 December I also opened #74794, which brings the troubleshooting entry on the block device quick start in line with #74741. It was approved and merged the same day, and it is live. On 8 December I finished writing the kernel module page in its new shape and checked it against the source. It goes up for review once #72867 and #74798 have merged."
   },
   {
    "area": "Door 4 File",
@@ -2389,6 +2389,11 @@
    "date": "2026-12-08",
    "event": "I reviewed the RGW quick start for Start Here in #74514 and approved it with one optional suggestion.",
    "prs": "#74514"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "I finished writing the kernel module page, the fourth Block worked example, in its new shape and checked it against the source.",
+   "prs": ""
   }
  ],
  "weekly": [
