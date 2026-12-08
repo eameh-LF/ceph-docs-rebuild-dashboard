@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-08T17:41:00Z",
-  "as_of_text": "8 December 2026, 17:41 UTC",
+  "as_of": "2026-12-08T18:54:00Z",
+  "as_of_text": "8 December 2026, 18:54 UTC",
   "today": "2026-12-08",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -396,7 +396,7 @@
    "prs_merged": 2,
    "prs_open": 2,
    "status": "Done: rebuilt and live",
-   "next_step": "Nothing is left on main. On 30 November I answered the question from review on #71882: an RGW quick start for Start Here (tracker 69767) is not part of my current work, so another contributor has written it. It is up for review in #74514, and I reviewed it on 8 December. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
+   "next_step": "Nothing is left on main. On 30 November I answered the question from review on #71882: an RGW quick start for Start Here (tracker 69767) is not part of my current work, so another contributor has written it. I reviewed it in #74514 on 8 December, and it merged the same day. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
    "notes": "All 13 door map pages carry a page type since #71882 (merged 29 September). I rewrote 4 of them, the landing page among them, and described the 9 architecture pages with a page type and a one-line description, as the revised plan counts the two kinds of work apart. Every command was checked against the source, and #72214 (merged 6 October) fixed what a live check found after the merge. The two quick starts have not yet been run on a real host. The split of the hardware page into a principles page and four lookup pages stays as merged, and the revised plan drops the community survey that was to test it."
   },
   {
@@ -2064,7 +2064,7 @@
    "days_open": 11,
    "days_quiet": null,
    "summary": "Rebuilt Start Here, the landing page and the Architecture index, 22 pages in all, and the landing page now offers seven ways in.",
-   "next": "Its Umbrella copy, #72430, is approved and waiting to be merged. On 30 November I answered the question here about an RGW quick start for Start Here (tracker 69767). It is not part of my current work, so another contributor has written it, and it is up for review in #74514. I reviewed it on 8 December and approved it with one optional suggestion.",
+   "next": "Its Umbrella copy, #72430, is approved and waiting to be merged. On 30 November I answered the question here about an RGW quick start for Start Here (tracker 69767). It is not part of my current work, so another contributor has written it, in #74514. I reviewed it on 8 December and approved it with one optional suggestion. It merged the same day, with that suggestion applied.",
    "depends_on": "",
    "batch": "Start Here: rebuild"
   }
@@ -2217,7 +2217,7 @@
    "detail": "Tracker 69767 asks for an S3 object store quick start in Start Here. The Set Up list has a quick start for block devices but none for RGW. An RGW quick start is not part of my current work, so on 30 November I welcomed another contributor's offer to write it, modelled on the block device quick start. The page went up for review in #74514 on 1 December.",
    "impact": "Low",
    "owner": "Me",
-   "next_step": "Decided. I reviewed the page in #74514 on 8 December and approved it with one optional suggestion.",
+   "next_step": "Decided. I reviewed the page in #74514 on 8 December and approved it with one optional suggestion. It merged the same day, with that suggestion applied.",
    "prs": "#71882, #74514",
    "since": "2026-11-28",
    "due": "",
@@ -2605,6 +2605,11 @@
    "date": "2026-12-08",
    "event": "#72867, the last Operate corrections PR, merged after review.",
    "prs": "#72867"
+  },
+  {
+   "date": "2026-12-08",
+   "event": "The RGW quick start for Start Here merged in #74514, with my optional suggestion applied.",
+   "prs": "#74514"
   }
  ],
  "weekly": [
