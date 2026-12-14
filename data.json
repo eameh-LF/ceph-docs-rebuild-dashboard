@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-14T12:00:00Z",
-  "as_of_text": "14 December 2026, 12:00 UTC",
+  "as_of": "2026-12-14T12:56:00Z",
+  "as_of_text": "14 December 2026, 12:56 UTC",
   "today": "2026-12-14",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -21,9 +21,9 @@
   },
   "newshape": {
    "label": "Pages in the new shape",
-   "value": 103,
+   "value": 107,
    "total": 616,
-   "pct": 16.7,
+   "pct": 17.4,
    "definition": "Door map pages whose file on main carries the page type line in its header, out of all the pages the door map counts. It covers both kinds of work that the revised plan counts apart: pages rewritten in full, and pages described with a page type and a one-line description, with their text unchanged. New pages that the door map does not list are left out."
   },
   "checked": {
@@ -35,30 +35,30 @@
   },
   "merged": {
    "label": "Pull requests merged",
-   "value": 62,
+   "value": 63,
    "total": 78,
-   "pct": 79.5,
+   "pct": 80.8,
    "definition": "PRs I have opened on ceph/ceph since the proposal of 14 September 2026 that have merged, out of all I have opened since then. PRs closed without merging stay in the total."
   },
   "open": {
    "label": "Open pull requests",
-   "value": 12,
+   "value": 11,
    "total": 78,
-   "pct": 15.4,
+   "pct": 14.1,
    "definition": "PRs I have opened since 14 September 2026 that are still open, drafts and release branch copies included."
   },
   "withme": {
    "label": "Next move mine",
-   "value": 9,
-   "total": 12,
-   "pct": 75.0,
+   "value": 8,
+   "total": 11,
+   "pct": 72.7,
    "definition": "Open PRs whose next move is mine, such as a reply to a review comment, a draft to put up for review or an approved PR to merge."
   },
   "waiting": {
    "label": "With reviewers or waiting to merge",
    "value": 3,
-   "total": 12,
-   "pct": 25.0,
+   "total": 11,
+   "pct": 27.3,
    "definition": "Open PRs waiting for a review, a merge or another PR to land first. Approved PRs on the release branches count here until they are merged."
   },
   "opfixes": {
@@ -92,20 +92,20 @@
   "drafts": {
    "label": "Drafts",
    "value": 0,
-   "total": 12,
+   "total": 11,
    "pct": 0.0,
    "definition": ""
   }
  },
  "deltas": {
-  "merged_14d": 9,
+  "merged_14d": 10,
   "opened_14d": 14
  },
  "focus": [
   "On 4 December I published revised dates for the plan on the plan site. I now keep to the proposal's own split, in one pass. I rewrite only the pages the door map marks for rewriting, about 90 still to do, a group at a time. Every other page gains a page type and a one-line description in batches, with its text unchanged, and I count the two kinds of work apart.",
   "The new dates are 28 February 2027 for the front door, 31 March 2027 for Block, 31 May 2027 for describing the other user-facing pages, 31 October 2027 to finish and lock it in, and 31 January 2029 for the last rewrites. On 15 February 2027 I will measure what the Block description batch and the first Block group took, and reset the later dates once.",
   "On 8 December I dropped my limit of four open PRs on main, so each piece of work goes up for review as soon as it is checked. The same day nine new PRs went up for review: the kernel module page in its new shape, eight rewritten Block pages, a batch that describes the other 29 Block pages, the door pages for Operate, Storage Services, Reference and Develop, and description batches for four Deploy pages and 44 Operate pages. My two Deploy drafts left draft and are in review too. #72867, the last Operate corrections PR, merged the same day. On 9 December a third Operate description batch followed, for the eight Manager pages that it corrected (#75004).",
-  "The first reviews of this work came between 10 and 12 December. The first Operate description batch, #74959, merged on 12 December. Three more batches merged on 14 December: #74957 for Deploy, #74958 for Operate and #74955 for Block. Deploy now has 18 of its 21 pages in the new shape, Operate 41 of 72 and Block 30 of 43. The other PRs have review points for me to answer, and I will ask for approval of each new version."
+  "The first reviews of this work came between 10 and 12 December. The first Operate description batch, #74959, merged on 12 December. Three more batches merged on 14 December: #74957 for Deploy, #74958 for Operate and #74955 for Block. Four rewritten Block pages merged the same day, in #74963. Deploy now has 18 of its 21 pages in the new shape, Operate 41 of 72 and Block 34 of 43. The other PRs have review points for me to answer, and I will ask for approval of each new version."
  ],
  "dates": [
   {
@@ -210,8 +210,8 @@
    "start": "2026-11-01",
    "end": "2027-03-31",
    "status_text": "Corrections done, three of four worked examples and the description batch merged, due by 31 March 2027",
-   "summary": "All 43 Block pages in the door map were checked against the source and corrected, in 10 PRs merged between 23 November and 3 December. Three of the four worked examples are on main and live: the librbd settings and exclusive locks pages (#74510) and the Block door page (#74511). The 12 iSCSI pages carry one shared deprecation warning. The revised plan moves the end of this step from December 2026 to 31 March 2027 and follows the proposal's split. The 12 Block pages marked for rewriting are rewritten in three groups from December to March, and the other 29 gain a page type and a one-line description in one batch in December, with their text unchanged. This replaces what my progress page said on 26 November, that the other 39 Block pages would follow in the same shape. On 8 December the kernel module page, eight of the 12 marked pages and the description batch went up for review. The description batch merged on 14 December.",
-   "next": "The batch that describes the other 29 Block pages, #74955, merged on 14 December. The kernel module page (#74960) and eight of the 12 marked pages (#74961 to #74963) have been in review since 8 December. The first reviews came on 10 and 11 December, and they have review points for me to answer. The other four follow by March: the two hub pages, the live migration page once another change to it has landed, and the Windows page once its maintainers have heard.",
+   "summary": "All 43 Block pages in the door map were checked against the source and corrected, in 10 PRs merged between 23 November and 3 December. Three of the four worked examples are on main and live: the librbd settings and exclusive locks pages (#74510) and the Block door page (#74511). The 12 iSCSI pages carry one shared deprecation warning. The revised plan moves the end of this step from December 2026 to 31 March 2027 and follows the proposal's split. The 12 Block pages marked for rewriting are rewritten in three groups from December to March, and the other 29 gain a page type and a one-line description in one batch in December, with their text unchanged. This replaces what my progress page said on 26 November, that the other 39 Block pages would follow in the same shape. On 8 December the kernel module page, eight of the 12 marked pages and the description batch went up for review. The description batch merged on 14 December, and so did four of the marked pages (#74963).",
+   "next": "The batch that describes the other 29 Block pages, #74955, merged on 14 December, and so did four of the 12 marked pages, in #74963. The kernel module page (#74960) and four more marked pages (#74961 and #74962) have been in review since 8 December. The first reviews came on 10 and 11 December, and they have review points for me to answer. The other four follow by March: the two hub pages, the live migration page once another change to it has landed, and the Windows page once its maintainers have heard.",
    "done": 3,
    "in_review": 1,
    "in_progress": 2,
@@ -240,9 +240,9 @@
      "prs": "#74955 (merged 14 December)"
     },
     {
-     "item": "December to March: the 12 Block pages marked for rewriting, in three groups: basic commands and snapshots, then mirroring, live migration and encryption, then the two cache pages, Windows, Kubernetes and Nomad. Eight of them went up for review in December.",
+     "item": "December to March: the 12 Block pages marked for rewriting, in three groups: basic commands and snapshots, then mirroring, live migration and encryption, then the two cache pages, Windows, Kubernetes and Nomad. Eight of them went up for review in December, and four of those merged on 14 December.",
      "status": "in progress",
-     "prs": "#74961, #74962 and #74963 (eight pages, in review since 8 December)"
+     "prs": "#74963 (four pages, merged on 14 December); #74961 and #74962 (four pages, in review since 8 December)"
     },
     {
      "item": "Pool creation and the client user steps each written once, in the first group, and included in the pages that are rewritten.",
@@ -437,16 +437,16 @@
    "name": "Block (RBD)",
    "pages": 43,
    "checked": 43,
-   "reshaped": 30,
-   "checked_only": 13,
+   "reshaped": 34,
+   "checked_only": 9,
    "remaining": 0,
    "pct_checked": 100.0,
-   "pct_reshaped": 69.8,
-   "prs_merged": 16,
-   "prs_open": 4,
-   "status": "All checked, 30 of 43 pages in the new shape",
-   "next_step": "The batch that describes the other Block pages, #74955, merged on 14 December. 27 of its 29 pages are Block pages in the door map, so 30 of the 43 Block pages are now in the new shape. The kernel module page (#74960) and eight of the 12 marked pages (#74961 to #74963) have been in review since 8 December, and the first reviews came on 10 and 11 December. #74960 and #74963 are approved, with review points for me to answer first. #74961 and #74962 each have one review point. Another open PR changes a few lines on seven of the rewritten pages, and I will rebase those when it merges. By March I rewrite the last four marked pages: the two hub pages, the live migration page and the Windows page. The Storage Services door page, which leads to Block, is in review in #74956.",
-   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth worked example is the kernel module page. Drafting it found two facts on the live page to correct first, and #74741, which corrects them, went up for review on 2 December and merged on 3 December. On 3 December I also opened #74794, which brings the troubleshooting entry on the block device quick start in line with #74741. It was approved and merged the same day, and it is live. On 8 December I finished writing the kernel module page in its new shape and checked it against the source. It went up for review on 8 December, in #74960. On the same day I rewrote the basic commands page and the snapshots page, the first Block group, and checked them against the source. I also gave six more Block pages their new shape and checked them against the source: the mirroring and encryption pages, the two cache pages, the Kubernetes page and the Nomad page. They went up for review the same day, in #74961 to #74963. The live migration page and the Windows page come later. The first reviews of these PRs came on 10 and 11 December. The batch that describes the other Block pages went up for review on 8 December, in #74955, and merged on 14 December."
+   "pct_reshaped": 79.1,
+   "prs_merged": 17,
+   "prs_open": 3,
+   "status": "All checked, 34 of 43 pages in the new shape",
+   "next_step": "Two Block PRs merged on 14 December. The batch that describes the other Block pages, #74955, gave 27 Block pages in the door map their new shape. #74963 added four rewritten pages: the two cache pages, the Kubernetes page and the Nomad page. So 34 of the 43 Block pages are now in the new shape, 7 rewritten and 27 described. The kernel module page (#74960) and four more of the 12 marked pages (#74961 and #74962) have been in review since 8 December, and the first reviews came on 10 and 11 December. #74960 is approved, with review points for me to answer first. #74961 and #74962 each have one review point. Another open PR changes a few lines on the four rewritten pages still in review, and I will rebase those when it merges. By March I rewrite the last four marked pages: the two hub pages, the live migration page and the Windows page. The Storage Services door page, which leads to Block, is in review in #74956.",
+   "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth worked example is the kernel module page. Drafting it found two facts on the live page to correct first, and #74741, which corrects them, went up for review on 2 December and merged on 3 December. On 3 December I also opened #74794, which brings the troubleshooting entry on the block device quick start in line with #74741. It was approved and merged the same day, and it is live. On 8 December I finished writing the kernel module page in its new shape and checked it against the source. It went up for review on 8 December, in #74960. On the same day I rewrote the basic commands page and the snapshots page, the first Block group, and checked them against the source. I also gave six more Block pages their new shape and checked them against the source: the mirroring and encryption pages, the two cache pages, the Kubernetes page and the Nomad page. They went up for review the same day, in #74961 to #74963. The live migration page and the Windows page come later. The first reviews of these PRs came on 10 and 11 December. The batch that describes the other Block pages went up for review on 8 December, in #74955, and merged on 14 December. The two cache pages, the Kubernetes page and the Nomad page merged the same day, in #74963."
   },
   {
    "area": "Door 4 File",
@@ -547,8 +547,8 @@
  ],
  "pages": {
   "total": 616,
-  "reshaped": 103,
-  "checked_only": 28,
+  "reshaped": 107,
+  "checked_only": 24,
   "remaining": 485
  },
  "audits": [
@@ -586,7 +586,7 @@
  "pipeline": [
   {
    "stage": "With me",
-   "count": 9
+   "count": 8
   },
   {
    "stage": "In review",
@@ -624,25 +624,6 @@
    "next": "In review since 9 December. On 10 December a reviewer suggested one wording change to the description line of the crash page, which I will answer. I will merge it once it is approved.",
    "depends_on": "",
    "batch": "Operate: descriptions"
-  },
-  {
-   "number": 74963,
-   "title": "doc/rbd: rewrite the cache, Kubernetes and Nomad pages",
-   "url": "https://github.com/ceph/ceph/pull/74963",
-   "door": "Block",
-   "state": "Open",
-   "stage": "With me",
-   "review": "Approved",
-   "branch": "main",
-   "opened": "2026-12-08",
-   "merged": "",
-   "closed": "",
-   "days_open": 6,
-   "days_quiet": 3,
-   "summary": "Rewrites the two cache pages and the Nomad page as procedure pages, and keeps the Kubernetes page a short pointer page, from the third Block rewrite group.",
-   "next": "Approved on 11 December, with one point to answer first: the description line of the Kubernetes page needs new wording. I will change it and ask for approval of the new version. Another open PR changes a few lines on the two cache pages and the Nomad page, and I will rebase on it when it merges.",
-   "depends_on": "",
-   "batch": "Block: rewrite groups"
   },
   {
    "number": 74962,
@@ -833,6 +814,25 @@
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
    "batch": "Start Here: rebuild"
+  },
+  {
+   "number": 74963,
+   "title": "doc/rbd: rewrite the cache, Kubernetes and Nomad pages",
+   "url": "https://github.com/ceph/ceph/pull/74963",
+   "door": "Block",
+   "state": "Merged",
+   "stage": "Merged",
+   "review": "",
+   "branch": "main",
+   "opened": "2026-12-08",
+   "merged": "2026-12-14",
+   "closed": "",
+   "days_open": 6,
+   "days_quiet": null,
+   "summary": "Rewrote the two cache pages and the Nomad page as procedure pages, and kept the Kubernetes page a short pointer page, from the third Block rewrite group.",
+   "next": "Merged on 14 December.",
+   "depends_on": "",
+   "batch": "Block: rewrite groups"
   },
   {
    "number": 74959,
@@ -2094,7 +2094,7 @@
    "id": "r02",
    "type": "Risk",
    "title": "More of my PRs open at once since December",
-   "detail": "On 8 December I dropped my limit of four open PRs on main, so that finished pages no longer wait. The same day nine new PRs went up for review: the kernel module page in its new shape (#74960), eight of the 12 Block pages marked for rewriting (#74961 to #74963), a batch that describes the other 29 Block pages (#74955), the door pages for Operate, Storage Services, Reference and Develop (#74956), and description batches for four Deploy pages and 44 Operate pages (#74957 to #74959). My two Deploy drafts left draft the same day. On 9 December a third Operate description batch followed, for eight Manager pages (#75004). Reviewers have more to read, and I rebase more often. The reviews came between 10 and 12 December. The first Operate description batch (#74959) merged on 12 December. Three more batches (#74955, #74957 and #74958) merged on 14 December after review. The other PRs have review points for me to answer, and two of them have changes requested. Twelve of my PRs are now open, three of them copies for release branches. Another open PR changes a few lines on seven of the rewritten Block pages, and I will rebase those when it merges.",
+   "detail": "On 8 December I dropped my limit of four open PRs on main, so that finished pages no longer wait. The same day nine new PRs went up for review: the kernel module page in its new shape (#74960), eight of the 12 Block pages marked for rewriting (#74961 to #74963), a batch that describes the other 29 Block pages (#74955), the door pages for Operate, Storage Services, Reference and Develop (#74956), and description batches for four Deploy pages and 44 Operate pages (#74957 to #74959). My two Deploy drafts left draft the same day. On 9 December a third Operate description batch followed, for eight Manager pages (#75004). Reviewers have more to read, and I rebase more often. The reviews came between 10 and 12 December. The first Operate description batch (#74959) merged on 12 December. Three more batches (#74955, #74957 and #74958) merged on 14 December after review, and so did four rewritten Block pages (#74963). The other PRs have review points for me to answer, and two of them have changes requested. Eleven of my PRs are now open, three of them copies for release branches. Another open PR changes a few lines on the four rewritten Block pages still in review, and I will rebase those when it merges.",
    "impact": "High",
    "owner": "Me",
    "next_step": "I will answer each review point, ask for approval of the new versions, and rebase where another change lands first. On 15 February 2027 I measure what the Block description batch and the first Block group took.",
@@ -2192,7 +2192,7 @@
    "id": "r10",
    "type": "Decision",
    "title": "Block shape decisions",
-   "detail": "The revised plan of 4 December settles the open Block shape calls. The iSCSI pages keep the shared deprecation warning from #74310 and #74400 and gain a page type and a one-line description in December. One retirement page replaces them when the gateway leaves the code. The Kubernetes and Nomad pages are rewritten and listed under Kubernetes. Before I split the Windows pages, I will let their maintainers know. The NVMe-oF pages gain a description in December. Since 8 December the Kubernetes and Nomad pages have been in review in #74963. The batch that describes the iSCSI and NVMe-oF pages, #74955, went up the same day and merged on 14 December.",
+   "detail": "The revised plan of 4 December settles the open Block shape calls. The iSCSI pages keep the shared deprecation warning from #74310 and #74400 and gain a page type and a one-line description in December. One retirement page replaces them when the gateway leaves the code. The Kubernetes and Nomad pages are rewritten and listed under Kubernetes. Before I split the Windows pages, I will let their maintainers know. The NVMe-oF pages gain a description in December. The Kubernetes and Nomad pages went up for review in #74963 on 8 December and merged on 14 December. The batch that describes the iSCSI and NVMe-oF pages, #74955, went up the same day and merged on 14 December too.",
    "impact": "Low",
    "owner": "Me",
    "next_step": "Decided. These follow in the Block work from December to March.",
@@ -2650,6 +2650,11 @@
    "date": "2026-12-14",
    "event": "Three more description batches merged after review, for Deploy (#74957), Operate (#74958) and Block (#74955). Deploy now has 18 of its 21 pages in the new shape, Operate 41 of 72 and Block 30 of 43.",
    "prs": "#74957, #74958, #74955"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "Four rewritten Block pages merged after review: the two cache pages, the Kubernetes page and the Nomad page. Block now has 34 of its 43 pages in the new shape.",
+   "prs": "#74963"
   }
  ],
  "weekly": [
@@ -2733,12 +2738,19 @@
   },
   {
    "week": "2026-12-14",
-   "merged": 3,
+   "merged": 4,
    "opened": 0,
-   "merged_total": 62
+   "merged_total": 63
   }
  ],
  "activity": [
+  {
+   "at": "2026-12-14 11:58",
+   "date": "2026-12-14",
+   "number": 74963,
+   "title": "doc/rbd: rewrite the cache, Kubernetes and Nomad pages",
+   "event": "Merged"
+  },
   {
    "at": "2026-12-14 11:47",
    "date": "2026-12-14",
