@@ -1,8 +1,8 @@
 {
  "meta": {
-  "as_of": "2026-12-14T23:49:00Z",
-  "as_of_text": "14 December 2026, 23:49 UTC",
-  "today": "2026-12-14",
+  "as_of": "2026-12-15T00:03:00Z",
+  "as_of_text": "15 December 2026, 00:03 UTC",
+  "today": "2026-12-15",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
   "current_steps": [
@@ -98,50 +98,50 @@
   }
  },
  "deltas": {
-  "merged_14d": 20,
-  "opened_14d": 17
+  "merged_14d": 19,
+  "opened_14d": 16
  },
  "focus": [
   "On 4 December I published revised dates for the plan on the plan site. I now keep to the proposal's own split, in one pass. I rewrite only the pages the door map marks for rewriting, about 90 still to do, a group at a time. Every other page gains a page type and a one-line description in batches, with its text unchanged, and I count the two kinds of work apart.",
   "The new dates are 28 February 2027 for the front door, 31 March 2027 for Block, 31 May 2027 for describing the other user-facing pages, 31 October 2027 to finish and lock it in, and 31 January 2029 for the last rewrites. On 15 February 2027 I will measure what the Block description batch and the first Block group took, and reset the later dates once.",
   "On 8 December I dropped my limit of four open PRs on main, so each piece of work goes up for review as soon as it is checked. The same day nine new PRs went up for review: the kernel module page in its new shape, eight rewritten Block pages, a batch that describes the other 29 Block pages, the door pages for Operate, Storage Services, Reference and Develop, and description batches for four Deploy pages and 44 Operate pages. My two Deploy drafts left draft and are in review too. #72867, the last Operate corrections PR, merged the same day. On 9 December a third Operate description batch followed, for the eight Manager pages that it corrected (#75004).",
-  "The first reviews of this work came between 10 and 12 December. The first Operate description batch, #74959, merged on 12 December. Three more batches merged on 14 December: #74957 for Deploy, #74958 for Operate and #74955 for Block. Four rewritten Block pages merged the same day, in #74963, and so did the kernel module page, in #74960. That brought Deploy to 18 of its 21 pages in the new shape, Operate to 41 of 72 and Block to 35 of 43. On 14 December I answered the review points on seven more PRs. The kernel module page among them has merged and is live. The last, #72640, is rebased, and I replied on its four points and asked for a new review. The same day I opened #75343 and #75350, which rewrite nine of the Operate pages marked for rewriting, ahead of the plan's date. Later that day nine of my open PRs were approved on their current versions, and all nine merged that evening. Deploy now has 20 of its 21 pages in the new shape, Operate 54 of 72 and Block 39 of 43, and six of the seven door pages are on main. The merged pages are live on docs.ceph.com, and my checks after the merges were clean."
+  "The first reviews of this work came between 10 and 12 December. The first Operate description batch, #74959, merged on 12 December. Three more batches merged on 14 December: #74957 for Deploy, #74958 for Operate and #74955 for Block. Four rewritten Block pages merged the same day, in #74963, and so did the kernel module page, in #74960. That brought Deploy to 18 of its 21 pages in the new shape, Operate to 41 of 72 and Block to 35 of 43. On 14 December I answered the review points on seven more PRs. The kernel module page among them has merged and is live. The last, #72640, is rebased, and I replied on its four points and asked for a new review. The same day I opened #75343 and #75350, which rewrite nine of the Operate pages marked for rewriting, ahead of the plan's date. Later that day nine of my open PRs were approved on their current versions, and all nine merged that evening. Deploy now has 20 of its 21 pages in the new shape, Operate 54 of 72 and Block 39 of 43, and six of the seven door pages are on main. The merged pages are live on docs.ceph.com, and my checks after the merges were clean. I also asked for a review of #75343, and I offered the authors of three other open PRs help with a rebase."
  ],
  "dates": [
   {
    "date": "2027-01-15",
    "label": "Two Deploy rewrites merged",
-   "days": 32
+   "days": 31
   },
   {
    "date": "2027-02-15",
    "label": "More of my PRs open at once since December",
-   "days": 63
+   "days": 62
   },
   {
    "date": "2027-02-15",
    "label": "Revised dates rest on rates not yet measured",
-   "days": 63
+   "days": 62
   },
   {
    "date": "2027-02-28",
    "label": "End of the planned window for step 1",
-   "days": 76
+   "days": 75
   },
   {
    "date": "2027-03-31",
    "label": "End of the planned window for step 2",
-   "days": 107
+   "days": 106
   },
   {
    "date": "2027-04-01",
    "label": "Step 3 starts",
-   "days": 108
+   "days": 107
   },
   {
    "date": "2027-06-01",
    "label": "Step 4 starts",
-   "days": 169
+   "days": 168
   }
  ],
  "steps": [
@@ -274,7 +274,7 @@
    "end": "2029-01-31",
    "status_text": "Started early with Operate corrections, pages described by 31 May 2027, rewrites by 31 January 2029",
    "summary": "Operate was mapped on 14 October, and I checked 54 of its 72 pages against the source and sent corrections a batch at a time. 29 of the 31 correction PRs have merged and two were closed. The last, #72867, merged on 8 December. The revised plan splits the rest of this step in two. In April and May 2027, File and Object each get one short scan for harmful errors only, and the 179 other user-facing pages not marked for rewriting gain a page type and a one-line description in batches. On 8 December I brought the Deploy and Operate descriptions forward, so they start in December 2026. The Deploy batch and the two Operate batches went up for review the same day, and a third Operate batch followed on 9 December. The first Operate batch, #74959, merged on 12 December. The Deploy batch and the other two Operate batches merged on 14 December. Deploy now has 20 of its 21 pages in the new shape, with the two rewrites from step 1, and Operate 54 of its 72, with five rewritten pages from #75350. From October 2027 the marked pages are rewritten a group at a time: the troubleshooting pages by 31 December 2027, Operate by 30 June 2028, File by 31 October 2028 and Object by 31 January 2029. Troubleshoot and Operate now come before CephFS, and I no longer check the last 18 Operate pages as a separate step.",
-   "next": "#74959 merged on 12 December, and the Deploy description batch (#74957) and the other two Operate batches (#74958 and #75004) on 14 December. #75350, which rewrites five of the Operate pages marked for rewriting, merged the same day, ahead of the plan's date, and so did the DNS lookup correction (#74798). They are live on docs.ceph.com, and my checks after the merges were clean. #75343, which rewrites four more, waits for review. The rest of this step starts in April 2027, with the scans of File and Object and the other description batches.",
+   "next": "#74959 merged on 12 December, and the Deploy description batch (#74957) and the other two Operate batches (#74958 and #75004) on 14 December. #75350, which rewrites five of the Operate pages marked for rewriting, merged the same day, ahead of the plan's date, and so did the DNS lookup correction (#74798). They are live on docs.ceph.com, and my checks after the merges were clean. #75343, which rewrites four more, waits for the review I asked for on 14 December. The rest of this step starts in April 2027, with the scans of File and Object and the other description batches.",
    "done": 1,
    "in_review": 0,
    "in_progress": 2,
@@ -429,7 +429,7 @@
    "prs_merged": 37,
    "prs_open": 3,
    "status": "54 of 72 pages in the new shape, four rewritten pages in review, all 31 corrections PRs merged or closed",
-   "next_step": "Three batches that give Operate pages a page type and a one-line description have merged, #74959 on 12 December, and #74958 and #75004, for the eight Manager pages that #72867 corrected, on 14 December. #75350, which rewrites five cephadm pages marked for rewriting (Service Management, Cephadm Operations, Host Management, and the monitoring and OSD service pages), merged on 14 December too, and so did the Operate door page, in #74956. So 54 of the 72 Operate pages are now in the new shape, 5 rewritten and 49 described. They are live on docs.ceph.com, and my checks after the merges were clean. #75343 rewrites four more marked pages, the cluster hub, Configuring Ceph, and the monitoring and user management pages, and it waits for review. 14 pages have nothing up for review yet. 9 of them are pages marked for rewriting, and I have checked 4 of those against the source. Two more, the common settings page and the Jaeger tracing page, are also being changed in other open PRs. The last three are include files of the Dashboard page, which cannot carry a page type of their own. Under the revised plan, the 18 marked pages are rewritten after the troubleshooting pages, data placement first, by 30 June 2028. #75343 and #75350 are ahead of that date.",
+   "next_step": "Three batches that give Operate pages a page type and a one-line description have merged, #74959 on 12 December, and #74958 and #75004, for the eight Manager pages that #72867 corrected, on 14 December. #75350, which rewrites five cephadm pages marked for rewriting (Service Management, Cephadm Operations, Host Management, and the monitoring and OSD service pages), merged on 14 December too, and so did the Operate door page, in #74956. So 54 of the 72 Operate pages are now in the new shape, 5 rewritten and 49 described. They are live on docs.ceph.com, and my checks after the merges were clean. #75343 rewrites four more marked pages, the cluster hub, Configuring Ceph, and the monitoring and user management pages, and it waits for the review I asked for on 14 December. 14 pages have nothing up for review yet. 9 of them are pages marked for rewriting, and I have checked 4 of those against the source. Two more, the common settings page and the Jaeger tracing page, are also being changed in other open PRs. The last three are include files of the Dashboard page, which cannot carry a page type of their own. Under the revised plan, the 18 marked pages are rewritten after the troubleshooting pages, data placement first, by 30 June 2028. #75343 and #75350 are ahead of that date.",
    "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 29 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, merged on 8 December after review. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. #74798, opened on 3 December, corrects what the DNS lookup page says that mapping an image needs. It was approved on 12 December, with one wording point to settle first. I made that change, and the new version was approved and merged on 14 December. The stretch mode fixes for the release branches are approved (#74301 to #74303). The Umbrella and Tentacle copies are waiting to be merged. The Squid copy did not merge before Squid's planned end of life on 2 December, and I closed it on 3 December. I no longer check the remaining 18 Operate pages as a separate step. Five of them are marked for rewriting and are checked then, and the rest gain a page type and a one-line description from December 2026. On 8 December I wrote and checked a page type and a one-line description for 44 Operate pages, with their text left as it is. They went up for review the same day, in #74958 and #74959. On 9 December the eight Manager pages that #72867 corrected followed, in #75004. #74959 merged on 12 December after review. 24 of its 26 pages are Operate pages in the door map, and the other two are newer pages that the door map does not list. #74958 merged on 14 December after review. 17 of its 18 pages are Operate pages in the door map, and the other is a newer page that the door map does not list. #75004 merged on 14 December too, and all eight of its pages are Operate pages in the door map."
   },
   {
@@ -618,10 +618,10 @@
    "opened": "2026-12-14",
    "merged": "",
    "closed": "",
-   "days_open": 0,
-   "days_quiet": 0,
+   "days_open": 1,
+   "days_quiet": 1,
    "summary": "Rewrites four pages of the Ceph Storage Cluster section that are marked for rewriting, one commit per page. The cluster hub groups its links by what the reader wants to do, Configuring Ceph becomes a reference page, and the monitoring and user management pages become procedure pages. The pages keep their addresses and every label.",
-   "next": "Opened on 14 December, ahead of the plan's date for these pages. Its checks are complete, and it waits for review. Four other open PRs change lines on three of these pages, and I will rebase on whichever merges first.",
+   "next": "Opened on 14 December, ahead of the plan's date for these pages. Its checks are complete. I asked for a review on 14 December, and it waits for that review. Four other open PRs change lines on three of these pages, and I will rebase on whichever merges first.",
    "depends_on": "",
    "batch": "Operate: rewrite groups"
   },
@@ -637,8 +637,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 19,
-   "days_quiet": 19,
+   "days_open": 20,
+   "days_quiet": 20,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Tentacle docs.",
    "next": "Approved and waiting to be merged into the Tentacle branch.",
    "depends_on": "",
@@ -656,8 +656,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 19,
-   "days_quiet": 19,
+   "days_open": 20,
+   "days_quiet": 20,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Umbrella docs.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -675,8 +675,8 @@
    "opened": "2026-10-06",
    "merged": "",
    "closed": "",
-   "days_open": 69,
-   "days_quiet": 6,
+   "days_open": 70,
+   "days_quiet": 7,
    "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -2154,12 +2154,12 @@
    "detail": "On 8 December I dropped my limit of four open PRs on main, so that finished pages no longer wait. The same day nine new PRs went up for review: the kernel module page in its new shape (#74960), eight of the 12 Block pages marked for rewriting (#74961 to #74963), a batch that describes the other 29 Block pages (#74955), the door pages for Operate, Storage Services, Reference and Develop (#74956), and description batches for four Deploy pages and 44 Operate pages (#74957 to #74959). My two Deploy drafts left draft the same day. On 9 December a third Operate description batch followed, for eight Manager pages (#75004). Reviewers have more to read, and I rebase more often. The reviews came between 10 and 12 December. The first Operate description batch (#74959) merged on 12 December. Three more batches (#74955, #74957 and #74958) merged on 14 December after review, and so did four rewritten Block pages (#74963) and the kernel module page (#74960). On 14 December I answered the review points on the other PRs of this risk, and the new versions of those still open were approved the same day. I also opened #75336, which rewords the description of the Kubernetes page, as a reviewer asked on #74963, and two PRs that rewrite nine Operate pages marked for rewriting, #75343 and #75350. #75336 and #75350 were approved on 14 December too. Later that day all nine approved PRs merged, so four of my PRs are open, #75343, which waits for review, and three copies for release branches.",
    "impact": "Medium",
    "owner": "Me",
-   "next_step": "#75343 waits for review. On 15 February 2027 I measure what the Block description batch and the first Block group took. Both merged on 14 December.",
+   "next_step": "I asked for a review of #75343 on 14 December, and it waits for that review. On 15 February 2027 I measure what the Block description batch and the first Block group took. Both merged on 14 December.",
    "prs": "#74955, #74956, #74957, #74958, #74959, #74960, #74961, #74962, #74963, #75004, #75336, #75343, #75350",
    "since": "2026-12-08",
    "due": "2027-02-15",
-   "days_open": 6,
-   "days_to_due": 63
+   "days_open": 7,
+   "days_to_due": 62
   },
   {
    "id": "r04",
@@ -2172,7 +2172,7 @@
    "prs": "#72430, #74302, #74303",
    "since": "2026-10-11",
    "due": "",
-   "days_open": 64,
+   "days_open": 65,
    "days_to_due": null
   },
   {
@@ -2186,8 +2186,8 @@
    "prs": "",
    "since": "2026-12-04",
    "due": "2027-02-15",
-   "days_open": 10,
-   "days_to_due": 63
+   "days_open": 11,
+   "days_to_due": 62
   },
   {
    "id": "r03",
@@ -2200,8 +2200,8 @@
    "prs": "#72729, #72640, #74254, #74837, #75183",
    "since": "2026-11-01",
    "due": "2027-01-15",
-   "days_open": 43,
-   "days_to_due": 32
+   "days_open": 44,
+   "days_to_due": 31
   },
   {
    "id": "r07",
@@ -2214,21 +2214,21 @@
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
-   "days_open": 17,
+   "days_open": 18,
    "days_to_due": null
   },
   {
    "id": "r08",
    "type": "Risk",
    "title": "Clashes with other open Block changes",
-   "detail": "Other contributors have open PRs on the live migration and man page index pages. Under the revised plan, the live migration page is rewritten in February, once the other change to that page has landed. The man page index page only gains a page type and a one-line description in the December batch. The open changes to the OpenStack and mirroring pages, and the link change on the Block door page, merged on 30 November. The mirroring and encryption pages went up for review on 8 December in #74962, without the live migration page, and merged on 14 December with the basic commands and snapshots pages (#74961). Another contributor's open link fix, #74761, changes a few lines on seven of the rewritten Block pages, all of which are now on main.",
+   "detail": "Other contributors have open PRs on the live migration and man page index pages. Under the revised plan, the live migration page is rewritten in February, once the other change to that page has landed. The man page index page only gains a page type and a one-line description in the December batch. The open changes to the OpenStack and mirroring pages, and the link change on the Block door page, merged on 30 November. The mirroring and encryption pages went up for review on 8 December in #74962, without the live migration page, and merged on 14 December with the basic commands and snapshots pages (#74961). Another contributor's open link fix, #74761, changes a few lines on seven of the rewritten Block pages, all of which are now on main. I offered its author help with a rebase.",
    "impact": "Low",
    "owner": "Me",
    "next_step": "I will rewrite the live migration page in February, after the other change to it has landed.",
    "prs": "#71380, #40844, #74761",
    "since": "2026-11-09",
    "due": "",
-   "days_open": 35,
+   "days_open": 36,
    "days_to_due": null
   },
   {
@@ -2242,7 +2242,7 @@
    "prs": "#69334, #72111, #72420, #74957",
    "since": "2026-10-13",
    "due": "",
-   "days_open": 62,
+   "days_open": 63,
    "days_to_due": null
   },
   {
@@ -2256,7 +2256,7 @@
    "prs": "#74310, #74400",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 21,
+   "days_open": 22,
    "days_to_due": null
   },
   {
@@ -2270,7 +2270,7 @@
    "prs": "#71609",
    "since": "2026-11-22",
    "due": "",
-   "days_open": 22,
+   "days_open": 23,
    "days_to_due": null
   },
   {
@@ -2284,7 +2284,7 @@
    "prs": "#71882",
    "since": "2026-09-30",
    "due": "",
-   "days_open": 75,
+   "days_open": 76,
    "days_to_due": null
   },
   {
@@ -2298,7 +2298,7 @@
    "prs": "#71882, #74514",
    "since": "2026-11-28",
    "due": "",
-   "days_open": 16,
+   "days_open": 17,
    "days_to_due": null
   }
  ],
@@ -3299,104 +3299,6 @@
    "number": 74510,
    "title": "doc/rbd: rewrite the librbd settings and exclusive locks pages",
    "event": "Review comment"
-  },
-  {
-   "at": "2026-11-30 23:32",
-   "date": "2026-11-30",
-   "number": 74308,
-   "title": "doc/rbd: describe NVMe-oF auto-listeners",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-30 23:32",
-   "date": "2026-11-30",
-   "number": 74307,
-   "title": "doc/mgr: add the message label to the ceph_health_detail sample",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-30 23:32",
-   "date": "2026-11-30",
-   "number": 74306,
-   "title": "doc/cephadm: say to upgrade to the latest point release",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-30 23:32",
-   "date": "2026-11-30",
-   "number": 74305,
-   "title": "doc/rados: take the licence flag out of the TELEMETRY_CHANGED step",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-30 23:32",
-   "date": "2026-11-30",
-   "number": 74304,
-   "title": "doc/rados: correct a troubleshooting row on the Stretch Clusters page",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-11-30 15:34",
-   "date": "2026-11-30",
-   "number": 74308,
-   "title": "doc/rbd: describe NVMe-oF auto-listeners",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-30 15:33",
-   "date": "2026-11-30",
-   "number": 74307,
-   "title": "doc/mgr: add the message label to the ceph_health_detail sample",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-30 15:33",
-   "date": "2026-11-30",
-   "number": 74306,
-   "title": "doc/cephadm: say to upgrade to the latest point release",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-30 15:33",
-   "date": "2026-11-30",
-   "number": 74305,
-   "title": "doc/rados: take the licence flag out of the TELEMETRY_CHANGED step",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-30 15:32",
-   "date": "2026-11-30",
-   "number": 74304,
-   "title": "doc/rados: correct a troubleshooting row on the Stretch Clusters page",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-30 15:31",
-   "date": "2026-11-30",
-   "number": 74511,
-   "title": "doc/rbd: rebuild the Ceph Block Device page",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-30 15:30",
-   "date": "2026-11-30",
-   "number": 74510,
-   "title": "doc/rbd: rewrite the librbd settings and exclusive locks pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-11-30 15:20",
-   "date": "2026-11-30",
-   "number": 74511,
-   "title": "doc/rbd: rebuild the Ceph Block Device page",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-11-30 15:20",
-   "date": "2026-11-30",
-   "number": 74510,
-   "title": "doc/rbd: rewrite the librbd settings and exclusive locks pages",
-   "event": "Opened"
   }
  ]
 }
