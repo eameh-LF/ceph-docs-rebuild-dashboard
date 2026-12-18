@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-18T02:39:00Z",
-  "as_of_text": "18 December 2026, 02:39 UTC",
+  "as_of": "2026-12-18T09:57:00Z",
+  "as_of_text": "18 December 2026, 09:57 UTC",
   "today": "2026-12-18",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -36,29 +36,29 @@
   "merged": {
    "label": "Pull requests merged",
    "value": 74,
-   "total": 83,
-   "pct": 89.2,
+   "total": 90,
+   "pct": 82.2,
    "definition": "PRs I have opened on ceph/ceph since the proposal of 14 September 2026 that have merged, out of all I have opened since then. PRs closed without merging stay in the total."
   },
   "open": {
    "label": "Open pull requests",
-   "value": 5,
-   "total": 83,
-   "pct": 6.0,
+   "value": 12,
+   "total": 90,
+   "pct": 13.3,
    "definition": "PRs I have opened since 14 September 2026 that are still open, drafts and release branch copies included."
   },
   "withme": {
    "label": "Next move mine",
-   "value": 1,
-   "total": 5,
-   "pct": 20.0,
+   "value": 0,
+   "total": 12,
+   "pct": 0.0,
    "definition": "Open PRs whose next move is mine, such as a reply to a review comment, a draft to put up for review or an approved PR to merge."
   },
   "waiting": {
    "label": "With reviewers or waiting to merge",
-   "value": 4,
-   "total": 5,
-   "pct": 80.0,
+   "value": 12,
+   "total": 12,
+   "pct": 100.0,
    "definition": "Open PRs waiting for a review, a merge or another PR to land first. Approved PRs on the release branches count here until they are merged."
   },
   "opfixes": {
@@ -92,20 +92,20 @@
   "drafts": {
    "label": "Drafts",
    "value": 0,
-   "total": 5,
+   "total": 12,
    "pct": 0.0,
    "definition": ""
   }
  },
  "deltas": {
   "merged_14d": 17,
-  "opened_14d": 15
+  "opened_14d": 22
  },
  "focus": [
   "On 4 December I published revised dates for the plan on the plan site. I now keep to the proposal's own split, in one pass. I rewrite only the pages the door map marks for rewriting, about 90 still to do, a group at a time. Every other page gains a page type and a one-line description in batches, with its text unchanged, and I count the two kinds of work apart.",
   "The new dates are 28 February 2027 for the front door, 31 March 2027 for Block, 31 May 2027 for describing the other user-facing pages, 31 October 2027 to finish and lock it in, and 31 January 2029 for the last rewrites. On 15 February 2027 I will measure what the Block description batch and the first Block group took, and reset the later dates once.",
   "On 8 December I dropped my limit of four open PRs on main, so each piece of work goes up for review as soon as it is checked. The same day nine new PRs went up for review: the kernel module page in its new shape, eight rewritten Block pages, a batch that describes the other 29 Block pages, the door pages for Operate, Storage Services, Reference and Develop, and description batches for four Deploy pages and 44 Operate pages. My two Deploy drafts left draft and are in review too. #72867, the last Operate corrections PR, merged the same day. On 9 December a third Operate description batch followed, for the eight Manager pages that it corrected (#75004).",
-  "The first reviews of this work came between 10 and 12 December. The first Operate description batch, #74959, merged on 12 December. Three more batches merged on 14 December: #74957 for Deploy, #74958 for Operate and #74955 for Block. Four rewritten Block pages merged the same day, in #74963, and so did the kernel module page, in #74960. That brought Deploy to 18 of its 21 pages in the new shape, Operate to 41 of 72 and Block to 35 of 43. On 14 December I answered the review points on seven more PRs. The kernel module page among them has merged and is live. The last, #72640, is rebased, and I replied on its four points and asked for a new review. The same day I opened #75343 and #75350, which rewrite nine of the Operate pages marked for rewriting, ahead of the plan's date. Later that day nine of my open PRs were approved on their current versions, and all nine merged that evening. Deploy now has 20 of its 21 pages in the new shape, Operate 54 of 72 and Block 39 of 43, and six of the seven door pages are on main. The merged pages are live on docs.ceph.com, and my checks after the merges were clean. I also asked for a review of #75343, and I offered the authors of three other open PRs help with a rebase. On 15 December I opened #75367. It corrects commands and examples on ten CephFS pages that fail as written, and it comes from the short scan of the File section for harmful errors, which the plan dates by 31 May 2027. #75343 was approved and merged on 15 December, and its four pages are live, so Operate has 58 of its 72 pages in the new shape. The first review of #75367 asked for changes. Later on 15 December I opened #75394, which rewrites the Placement Groups and CRUSH Maps pages, and I answered the review of #75367 with a follow-up commit. The reviewer came back with two further points on 16 December, which I am answering. On 17 December I started work on more sections while reviews wait. I ran the same scan for harmful errors on the Troubleshoot pages, where it read all 11 and found 18 harmful errors on five pages, and on the six Kubernetes pages. The Troubleshoot fixes are checked and go up for review next. I have also written a page type and a one-line description for 46 File pages, 58 Object pages, the six Kubernetes pages, five more Troubleshoot pages and one Operate page, 116 pages in all, with their text unchanged. They are checked and go up for review next. The Troubleshoot door page is written and checked, and it goes up for review next. The full check of the Monitor, OSD and placement group troubleshooting pages found 53 errors, two of them harmful. They are the first long pages to be rewritten, and the map for the rewrite is written. The Block troubleshooting page is written and checked, ahead of its date of 31 March 2027, and it goes up for review next. It covers 163 symptoms, 67 of which no page covered before. The full check of the 20 File pages that are due a rewrite found 77 errors, 21 of them harmful. The map for their rewrite is written. The fixes for 19 of them are checked and go up for review next. On 17 December I ran the full check of the 20 Object pages that are due a rewrite. It upheld 83 errors, 16 of them harmful. Fixes for 13 of the 16 are prepared and go up for review next. On 18 December I rewrote two more Operate pages, Erasure Code and Manually Editing the CRUSH Map, and checked every command and claim on them against the source for the first time. They wait for my final read before they go up for review."
+  "The first reviews of this work came between 10 and 12 December. The first Operate description batch, #74959, merged on 12 December. Three more batches merged on 14 December: #74957 for Deploy, #74958 for Operate and #74955 for Block. Four rewritten Block pages merged the same day, in #74963, and so did the kernel module page, in #74960. That brought Deploy to 18 of its 21 pages in the new shape, Operate to 41 of 72 and Block to 35 of 43. On 14 December I answered the review points on seven more PRs. The kernel module page among them has merged and is live. The last, #72640, is rebased, and I replied on its four points and asked for a new review. The same day I opened #75343 and #75350, which rewrite nine of the Operate pages marked for rewriting, ahead of the plan's date. Later that day nine of my open PRs were approved on their current versions, and all nine merged that evening. Deploy now has 20 of its 21 pages in the new shape, Operate 54 of 72 and Block 39 of 43, and six of the seven door pages are on main. The merged pages are live on docs.ceph.com, and my checks after the merges were clean. I also asked for a review of #75343, and I offered the authors of three other open PRs help with a rebase. On 15 December I opened #75367. It corrects commands and examples on ten CephFS pages that fail as written, and it comes from the short scan of the File section for harmful errors, which the plan dates by 31 May 2027. #75343 was approved and merged on 15 December, and its four pages are live, so Operate has 58 of its 72 pages in the new shape. The first review of #75367 asked for changes. Later on 15 December I opened #75394, which rewrites the Placement Groups and CRUSH Maps pages, and I answered the review of #75367 with a follow-up commit. The reviewer came back with two further points on 16 December, and I answered them on 18 December with a small follow-up commit. On 17 December I started work on more sections while reviews wait. I ran the same scan for harmful errors on the Troubleshoot pages, where it read all 11 and found 18 harmful errors on five pages, and on the six Kubernetes pages. The Troubleshoot fixes went up for review on 18 December, in #75545. I have also written a page type and a one-line description for 46 File pages, 58 Object pages, the six Kubernetes pages, five more Troubleshoot pages and one Operate page, 116 pages in all, with their text unchanged. On 18 December four of those batches went up for review, 22 File pages (#75548), the six Kubernetes pages (#75550), 21 Object pages (#75551), and the five Troubleshoot pages with one Operate page (#75552). Three more batches are checked and go up for review once I have looked at new work by others on the same pages. The Troubleshoot door page went up for review on 18 December, in #75546. The full check of the Monitor, OSD and placement group troubleshooting pages found 53 errors, two of them harmful. They are the first long pages to be rewritten, and the map for the rewrite is written. The Block troubleshooting page went up for review on 18 December, in #75547, ahead of its date of 31 March 2027. It covers 163 symptoms, 67 of which no page covered before. The full check of the 20 File pages that are due a rewrite found 77 errors, 21 of them harmful. The map for their rewrite is written. The fixes for 19 of them are checked and go up for review next. On 17 December I ran the full check of the 20 Object pages that are due a rewrite. It upheld 83 errors, 16 of them harmful. Fixes for 13 of the 16 are prepared and go up for review next. On 18 December I rewrote two more Operate pages, Erasure Code and Manually Editing the CRUSH Map, and checked every command and claim on them against the source for the first time. They are checked and go up for review next."
  ],
  "dates": [
   {
@@ -153,7 +153,7 @@
    "end": "2027-02-28",
    "status_text": "Mostly done, due by 28 February 2027",
    "summary": "The landing page offers seven ways in, and every existing link still works. Start Here is live with all 13 of its pages and six new ones, and Deploy is mostly in, with 20 of its 21 pages in the new shape. Six of the seven door pages are on main. The revised plan moves the end of this step from October 2026 to 28 February 2027. The door pages for Operate, Storage Services, Reference and Develop went up for review on 8 December and merged on 14 December, ahead of the January date in the plan. The Troubleshoot door page, which is also the troubleshooting hub, comes in early February. Each service's pages are now grouped by what the reader is doing, then Learn and Look Up, as on the Block page, instead of under five fixed headings. The build change for the index and the plain-text copies moves to step 4, and the hardware survey is dropped.",
-   "next": "The two Deploy rewrites, #72729 and #72640, and the four door pages in #74956 merged on 14 December, ahead of the January date in the plan. They are live on docs.ceph.com, and my checks after the merges were clean. The Troubleshoot door page, which is due in early February, is written and checked, and it goes up for review next.",
+   "next": "The two Deploy rewrites, #72729 and #72640, and the four door pages in #74956 merged on 14 December, ahead of the January date in the plan. They are live on docs.ceph.com, and my checks after the merges were clean. The Troubleshoot door page, which is due in early February, went up for review on 18 December, in #75546.",
    "done": 5,
    "in_review": 0,
    "in_progress": 2,
@@ -189,7 +189,7 @@
     {
      "item": "Early February: the Troubleshoot door page, which is also the troubleshooting hub, taking a reader from a symptom to the page that deals with it.",
      "status": "in progress",
-     "prs": "Written and checked on 17 December, and it goes up for review next"
+     "prs": "#75546 (in review since 18 December)"
     },
     {
      "item": "A walk-through of the door map, the marked pages and the revised dates with the docs team, in December or early January.",
@@ -211,7 +211,7 @@
    "end": "2027-03-31",
    "status_text": "Corrections done, all four worked examples, the description batch and 8 of the 12 marked pages merged, due by 31 March 2027",
    "summary": "All 43 Block pages in the door map were checked against the source and corrected, in 10 PRs merged between 23 November and 3 December. Three of the four worked examples are on main and live: the librbd settings and exclusive locks pages (#74510) and the Block door page (#74511). The 12 iSCSI pages carry one shared deprecation warning. The revised plan moves the end of this step from December 2026 to 31 March 2027 and follows the proposal's split. The 12 Block pages marked for rewriting are rewritten in three groups from December to March, and the other 29 gain a page type and a one-line description in one batch in December, with their text unchanged. This replaces what my progress page said on 26 November, that the other 39 Block pages would follow in the same shape. On 8 December the kernel module page, eight of the 12 marked pages and the description batch went up for review. The description batch merged on 14 December, and so did four of the marked pages (#74963). The kernel module page merged the same day (#74960), so all four worked examples are on main and live on docs.ceph.com. Four more marked pages merged on 14 December, in #74961 and #74962, so Block has 39 of its 43 pages in the new shape.",
-   "next": "Four more of the 12 marked pages merged on 14 December, the basic commands and snapshots pages (#74961) and the mirroring and encryption pages (#74962). #75336, which rewords the description of the Kubernetes page as a reviewer asked on #74963, merged the same day. So 8 of the 12 marked pages are on main, and Block has 39 of its 43 pages in the new shape. They are live on docs.ceph.com, and my checks after the merges were clean. The other four follow by March, the two hub pages, the live migration page once another change to it has landed, and the Windows page once its maintainers have heard. The Block troubleshooting page is written and checked, ahead of its date of 31 March 2027, and it goes up for review next. It covers 163 symptoms, 67 of which no page covered before.",
+   "next": "Four more of the 12 marked pages merged on 14 December, the basic commands and snapshots pages (#74961) and the mirroring and encryption pages (#74962). #75336, which rewords the description of the Kubernetes page as a reviewer asked on #74963, merged the same day. So 8 of the 12 marked pages are on main, and Block has 39 of its 43 pages in the new shape. They are live on docs.ceph.com, and my checks after the merges were clean. The other four follow by March, the two hub pages, the live migration page once another change to it has landed, and the Windows page once its maintainers have heard. The Block troubleshooting page went up for review on 18 December, in #75547, ahead of its date of 31 March 2027. It covers 163 symptoms, 67 of which no page covered before.",
    "done": 4,
    "in_review": 0,
    "in_progress": 3,
@@ -252,7 +252,7 @@
     {
      "item": "A Block troubleshooting page, built from the 22 failures recorded on 23 November.",
      "status": "in progress",
-     "prs": "The Block troubleshooting page is written and checked, and it goes up for review next. It covers 163 symptoms, 67 of which no page covered before"
+     "prs": "#75547 (in review since 18 December). It covers 163 symptoms, 67 of which no page covered before"
     },
     {
      "item": "The checklist for a page in the new shape, published in the contributor guide.",
@@ -274,7 +274,7 @@
    "end": "2029-01-31",
    "status_text": "Started early with Operate corrections, pages described by 31 May 2027, rewrites by 31 January 2029",
    "summary": "Operate was mapped on 14 October, and I checked 54 of its 72 pages against the source and sent corrections a batch at a time. 29 of the 31 correction PRs have merged and two were closed. The last, #72867, merged on 8 December. The revised plan splits the rest of this step in two. In April and May 2027, File and Object each get one short scan for harmful errors only, and the 179 other user-facing pages not marked for rewriting gain a page type and a one-line description in batches. On 8 December I brought the Deploy and Operate descriptions forward, so they start in December 2026. The Deploy batch and the two Operate batches went up for review the same day, and a third Operate batch followed on 9 December. The first Operate batch, #74959, merged on 12 December. The Deploy batch and the other two Operate batches merged on 14 December. Deploy now has 20 of its 21 pages in the new shape, with the two rewrites from step 1, and Operate 58 of its 72, with nine rewritten pages from #75350 and #75343. From October 2027 the marked pages are rewritten a group at a time: the troubleshooting pages by 31 December 2027, Operate by 30 June 2028, File by 31 October 2028 and Object by 31 January 2029. Troubleshoot and Operate now come before CephFS, and I no longer check the last 18 Operate pages as a separate step.",
-   "next": "#74959 merged on 12 December, and the Deploy description batch (#74957) and the other two Operate batches (#74958 and #75004) on 14 December. #75350, which rewrites five of the Operate pages marked for rewriting, merged the same day, ahead of the plan's date, and so did the DNS lookup correction (#74798). They are live on docs.ceph.com, and my checks after the merges were clean. #75343, which rewrites four more, merged on 15 December, and its pages are live. On 15 December I opened #75367 with the fixes from the File scan for harmful errors, ahead of the plan. The first review asked for changes. I answered the review on 15 December with a follow-up commit. The reviewer came back with two further points on 16 December, which I am answering. The same day I opened #75394, which rewrites two more Operate pages marked for rewriting, Placement Groups and CRUSH Maps. The Object scan is done, and its fixes are checked and go up for review next. On 17 December I ran the same scan on the Troubleshoot pages and on the six Kubernetes pages. The Troubleshoot scan read all 11 pages and found 18 harmful errors on five pages, and the fixes are checked and go up for review next. I have also written a page type and a one-line description for 46 File pages, 58 Object pages, the six Kubernetes pages, five more Troubleshoot pages and one Operate page, 116 pages in all, with their text unchanged. They are checked and go up for review next. The full check of the Monitor, OSD and placement group troubleshooting pages found 53 errors, two of them harmful. They are the first long pages to be rewritten, and the map for the rewrite is written. The full check of the 20 File pages that are due a rewrite found 77 errors, 21 of them harmful. The map for their rewrite is written. The fixes for 19 of them are checked and go up for review next. I also scanned the three cephadm service pages of the File door for harmful errors, which the first scan had not read. It found eight, and the fixes for six are checked and go up for review next. On 17 December I ran the full check of the 20 Object pages that are due a rewrite. It upheld 83 errors, 16 of them harmful. Fixes for 13 of the 16 are prepared and go up for review next. On 18 December I rewrote two more Operate pages, Erasure Code and Manually Editing the CRUSH Map, and checked every command and claim on them against the source for the first time. They wait for my final read before they go up for review. The rest of this step starts in April 2027, with the other description batches.",
+   "next": "#74959 merged on 12 December, and the Deploy description batch (#74957) and the other two Operate batches (#74958 and #75004) on 14 December. #75350, which rewrites five of the Operate pages marked for rewriting, merged the same day, ahead of the plan's date, and so did the DNS lookup correction (#74798). They are live on docs.ceph.com, and my checks after the merges were clean. #75343, which rewrites four more, merged on 15 December, and its pages are live. On 15 December I opened #75367 with the fixes from the File scan for harmful errors, ahead of the plan. The first review asked for changes. I answered the review on 15 December with a follow-up commit. The reviewer came back with two further points on 16 December, and I answered them on 18 December with a small follow-up commit. The same day I opened #75394, which rewrites two more Operate pages marked for rewriting, Placement Groups and CRUSH Maps. The Object scan is done. I have added two small corrections to its fixes, and they go up for review next. On 17 December I ran the same scan on the Troubleshoot pages and on the six Kubernetes pages. The Troubleshoot scan read all 11 pages and found 18 harmful errors on five pages, and the fixes went up for review on 18 December, in #75545. I have also written a page type and a one-line description for 46 File pages, 58 Object pages, the six Kubernetes pages, five more Troubleshoot pages and one Operate page, 116 pages in all, with their text unchanged. Four of those batches went up for review on 18 December: #75548, #75550, #75551 and #75552. Three more are checked and go up for review once I have looked at new work by others on the same pages. The full check of the Monitor, OSD and placement group troubleshooting pages found 53 errors, two of them harmful. They are the first long pages to be rewritten, and the map for the rewrite is written. The full check of the 20 File pages that are due a rewrite found 77 errors, 21 of them harmful. The map for their rewrite is written. The fixes for 19 of them are checked and go up for review next. I also scanned the three cephadm service pages of the File door for harmful errors, which the first scan had not read. It found eight, and the fixes for six are checked and go up for review next. On 17 December I ran the full check of the 20 Object pages that are due a rewrite. It upheld 83 errors, 16 of them harmful. Fixes for 13 of the 16 are prepared and go up for review next. On 18 December I rewrote two more Operate pages, Erasure Code and Manually Editing the CRUSH Map, and checked every command and claim on them against the source for the first time. They are checked and go up for review next. The rest of this step starts in April 2027, with the other description batches.",
    "done": 1,
    "in_review": 0,
    "in_progress": 6,
@@ -290,12 +290,12 @@
     {
      "item": "April and May 2027: File and Object each get one short scan for harmful errors only, with the fixes in one small PR per section.",
      "status": "in progress",
-     "prs": "#75367 (File, in review since 15 December). The Object scan is done, and its fixes are checked and go up for review next."
+     "prs": "#75367 (File, in review since 15 December), #75545 (Troubleshoot, in review since 18 December). The Object scan is done. I have added two small corrections to its fixes, and they go up for review next."
     },
     {
      "item": "April and May 2027: the 179 other user-facing pages not marked for rewriting gain a page type and a one-line description, in batches of about 30, with their text unchanged. Deploy and Operate start early, in December 2026.",
      "status": "in progress",
-     "prs": "#74959 (Operate, merged 12 December), and #74957, #74958 and #75004 (Deploy and Operate, merged 14 December). On 17 December I wrote descriptions for 46 File pages, 58 Object pages, the six Kubernetes pages and six more Troubleshoot and Operate pages, which are checked and go up for review next"
+     "prs": "#74959 (Operate, merged 12 December), and #74957, #74958 and #75004 (Deploy and Operate, merged 14 December). On 17 December I wrote descriptions for 46 File pages, 58 Object pages, the six Kubernetes pages and six more Troubleshoot and Operate pages. Four of those batches went up for review on 18 December: #75548, #75550, #75551 and #75552. Three more are checked and go up for review once I have looked at new work by others on the same pages"
     },
     {
      "item": "File and Object open on contents pages grouped by what the reader is doing, and the Deploy page lists the five places where upgrades live today.",
@@ -310,7 +310,7 @@
     {
      "item": "Then Operate's 18 marked pages, data placement first, with an OSD management guide, by 30 June 2028.",
      "status": "in progress",
-     "prs": "#75350 (Service Management, Cephadm Operations, Host Management, and the monitoring and OSD service pages, merged 14 December). #75343 (the cluster hub, Configuring Ceph, and the monitoring and user management pages, merged 15 December). #75394 (Placement Groups and CRUSH Maps, in review since 15 December). All three are ahead of the plan's date. On 18 December I also rewrote Erasure Code and Manually Editing the CRUSH Map, which wait for my final read before they go up for review"
+     "prs": "#75350 (Service Management, Cephadm Operations, Host Management, and the monitoring and OSD service pages, merged 14 December). #75343 (the cluster hub, Configuring Ceph, and the monitoring and user management pages, merged 15 December). #75394 (Placement Groups and CRUSH Maps, in review since 15 December). All three are ahead of the plan's date. On 18 December I also rewrote Erasure Code and Manually Editing the CRUSH Map, which are checked and go up for review next"
     },
     {
      "item": "Then File's 20 marked pages, by 31 October 2028.",
@@ -395,7 +395,7 @@
    "pct_checked": 100.0,
    "pct_reshaped": 100.0,
    "prs_merged": 3,
-   "prs_open": 1,
+   "prs_open": 2,
    "status": "Done: rebuilt and live",
    "next_step": "Nothing is left on main. On 30 November I answered the question from review on #71882: an RGW quick start for Start Here (tracker 69767) is not part of my current work, so another contributor has written it. I reviewed it in #74514 on 8 December, and it merged the same day. The Umbrella copy of the door (#72430) is approved and waiting to be merged.",
    "notes": "All 13 door map pages carry a page type since #71882 (merged 29 September). I rewrote 4 of them, the landing page among them, and described the 9 architecture pages with a page type and a one-line description, as the revised plan counts the two kinds of work apart. Every command was checked against the source, and #72214 (merged 6 October) fixed what a live check found after the merge. The two quick starts have not yet been run on a real host. The split of the hardware page into a principles page and four lookup pages stays as merged, and the revised plan drops the community survey that was to test it."
@@ -429,7 +429,7 @@
    "prs_merged": 38,
    "prs_open": 3,
    "status": "58 of 72 pages in the new shape, two rewritten pages in review, all 31 corrections PRs merged or closed",
-   "next_step": "Three batches that give Operate pages a page type and a one-line description have merged, #74959 on 12 December, and #74958 and #75004, for the eight Manager pages that #72867 corrected, on 14 December. #75350, which rewrites five cephadm pages marked for rewriting (Service Management, Cephadm Operations, Host Management, and the monitoring and OSD service pages), merged on 14 December too, and so did the Operate door page, in #74956. That brought 54 of the 72 Operate pages into the new shape on 14 December. They are live on docs.ceph.com, and my checks after the merges were clean. #75343, which rewrites four more marked pages, the cluster hub, Configuring Ceph, and the monitoring and user management pages, merged on 15 December. So 58 of the 72 Operate pages are now in the new shape, 9 rewritten and 49 described, and the four new ones are live. 14 pages are not in the new shape yet. 2 of them, Placement Groups and CRUSH Maps, are in review in #75394, which is also their first check against the source. Of the other 12, 7 are pages marked for rewriting. On 18 December I rewrote two more Operate pages, Erasure Code and Manually Editing the CRUSH Map, and checked every command and claim on them against the source for the first time. They wait for my final read before they go up for review. I have checked four of the other five against the source. Two more, the common settings page and the Jaeger tracing page, are also being changed in other open PRs. The last three are include files of the Dashboard page, which cannot carry a page type of their own. Under the revised plan, the 18 marked pages are rewritten after the troubleshooting pages, data placement first, by 30 June 2028. #75343 and #75350 are ahead of that date.",
+   "next_step": "Three batches that give Operate pages a page type and a one-line description have merged, #74959 on 12 December, and #74958 and #75004, for the eight Manager pages that #72867 corrected, on 14 December. #75350, which rewrites five cephadm pages marked for rewriting (Service Management, Cephadm Operations, Host Management, and the monitoring and OSD service pages), merged on 14 December too, and so did the Operate door page, in #74956. That brought 54 of the 72 Operate pages into the new shape on 14 December. They are live on docs.ceph.com, and my checks after the merges were clean. #75343, which rewrites four more marked pages, the cluster hub, Configuring Ceph, and the monitoring and user management pages, merged on 15 December. So 58 of the 72 Operate pages are now in the new shape, 9 rewritten and 49 described, and the four new ones are live. 14 pages are not in the new shape yet. 2 of them, Placement Groups and CRUSH Maps, are in review in #75394, which is also their first check against the source. Of the other 12, 7 are pages marked for rewriting. On 18 December I rewrote two more Operate pages, Erasure Code and Manually Editing the CRUSH Map, and checked every command and claim on them against the source for the first time. They are checked and go up for review next. I have checked four of the other five against the source. Two more, the common settings page and the Jaeger tracing page, are also being changed in other open PRs. The last three are include files of the Dashboard page, which cannot carry a page type of their own. Under the revised plan, the 18 marked pages are rewritten after the troubleshooting pages, data placement first, by 30 June 2028. #75343 and #75350 are ahead of that date.",
    "notes": "54 of the 72 pages are checked, in three audits in October that found at least 490 distinct errors, at least 104 of them harmful. 29 of the 31 corrections PRs have merged, the secrets module page (#72866) on 29 November, and two were closed because their pages were deprecated or rewritten on main. The last one, #72867, merged on 8 December after review. Three small follow-ups, #74304, #74305 and #74307, merged on 30 November. #74798, opened on 3 December, corrects what the DNS lookup page says that mapping an image needs. It was approved on 12 December, with one wording point to settle first. I made that change, and the new version was approved and merged on 14 December. The stretch mode fixes for the release branches are approved (#74301 to #74303). The Umbrella and Tentacle copies are waiting to be merged. The Squid copy did not merge before Squid's planned end of life on 2 December, and I closed it on 3 December. I no longer check the remaining 18 Operate pages as a separate step. Five of them are marked for rewriting and are checked then, and the rest gain a page type and a one-line description from December 2026. On 8 December I wrote and checked a page type and a one-line description for 44 Operate pages, with their text left as it is. They went up for review the same day, in #74958 and #74959. On 9 December the eight Manager pages that #72867 corrected followed, in #75004. #74959 merged on 12 December after review. 24 of its 26 pages are Operate pages in the door map, and the other two are newer pages that the door map does not list. #74958 merged on 14 December after review. 17 of its 18 pages are Operate pages in the door map, and the other is a newer page that the door map does not list. #75004 merged on 14 December too, and all eight of its pages are Operate pages in the door map."
   },
   {
@@ -443,9 +443,9 @@
    "pct_checked": 100.0,
    "pct_reshaped": 90.7,
    "prs_merged": 21,
-   "prs_open": 0,
-   "status": "All checked, 39 of 43 pages in the new shape",
-   "next_step": "Six Block PRs merged on 14 December. The batch that describes the other Block pages, #74955, gave 27 Block pages in the door map their new shape. #74963 added four rewritten pages, the two cache pages, the Kubernetes page and the Nomad page. #74960 added the kernel module page, the last worked example. #74961 and #74962 added four more rewritten pages, basic commands, snapshots, mirroring and encryption. #75336 reworded the description of the Kubernetes page, as a reviewer asked on #74963. So 39 of the 43 Block pages are now in the new shape, 12 rewritten and 27 described. The Storage Services door page, which leads to Block, merged the same day in #74956. The newly merged pages are live on docs.ceph.com, and my checks after the merges were clean. By March I rewrite the last four marked pages, the two hub pages, the live migration page and the Windows page. The Block troubleshooting page is written and checked, ahead of its date of 31 March 2027, and it goes up for review next. It covers 163 symptoms, 67 of which no page covered before.",
+   "prs_open": 1,
+   "status": "All checked, 39 of 43 pages in the new shape, troubleshooting page in review",
+   "next_step": "Six Block PRs merged on 14 December. The batch that describes the other Block pages, #74955, gave 27 Block pages in the door map their new shape. #74963 added four rewritten pages, the two cache pages, the Kubernetes page and the Nomad page. #74960 added the kernel module page, the last worked example. #74961 and #74962 added four more rewritten pages, basic commands, snapshots, mirroring and encryption. #75336 reworded the description of the Kubernetes page, as a reviewer asked on #74963. So 39 of the 43 Block pages are now in the new shape, 12 rewritten and 27 described. The Storage Services door page, which leads to Block, merged the same day in #74956. The newly merged pages are live on docs.ceph.com, and my checks after the merges were clean. By March I rewrite the last four marked pages, the two hub pages, the live migration page and the Windows page. The Block troubleshooting page went up for review on 18 December, in #75547, ahead of its date of 31 March 2027. It covers 163 symptoms, 67 of which no page covered before.",
    "notes": "All 43 pages were checked in November, and at least 117 distinct errors were found, at least 19 of them harmful. All 9 corrections PRs from that check have merged, the last two, #73368 (the NVMe-oF pages) and #74188, on 29 November, and the auto-listeners follow-up, #74308, merged on 30 November. Three of the four worked examples went up for review on 30 November, in #74510 and #74511, and the requested changes went in that night. #74510 merged on 1 December, so the librbd settings and exclusive locks pages are the first 2 of the 43 in the new shape on main, and both are now live on docs.ceph.com. On 2 December I answered the review question on #74511 and brought it up to date with main, and it merged on 3 December, so the Block door page is the third of the 43 in the new shape on main. The fourth worked example is the kernel module page. Drafting it found two facts on the live page to correct first, and #74741, which corrects them, went up for review on 2 December and merged on 3 December. On 3 December I also opened #74794, which brings the troubleshooting entry on the block device quick start in line with #74741. It was approved and merged the same day, and it is live. On 8 December I finished writing the kernel module page in its new shape and checked it against the source. It went up for review on 8 December, in #74960. On the same day I rewrote the basic commands page and the snapshots page, the first Block group, and checked them against the source. I also gave six more Block pages their new shape and checked them against the source: the mirroring and encryption pages, the two cache pages, the Kubernetes page and the Nomad page. They went up for review the same day, in #74961 to #74963. The live migration page and the Windows page come later. The first reviews of these PRs came on 10 and 11 December. The batch that describes the other Block pages went up for review on 8 December, in #74955, and merged on 14 December. The two cache pages, the Kubernetes page and the Nomad page merged the same day, in #74963. The kernel module page merged on 14 December, in #74960, and it is live on docs.ceph.com, so all four worked examples are live. #74961 and #74962 merged on 14 December, so 8 of the 12 marked pages are on main."
   },
   {
@@ -459,9 +459,9 @@
    "pct_checked": 31.7,
    "pct_reshaped": 0.0,
    "prs_merged": 0,
-   "prs_open": 1,
-   "status": "Harmful-error scan done early, fixes in review, descriptions checked, 20 pages checked in full",
-   "next_step": "I scanned the File section early for harmful errors only, a command or step that fails as written. I read its 61 pages and checked 507 commands against the source. The scan found 18 harmful errors on 11 pages. #75367 fixes 17 of them on ten pages. The first review asked for changes. I answered the review on 15 December with a follow-up commit. The reviewer came back with two further points on 16 December, which I am answering. I left the last one, on the mirroring page, out of #75367, because another open PR changes that line. Under the revised plan, the File pages not marked for rewriting gain a page type and a one-line description in April and May 2027. I wrote those for 46 of them on 17 December, ahead of that date. They are checked and go up for review next. File then opens on a contents page grouped by what the reader is doing. Its 20 marked pages are rewritten by 31 October 2028. The full check of the 20 File pages that are due a rewrite found 77 errors, 21 of them harmful. The map for their rewrite is written. The fixes for 19 of them are checked and go up for review next. I also scanned the three cephadm service pages of the File door for harmful errors, which the first scan had not read. It found eight, and the fixes for six are checked and go up for review next.",
+   "prs_open": 2,
+   "status": "Harmful-error scan done early, fixes in review, 22 descriptions in review, 20 pages checked in full",
+   "next_step": "I scanned the File section early for harmful errors only, a command or step that fails as written. I read its 61 pages and checked 507 commands against the source. The scan found 18 harmful errors on 11 pages. #75367 fixes 17 of them on ten pages. The first review asked for changes. I answered the review on 15 December with a follow-up commit. The reviewer came back with two further points on 16 December, and I answered them on 18 December with a small follow-up commit. I left the last one, on the mirroring page, out of #75367, because another open PR changes that line. Under the revised plan, the File pages not marked for rewriting gain a page type and a one-line description in April and May 2027. I wrote those for 46 of them on 17 December, ahead of that date. 22 went up for review on 18 December, in #75548. The other 24 are checked and go up for review once I have looked at new work by others on the same pages. File then opens on a contents page grouped by what the reader is doing. Its 20 marked pages are rewritten by 31 October 2028. The full check of the 20 File pages that are due a rewrite found 77 errors, 21 of them harmful. The map for their rewrite is written. The fixes for 19 of them are checked and go up for review next. I also scanned the three cephadm service pages of the File door for harmful errors, which the first scan had not read. It found eight, and the fixes for six are checked and go up for review next.",
    "notes": "The 20 pages due a rewrite have been checked page by page. No page is reshaped yet. Two spot fixes touched the FS volumes page (#72883, #73367). The door map counts the 57 CephFS pages plus 6 related pages from cephadm and the Manager. The scan of December looked for harmful errors only. It is not a page-by-page check, so the count of pages checked does not change."
   },
   {
@@ -475,9 +475,9 @@
    "pct_checked": 25.6,
    "pct_reshaped": 0.0,
    "prs_merged": 0,
-   "prs_open": 0,
-   "status": "Harmful-error scan done, fixes and descriptions checked, 20 pages checked in full",
-   "next_step": "The short scan for harmful errors only, which the revised plan dates in April and May 2027, is done, and the fixes are checked and go up for review next. Under the revised plan, the Object pages not marked for rewriting gain a page type and a one-line description in April and May 2027. I wrote those for 58 of them on 17 December, ahead of that date. They are checked and go up for review next. It then opens on a contents page grouped by what the reader is doing. Its remaining 19 marked pages are rewritten last, by 31 January 2029. On 17 December I ran the full check of the 20 Object pages that are due a rewrite. It upheld 83 errors, 16 of them harmful. Fixes for 13 of the 16 are prepared and go up for review next.",
+   "prs_open": 1,
+   "status": "Harmful-error scan done, fixes checked, 21 descriptions in review, 20 pages checked in full",
+   "next_step": "The short scan for harmful errors only, which the revised plan dates in April and May 2027, is done. I have added two small corrections to the fixes, and they go up for review next. Under the revised plan, the Object pages not marked for rewriting gain a page type and a one-line description in April and May 2027. I wrote those for 58 of them on 17 December, ahead of that date. 21 went up for review on 18 December, in #75551. The other 37 are checked and go up for review once I have looked at new work by others on the same pages. It then opens on a contents page grouped by what the reader is doing. Its remaining 19 marked pages are rewritten last, by 31 January 2029. On 17 December I ran the full check of the 20 Object pages that are due a rewrite. It upheld 83 errors, 16 of them harmful. Fixes for 13 of the 16 are prepared and go up for review next.",
    "notes": "The 20 pages due a rewrite have been checked page by page. No page is reshaped yet. Spot fixes touched the cephadm RGW service page (#72869) and a link on the Full RGW Object Dedup page (#72214). The door map counts the 76 RGW pages plus the cephadm and Manager RGW pages."
   },
   {
@@ -491,9 +491,9 @@
    "pct_checked": 0.0,
    "pct_reshaped": 0.0,
    "prs_merged": 0,
-   "prs_open": 0,
-   "status": "Harmful-error scan done, descriptions checked",
-   "next_step": "On 17 December I ran the scan for harmful errors on the six Kubernetes pages, and I wrote a page type and a one-line description for each, with their text unchanged. The descriptions are checked and go up for review next.",
+   "prs_open": 1,
+   "status": "Harmful-error scan done, descriptions in review",
+   "next_step": "On 17 December I ran the scan for harmful errors on the six Kubernetes pages, and I wrote a page type and a one-line description for each, with their text unchanged. The descriptions went up for review on 18 December, in #75550.",
    "notes": "No page has been checked or reshaped since the proposal. The door map names these pages as the model for the Kubernetes service and for pages about external integrations: a Learn page with a scope statement, then one Set up page per backend."
   },
   {
@@ -507,9 +507,9 @@
    "pct_checked": 27.3,
    "pct_reshaped": 0.0,
    "prs_merged": 0,
-   "prs_open": 0,
-   "status": "Harmful-error scan done, fixes, descriptions and door page checked, three long pages checked in full",
-   "next_step": "On 17 December I ran the scan for harmful errors on the Troubleshoot pages. It read all 11 and found 18 harmful errors on five pages, and the fixes are checked and go up for review next. The Troubleshoot door page, which is also the troubleshooting hub and is due in early February 2027, is written and checked, and it goes up for review next. It leads from 42 warnings, errors and symptoms to the page or section that deals with each. I have also written descriptions for five more Troubleshoot pages, so every Troubleshoot page not marked for a rewrite has one, apart from the Windows troubleshooting page. The full check of the Monitor, OSD and placement group troubleshooting pages found 53 errors, two of them harmful. They are the first long pages to be rewritten, and the map for the rewrite is written. Under the revised plan, its long pages are the first to be rewritten from October 2027, done by 31 December 2027.",
+   "prs_open": 2,
+   "status": "Harmful-error scan done, fixes, descriptions and door page in review, three long pages checked in full",
+   "next_step": "On 17 December I ran the scan for harmful errors on the Troubleshoot pages. It read all 11 and found 18 harmful errors on five pages, and the fixes went up for review on 18 December, in #75545. The Troubleshoot door page, which is also the troubleshooting hub and is due in early February 2027, went up for review on 18 December, in #75546. It leads from 42 warnings, errors and symptoms to the page or section that deals with each. I have also written descriptions for five more Troubleshoot pages, in review since 18 December in #75552, so every Troubleshoot page not marked for a rewrite has one, apart from the Windows troubleshooting page. The full check of the Monitor, OSD and placement group troubleshooting pages found 53 errors, two of them harmful. They are the first long pages to be rewritten, and the map for the rewrite is written. Under the revised plan, its long pages are the first to be rewritten from October 2027, done by 31 December 2027.",
    "notes": "Three pages, on Monitors, OSDs and placement groups, have been checked page by page. No page is reshaped yet. Spot fixes touched the health checks, cephadm troubleshooting and OSD troubleshooting pages (#72883 and #74305, #72741, #72214). The Block re-check of 23 November lists 22 failures, each with its error text, for a Block troubleshooting page."
   },
   {
@@ -586,11 +586,11 @@
  "pipeline": [
   {
    "stage": "With me",
-   "count": 1
+   "count": 0
   },
   {
    "stage": "In review",
-   "count": 1
+   "count": 9
   },
   {
    "stage": "Waiting on another PR",
@@ -606,6 +606,139 @@
   }
  ],
  "prs": [
+  {
+   "number": 75552,
+   "title": "doc: add a page type and a description to six pages",
+   "url": "https://github.com/ceph/ceph/pull/75552",
+   "door": "Troubleshoot",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-12-18",
+   "merged": "",
+   "closed": "",
+   "days_open": 0,
+   "days_quiet": 0,
+   "summary": "Gives six pages a page type and a one-line description, with their text unchanged: four storage cluster troubleshooting pages, the cephadm troubleshooting page and the cephadm ports page.",
+   "next": "Opened on 18 December, ahead of the plan. It waits for review.",
+   "depends_on": "",
+   "batch": "Troubleshoot: descriptions"
+  },
+  {
+   "number": 75551,
+   "title": "doc/radosgw: add a page type and a description to 21 API pages",
+   "url": "https://github.com/ceph/ceph/pull/75551",
+   "door": "Object",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-12-18",
+   "merged": "",
+   "closed": "",
+   "days_open": 0,
+   "days_quiet": 0,
+   "summary": "Gives 21 Ceph Object Gateway pages a page type and a one-line description, with the text of every page unchanged. They are most of the S3 and Swift API pages and the client code examples for both.",
+   "next": "Opened on 18 December, ahead of the plan's dates of April and May 2027. It waits for review. Two more Object batches, of 15 and 22 pages, go up once I have looked at new work by others on the same pages.",
+   "depends_on": "",
+   "batch": "Object: descriptions"
+  },
+  {
+   "number": 75550,
+   "title": "doc/csi: add a page type and a description to six pages",
+   "url": "https://github.com/ceph/ceph/pull/75550",
+   "door": "Kubernetes",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-12-18",
+   "merged": "",
+   "closed": "",
+   "days_open": 0,
+   "days_quiet": 0,
+   "summary": "Gives the six Ceph-CSI pages a page type and a one-line description, with the text of every page unchanged. Once it merges, every page of the Kubernetes door has both.",
+   "next": "Opened on 18 December, ahead of the plan. It waits for review.",
+   "depends_on": "",
+   "batch": "Kubernetes: descriptions"
+  },
+  {
+   "number": 75548,
+   "title": "doc/cephfs: add a page type and a description to 22 pages",
+   "url": "https://github.com/ceph/ceph/pull/75548",
+   "door": "File",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-12-18",
+   "merged": "",
+   "closed": "",
+   "days_open": 0,
+   "days_quiet": 0,
+   "summary": "Gives 22 CephFS pages a page type and a one-line description, with the text of every page unchanged. They cover how the file system works, troubleshooting and disaster recovery.",
+   "next": "Opened on 18 December, ahead of the plan's dates of April and May 2027. It waits for review. A second File batch, of 24 pages, goes up once I have looked at new work by others on the same pages.",
+   "depends_on": "",
+   "batch": "File: descriptions"
+  },
+  {
+   "number": 75547,
+   "title": "doc: add a block device troubleshooting page",
+   "url": "https://github.com/ceph/ceph/pull/75547",
+   "door": "Block",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-12-18",
+   "merged": "",
+   "closed": "",
+   "days_open": 0,
+   "days_quiet": 0,
+   "summary": "Adds a troubleshooting page for block devices, which the Block section has not had. A reader looks up the message or behaviour in front of them and finds its cause and its fix. It covers 163 symptoms, 67 of which no page covered before.",
+   "next": "Opened on 18 December, ahead of the plan's date of 31 March 2027. It waits for review.",
+   "depends_on": "",
+   "batch": "Block: troubleshooting page"
+  },
+  {
+   "number": 75546,
+   "title": "doc: add the Troubleshoot door page",
+   "url": "https://github.com/ceph/ceph/pull/75546",
+   "door": "Start Here",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-12-18",
+   "merged": "",
+   "closed": "",
+   "days_open": 0,
+   "days_quiet": 0,
+   "summary": "Adds the Troubleshoot door page, the last of the seven door pages. It takes a reader from a health warning, an error message or a symptom to the page or section that deals with it. Apart from one link on the landing page, no existing page changes.",
+   "next": "Opened on 18 December, ahead of the plan's date of early February 2027. It waits for review.",
+   "depends_on": "",
+   "batch": "Door pages"
+  },
+  {
+   "number": 75545,
+   "title": "doc: correct commands on the health checks and troubleshooting pages",
+   "url": "https://github.com/ceph/ceph/pull/75545",
+   "door": "Troubleshoot",
+   "state": "Open",
+   "stage": "In review",
+   "review": "Awaiting review",
+   "branch": "main",
+   "opened": "2026-12-18",
+   "merged": "",
+   "closed": "",
+   "days_open": 0,
+   "days_quiet": 0,
+   "summary": "Corrects commands, flags and paths on the Health Checks page and on the troubleshooting pages for cephadm, Monitors, OSDs and PGs, one commit per page. These are the fixes from the short scan of the Troubleshoot pages for harmful errors only, and each was checked against the source on main, Umbrella and Tentacle.",
+   "next": "Opened on 18 December, ahead of the plan. It waits for review.",
+   "depends_on": "",
+   "batch": "Troubleshoot: corrections"
+  },
   {
    "number": 75394,
    "title": "doc/rados: rewrite the Placement Groups and CRUSH Maps pages",
@@ -631,16 +764,16 @@
    "url": "https://github.com/ceph/ceph/pull/75367",
    "door": "File",
    "state": "Open",
-   "stage": "With me",
+   "stage": "In review",
    "review": "Changes requested",
    "branch": "main",
    "opened": "2026-12-15",
    "merged": "",
    "closed": "",
    "days_open": 3,
-   "days_quiet": 2,
+   "days_quiet": 0,
    "summary": "Corrects commands and examples on ten CephFS pages that fail as written, one commit per page. Each fact was checked against the source on main and on the Umbrella and Tentacle branches.",
-   "next": "Opened on 15 December, ahead of the plan's date for the File scan. The first review asked for changes. I answered the review on 15 December with a follow-up commit. The reviewer came back with two further points on 16 December, which I am answering. One more example, on the mirroring page, is left out, because another open PR changes that line.",
+   "next": "Opened on 15 December, ahead of the plan's date for the File scan. The first review asked for changes. I answered the review on 15 December with a follow-up commit. The reviewer came back with two further points on 16 December, and I answered them on 18 December with a small follow-up commit. It waits for the reviewer. One more example, on the mirroring page, is left out, because another open PR changes that line.",
    "depends_on": "",
    "batch": "File: corrections"
   },
@@ -2192,8 +2325,8 @@
    "detail": "On 8 December I dropped my limit of four open PRs on main, so that finished pages no longer wait. The same day nine new PRs went up for review: the kernel module page in its new shape (#74960), eight of the 12 Block pages marked for rewriting (#74961 to #74963), a batch that describes the other 29 Block pages (#74955), the door pages for Operate, Storage Services, Reference and Develop (#74956), and description batches for four Deploy pages and 44 Operate pages (#74957 to #74959). My two Deploy drafts left draft the same day. On 9 December a third Operate description batch followed, for eight Manager pages (#75004). Reviewers have more to read, and I rebase more often. The reviews came between 10 and 12 December. The first Operate description batch (#74959) merged on 12 December. Three more batches (#74955, #74957 and #74958) merged on 14 December after review, and so did four rewritten Block pages (#74963) and the kernel module page (#74960). On 14 December I answered the review points on the other PRs of this risk, and the new versions of those still open were approved the same day. I also opened #75336, which rewords the description of the Kubernetes page, as a reviewer asked on #74963, and two PRs that rewrite nine Operate pages marked for rewriting, #75343 and #75350. #75336 and #75350 were approved on 14 December too. Later that day all nine approved PRs merged, so four of my PRs are open, #75343, which waits for review, and three copies for release branches. On 15 December I opened #75367, which corrects commands on ten CephFS pages, so five of my PRs are open. On 15 December #75343 merged, so four of my PRs are open, #75367 and three copies for release branches. Later that day I opened #75394, which rewrites the Placement Groups and CRUSH Maps pages, so five of my PRs are open.",
    "impact": "Medium",
    "owner": "Me",
-   "next_step": "#75343 merged on 15 December, and its pages are live. On 15 February 2027 I measure what the Block description batch and the first Block group took. Both merged on 14 December. I answered the review of #75367 on 15 December with a follow-up commit. The reviewer came back with two further points on 16 December, which I am answering. #75394 waits for review.",
-   "prs": "#74955, #74956, #74957, #74958, #74959, #74960, #74961, #74962, #74963, #75004, #75336, #75343, #75350, #75367, #75394",
+   "next_step": "#75343 merged on 15 December, and its pages are live. On 15 February 2027 I measure what the Block description batch and the first Block group took. Both merged on 14 December. I answered the review of #75367 on 15 December with a follow-up commit. The reviewer came back with two further points on 16 December, and I answered them on 18 December with a small follow-up commit. On 18 December seven more PRs went up for review: #75545, #75546, #75547, #75548, #75550, #75551 and #75552. #75394 waits for review.",
+   "prs": "#74955, #74956, #74957, #74958, #74959, #74960, #74961, #74962, #74963, #75004, #75336, #75343, #75350, #75367, #75394, #75545, #75546, #75547, #75548, #75550, #75551, #75552",
    "since": "2026-12-08",
    "due": "2027-02-15",
    "days_open": 10,
@@ -2874,11 +3007,60 @@
   {
    "week": "2026-12-14",
    "merged": 15,
-   "opened": 5,
+   "opened": 12,
    "merged_total": 74
   }
  ],
  "activity": [
+  {
+   "at": "2026-12-18 09:36",
+   "date": "2026-12-18",
+   "number": 75552,
+   "title": "doc: add a page type and a description to six pages",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-12-18 09:34",
+   "date": "2026-12-18",
+   "number": 75551,
+   "title": "doc/radosgw: add a page type and a description to 21 API pages",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-12-18 09:33",
+   "date": "2026-12-18",
+   "number": 75550,
+   "title": "doc/csi: add a page type and a description to six pages",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-12-18 09:27",
+   "date": "2026-12-18",
+   "number": 75548,
+   "title": "doc/cephfs: add a page type and a description to 22 pages",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-12-18 09:26",
+   "date": "2026-12-18",
+   "number": 75547,
+   "title": "doc: add a block device troubleshooting page",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-12-18 09:25",
+   "date": "2026-12-18",
+   "number": 75546,
+   "title": "doc: add the Troubleshoot door page",
+   "event": "Opened"
+  },
+  {
+   "at": "2026-12-18 09:23",
+   "date": "2026-12-18",
+   "number": 75545,
+   "title": "doc: correct commands on the health checks and troubleshooting pages",
+   "event": "Opened"
+  },
   {
    "at": "2026-12-16 18:02",
    "date": "2026-12-16",
