@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-27T07:22:00Z",
-  "as_of_text": "27 December 2026, 07:22 UTC",
+  "as_of": "2026-12-27T13:18:00Z",
+  "as_of_text": "27 December 2026, 13:18 UTC",
   "today": "2026-12-27",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -336,7 +336,7 @@
    "start": "2027-06-01",
    "end": "2027-10-31",
    "status_text": "Not started, due by 31 October 2027",
-   "summary": "One Develop page was rewritten with Start Here. On 26 and 27 December I prepared the first four description batches for Reference, 99 pages in all, ahead of the June start. They are the 24 ceph-volume pages, 23 configuration and API reference pages and the 52 man pages in two batches of 26, with their text unchanged. All four are checked and ready to go up for review. Nothing else of mine has started. The revised plan moves the end of this step from June to 31 October 2027, and the step no longer waits for the rewrites in step 3, as the sidebar, the build check and the index need pages described, not rewritten. Publishing options and commands as data leaves the dated plan. Two PRs by another contributor that touch the build merged on 30 November: #74013 makes the Read the Docs build fail on any warning, and #74010 adds a link check.",
+   "summary": "One Develop page was rewritten with Start Here. On 26 and 27 December I prepared the first five description batches for Reference, 121 pages in all, ahead of the June start. They are the 24 ceph-volume pages, 23 configuration and API reference pages, the 52 man pages in two batches of 26, and 22 release pages (the release index and the release notes of 21 series), with their text unchanged. All five are checked and ready to go up for review. Nothing else of mine has started. The revised plan moves the end of this step from June to 31 October 2027, and the step no longer waits for the rewrites in step 3, as the sidebar, the build check and the index need pages described, not rewritten. Publishing options and commands as data leaves the dated plan. Two PRs by another contributor that touch the build merged on 30 November: #74013 makes the Read the Docs build fail on any warning, and #74010 adds a link check.",
    "next": "This step starts in June 2027, after the description batches of April and May.",
    "done": 0,
    "in_review": 0,
@@ -525,7 +525,7 @@
    "prs_merged": 0,
    "prs_open": 0,
    "status": "Door page on main",
-   "next_step": "The door page merged in #74956 on 14 December, ahead of the January date in the plan. It is live on docs.ceph.com, and my check after the merge was clean. Under the revised plan, its pages not marked for rewriting gain a page type and a one-line description in step 4, by 31 October 2027. Publishing options and commands as data leaves the dated plan. On 26 and 27 December I wrote a page type and a description for the first 99 Reference pages in four batches, ahead of that date. They are the 24 ceph-volume pages, 23 configuration and API reference pages and the 52 man pages in two batches of 26, with their text unchanged. The built man pages stay the same, byte for byte. All 99 pages are checked and ready to go up for review.",
+   "next_step": "The door page merged in #74956 on 14 December, ahead of the January date in the plan. It is live on docs.ceph.com, and my check after the merge was clean. Under the revised plan, its pages not marked for rewriting gain a page type and a one-line description in step 4, by 31 October 2027. Publishing options and commands as data leaves the dated plan. On 26 and 27 December I wrote a page type and a description for the first 121 Reference pages in five batches, ahead of that date. They are the 24 ceph-volume pages, 23 configuration and API reference pages, the 52 man pages in two batches of 26, and 22 release pages (the release index and the release notes of 21 series), with their text unchanged. The built man pages stay the same, byte for byte. All 121 pages are checked and ready to go up for review.",
    "notes": "No page has been checked page by page or reshaped yet. The changes so far are small: new glossary entries for cephadm and keyring (#71882), fixes to the ceph man page and the Manager CLI API page (#72883), and a link label on the Monitor configuration reference (#72564)."
   },
   {
