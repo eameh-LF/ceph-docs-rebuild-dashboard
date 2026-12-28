@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-28T00:49:00Z",
-  "as_of_text": "28 December 2026, 00:49 UTC",
+  "as_of": "2026-12-28T01:16:00Z",
+  "as_of_text": "28 December 2026, 01:16 UTC",
   "today": "2026-12-28",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -336,7 +336,7 @@
    "start": "2027-06-01",
    "end": "2027-10-31",
    "status_text": "Not started, due by 31 October 2027",
-   "summary": "One Develop page was rewritten with Start Here. On 26 and 27 December I prepared the first six description batches for Reference, 131 pages in all, ahead of the June start. They are the 24 ceph-volume pages, 23 configuration and API reference pages, the 52 man pages in two batches of 26, 22 release pages (the release index and the release notes of 21 series), and 10 security pages (the list of past vulnerabilities and the nine CVE pages), with their text unchanged. All six are checked and ready to go up for review. Nothing else of mine has started. The revised plan moves the end of this step from June to 31 October 2027, and the step no longer waits for the rewrites in step 3, as the sidebar, the build check and the index need pages described, not rewritten. Publishing options and commands as data leaves the dated plan. Two PRs by another contributor that touch the build merged on 30 November: #74013 makes the Read the Docs build fail on any warning, and #74010 adds a link check.",
+   "summary": "One Develop page was rewritten with Start Here. On 26 and 27 December I prepared the first six description batches for Reference, 131 pages in all, ahead of the June start. They are the 24 ceph-volume pages, 23 configuration and API reference pages, the 52 man pages in two batches of 26, 22 release pages (the release index and the release notes of 21 series), and 10 security pages (the list of past vulnerabilities and the nine CVE pages), with their text unchanged. All six are checked and ready to go up for review. On 28 December I prepared the first description batch for Develop, the seven pages on the security process. It is checked and ready to go up too. Nothing else of mine has started. The revised plan moves the end of this step from June to 31 October 2027, and the step no longer waits for the rewrites in step 3, as the sidebar, the build check and the index need pages described, not rewritten. Publishing options and commands as data leaves the dated plan. Two PRs by another contributor that touch the build merged on 30 November: #74013 makes the Read the Docs build fail on any warning, and #74010 adds a link check.",
    "next": "This step starts in June 2027, after the description batches of April and May.",
    "done": 0,
    "in_review": 0,
@@ -541,7 +541,7 @@
    "prs_merged": 0,
    "prs_open": 0,
    "status": "Door page on main, one page done with Start Here",
-   "next_step": "The door page merged in #74956 on 14 December, ahead of the January date in the plan. It is live on docs.ceph.com, and my check after the merge was clean. Under the revised plan, its pages not marked for rewriting gain a page type and a one-line description in step 4, by 31 October 2027, and the three guides to writing the docs become one.",
+   "next_step": "The door page merged in #74956 on 14 December, ahead of the January date in the plan. It is live on docs.ceph.com, and my check after the merge was clean. Under the revised plan, its pages not marked for rewriting gain a page type and a one-line description in step 4, by 31 October 2027, and the three guides to writing the docs become one. On 28 December I wrote a page type and a description for the first seven Develop pages, ahead of that date. They are the pages on the security process, with their text unchanged. All seven are checked and ready to go up for review.",
    "notes": "Only one page is done: the community channels page, rewritten in #71882 and fixed in #72214. The Documenting Ceph page had a link fix in #72214."
   }
  ],
