@@ -1,7 +1,7 @@
 {
  "meta": {
-  "as_of": "2026-12-29T10:27:00Z",
-  "as_of_text": "29 December 2026, 10:27 UTC",
+  "as_of": "2026-12-29T11:38:00Z",
+  "as_of_text": "29 December 2026, 11:38 UTC",
   "today": "2026-12-29",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
@@ -754,7 +754,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives the librgw page a page type and a description, and rewrites its opening sentence.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "Object: descriptions"
   },
@@ -773,7 +773,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives the two libcephfs API pages, for Java and Python, a label, a page type and a description. Their opening sentences now say what each page covers.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "File: descriptions"
   },
@@ -792,7 +792,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Rewrites the Ceph Object Gateway Swift API page as a reference page. It keeps its address, title, headings and label, and ends with links to the related reference pages.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "Object: rewrite groups"
   },
@@ -811,7 +811,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives 16 pages of the developer guide a page type and a one-line description, with the text of every page unchanged.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "Develop: descriptions"
   },
@@ -830,7 +830,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives the seven pages on the security process a page type and a one-line description, with the text of every page unchanged.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "Develop: descriptions"
   },
@@ -849,7 +849,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives 10 security reference pages a page type and a one-line description, with the text of every page unchanged. They are the list of past vulnerabilities and the nine CVE pages.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "Reference: descriptions"
   },
@@ -868,7 +868,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives 22 release pages a page type and a one-line description, with the text of every page unchanged. They are the release index and the release notes of 21 series.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "Reference: descriptions"
   },
@@ -887,7 +887,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives the first 26 man pages a page type and a one-line description, with the text of every page unchanged. The built man pages stay the same, byte for byte.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "Reference: descriptions"
   },
@@ -906,7 +906,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives 23 reference pages a page type and a one-line description, with the text of every page unchanged. They cover storage cluster configuration, erasure code plugins, BlueStore and the APIs, and include the glossary.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "Reference: descriptions"
   },
@@ -925,7 +925,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives 24 ceph-volume pages a page type and a one-line description, with the text of every page unchanged.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "Reference: descriptions"
   },
@@ -944,7 +944,7 @@
    "days_open": 1,
    "days_quiet": null,
    "summary": "Gives two CephFS pages, the CephFS APIs page and the Journaler page, a page type and a one-line description, with their text unchanged.",
-   "next": "Merged on 29 December.",
+   "next": "Merged on 29 December and live on docs.ceph.com.",
    "depends_on": "",
    "batch": "File: descriptions"
   },
@@ -3389,7 +3389,7 @@
   },
   {
    "date": "2026-12-29",
-   "event": "Eleven of my pull requests merged after review. Eight give 130 pages a page type and a one-line description, with their text unchanged: 105 Reference pages, 23 Develop pages and two File pages. The other three rewrite the Swift API page and give the two libcephfs API pages and the librgw page a description. #76040 is approved and has not merged yet. 373 of the 616 door map pages are in the new shape, 47 rewritten and 326 described. 100 of my 111 pull requests have merged, and seven are open.",
+   "event": "Eleven of my pull requests merged after review. Eight give 130 pages a page type and a one-line description, with their text unchanged: 105 Reference pages, 23 Develop pages and two File pages. The other three rewrite the Swift API page and give the two libcephfs API pages and the librgw page a description. #76040 is approved and has not merged yet. 373 of the 616 door map pages are in the new shape, 47 rewritten and 326 described. 100 of my 111 pull requests have merged, and seven are open. The 134 pages are live on docs.ceph.com.",
    "prs": "#76034, #76035, #76036, #76037, #76038, #76039, #76041, #76042, #76043, #76044, #76045"
   }
  ],
