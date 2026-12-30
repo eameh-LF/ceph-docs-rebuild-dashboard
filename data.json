@@ -1,8 +1,8 @@
 {
  "meta": {
-  "as_of": "2026-12-29T11:38:00Z",
-  "as_of_text": "29 December 2026, 11:38 UTC",
-  "today": "2026-12-29",
+  "as_of": "2026-12-30T00:48:00Z",
+  "as_of_text": "30 December 2026, 00:48 UTC",
+  "today": "2026-12-30",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
   "current_steps": [
@@ -111,37 +111,37 @@
   {
    "date": "2027-01-15",
    "label": "Two Deploy rewrites merged",
-   "days": 17
+   "days": 16
   },
   {
    "date": "2027-02-15",
    "label": "More of my PRs open at once since December",
-   "days": 48
+   "days": 47
   },
   {
    "date": "2027-02-15",
    "label": "Revised dates rest on rates not yet measured",
-   "days": 48
+   "days": 47
   },
   {
    "date": "2027-02-28",
    "label": "End of the planned window for step 1",
-   "days": 61
+   "days": 60
   },
   {
    "date": "2027-03-31",
    "label": "End of the planned window for step 2",
-   "days": 92
+   "days": 91
   },
   {
    "date": "2027-04-01",
    "label": "Step 3 starts",
-   "days": 93
+   "days": 92
   },
   {
    "date": "2027-06-01",
    "label": "Step 4 starts",
-   "days": 154
+   "days": 153
   }
  ],
  "steps": [
@@ -618,8 +618,8 @@
    "opened": "2026-12-28",
    "merged": "",
    "closed": "",
-   "days_open": 1,
-   "days_quiet": 1,
+   "days_open": 2,
+   "days_quiet": 2,
    "summary": "Gives the other 26 man pages a page type and a one-line description, with the text of every page unchanged. The built man pages stay the same, byte for byte.",
    "next": "Opened on 28 December, ahead of the plan, which starts the Reference descriptions in June 2027. It was approved the same day. It has not merged yet.",
    "depends_on": "",
@@ -637,8 +637,8 @@
    "opened": "2026-12-18",
    "merged": "",
    "closed": "",
-   "days_open": 11,
-   "days_quiet": 11,
+   "days_open": 12,
+   "days_quiet": 12,
    "summary": "Adds one line to the file in the repository that maps contributors to their names, as asked during a review. No docs page changes.",
    "next": "Opened on 18 December. It waits for review.",
    "depends_on": "",
@@ -656,8 +656,8 @@
    "opened": "2026-12-18",
    "merged": "",
    "closed": "",
-   "days_open": 11,
-   "days_quiet": 3,
+   "days_open": 12,
+   "days_quiet": 4,
    "summary": "Adds the Troubleshoot door page, the last of the seven door pages. It takes a reader from a health warning, an error message or a symptom to the page or section that deals with it. Apart from one link on the landing page, no existing page changes.",
    "next": "Opened on 18 December, ahead of the plan's date of early February 2027. It was approved on 24 December with six small wording remarks. A second review with 17 comments arrived on 26 December. My answer to all the comments is prepared and goes up next.",
    "depends_on": "",
@@ -675,8 +675,8 @@
    "opened": "2026-12-18",
    "merged": "",
    "closed": "",
-   "days_open": 11,
-   "days_quiet": 1,
+   "days_open": 12,
+   "days_quiet": 2,
    "summary": "Corrects commands, flags and paths on the Health Checks page and on the troubleshooting pages for cephadm, Monitors, OSDs and PGs, one commit per page. These are the fixes from the short scan of the Troubleshoot pages for harmful errors only, and each was checked against the source on main, Umbrella and Tentacle.",
    "next": "Opened on 18 December, ahead of the plan. A review on 24 December left six comments, one of them a correction to an example of an erasure code profile. My answer went up on 28 December with a follow-up commit, and my replies to the comments follow. The new version then needs a review.",
    "depends_on": "",
@@ -694,8 +694,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 34,
-   "days_quiet": 34,
+   "days_open": 35,
+   "days_quiet": 35,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Tentacle docs.",
    "next": "Approved and waiting to be merged into the Tentacle branch.",
    "depends_on": "",
@@ -713,8 +713,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 34,
-   "days_quiet": 34,
+   "days_open": 35,
+   "days_quiet": 35,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Umbrella docs.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -732,8 +732,8 @@
    "opened": "2026-10-06",
    "merged": "",
    "closed": "",
-   "days_open": 84,
-   "days_quiet": 21,
+   "days_open": 85,
+   "days_quiet": 22,
    "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -2728,8 +2728,8 @@
    "prs": "#74955, #74956, #74957, #74958, #74959, #74960, #74961, #74962, #74963, #75004, #75336, #75343, #75350, #75367, #75394, #75545, #75546, #75547, #75548, #75550, #75551, #75552, #75555, #75557, #75558, #75559, #75562, #75567, #75568, #75569, #75570, #76034, #76035, #76036, #76037, #76038, #76039, #76040, #76041, #76042, #76043, #76044, #76045",
    "since": "2026-12-08",
    "due": "2027-02-15",
-   "days_open": 21,
-   "days_to_due": 48
+   "days_open": 22,
+   "days_to_due": 47
   },
   {
    "id": "r04",
@@ -2742,7 +2742,7 @@
    "prs": "#72430, #74302, #74303",
    "since": "2026-10-11",
    "due": "",
-   "days_open": 79,
+   "days_open": 80,
    "days_to_due": null
   },
   {
@@ -2756,8 +2756,8 @@
    "prs": "",
    "since": "2026-12-04",
    "due": "2027-02-15",
-   "days_open": 25,
-   "days_to_due": 48
+   "days_open": 26,
+   "days_to_due": 47
   },
   {
    "id": "r03",
@@ -2770,8 +2770,8 @@
    "prs": "#72729, #72640, #74254, #74837, #75183",
    "since": "2026-11-01",
    "due": "2027-01-15",
-   "days_open": 58,
-   "days_to_due": 17
+   "days_open": 59,
+   "days_to_due": 16
   },
   {
    "id": "r07",
@@ -2784,7 +2784,7 @@
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
-   "days_open": 32,
+   "days_open": 33,
    "days_to_due": null
   },
   {
@@ -2798,7 +2798,7 @@
    "prs": "#71380, #40844, #74761",
    "since": "2026-11-09",
    "due": "",
-   "days_open": 50,
+   "days_open": 51,
    "days_to_due": null
   },
   {
@@ -2812,7 +2812,7 @@
    "prs": "#69334, #72111, #72420, #74957",
    "since": "2026-10-13",
    "due": "",
-   "days_open": 77,
+   "days_open": 78,
    "days_to_due": null
   },
   {
@@ -2826,7 +2826,7 @@
    "prs": "#74310, #74400",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 36,
+   "days_open": 37,
    "days_to_due": null
   },
   {
@@ -2840,7 +2840,7 @@
    "prs": "#71609",
    "since": "2026-11-22",
    "due": "",
-   "days_open": 37,
+   "days_open": 38,
    "days_to_due": null
   },
   {
@@ -2854,7 +2854,7 @@
    "prs": "#71882",
    "since": "2026-09-30",
    "due": "",
-   "days_open": 90,
+   "days_open": 91,
    "days_to_due": null
   },
   {
@@ -2868,7 +2868,7 @@
    "prs": "#71882, #74514",
    "since": "2026-11-28",
    "due": "",
-   "days_open": 31,
+   "days_open": 32,
    "days_to_due": null
   },
   {
@@ -2882,7 +2882,7 @@
    "prs": "#75785, #75394, #75548, #75551, #75555, #75558, #75562, #75568",
    "since": "2026-12-22",
    "due": "",
-   "days_open": 7,
+   "days_open": 8,
    "days_to_due": null
   }
  ],
@@ -4127,34 +4127,6 @@
    "date": "2026-12-18",
    "number": 75545,
    "title": "doc: correct commands on the health checks and troubleshooting pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-15 12:21",
-   "date": "2026-12-15",
-   "number": 75394,
-   "title": "doc/rados: rewrite the Placement Groups and CRUSH Maps pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-15 09:56",
-   "date": "2026-12-15",
-   "number": 75343,
-   "title": "doc/rados: rewrite the cluster hub, config, monitoring and user pages",
-   "event": "Merged"
-  },
-  {
-   "at": "2026-12-15 03:18",
-   "date": "2026-12-15",
-   "number": 75343,
-   "title": "doc/rados: rewrite the cluster hub, config, monitoring and user pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-12-15 00:27",
-   "date": "2026-12-15",
-   "number": 75367,
-   "title": "doc/cephfs: correct commands and examples that fail as written",
    "event": "Opened"
   }
  ]
