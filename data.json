@@ -1,8 +1,8 @@
 {
  "meta": {
-  "as_of": "2027-01-01T19:23:00Z",
-  "as_of_text": "1 January 2027, 19:23 UTC",
-  "today": "2027-01-01",
+  "as_of": "2027-01-02T01:05:00Z",
+  "as_of_text": "2 January 2027, 01:05 UTC",
+  "today": "2027-01-02",
   "plan_url": "https://eameh-lf.github.io/ceph-docs-rebuild/",
   "current_step": 1,
   "current_steps": [
@@ -111,37 +111,37 @@
   {
    "date": "2027-01-15",
    "label": "Two Deploy rewrites merged",
-   "days": 14
+   "days": 13
   },
   {
    "date": "2027-02-15",
    "label": "More of my PRs open at once since December",
-   "days": 45
+   "days": 44
   },
   {
    "date": "2027-02-15",
    "label": "Revised dates rest on rates not yet measured",
-   "days": 45
+   "days": 44
   },
   {
    "date": "2027-02-28",
    "label": "End of the planned window for step 1",
-   "days": 58
+   "days": 57
   },
   {
    "date": "2027-03-31",
    "label": "End of the planned window for step 2",
-   "days": 89
+   "days": 88
   },
   {
    "date": "2027-04-01",
    "label": "Step 3 starts",
-   "days": 90
+   "days": 89
   },
   {
    "date": "2027-06-01",
    "label": "Step 4 starts",
-   "days": 151
+   "days": 150
   }
  ],
  "steps": [
@@ -618,8 +618,8 @@
    "opened": "2026-12-28",
    "merged": "",
    "closed": "",
-   "days_open": 4,
-   "days_quiet": 4,
+   "days_open": 5,
+   "days_quiet": 5,
    "summary": "Gives the other 26 man pages a page type and a one-line description, with the text of every page unchanged. The built man pages stay the same, byte for byte.",
    "next": "Opened on 28 December, ahead of the plan, which starts the Reference descriptions in June 2027. It was approved the same day. It has not merged yet.",
    "depends_on": "",
@@ -637,8 +637,8 @@
    "opened": "2026-12-18",
    "merged": "",
    "closed": "",
-   "days_open": 14,
-   "days_quiet": 0,
+   "days_open": 15,
+   "days_quiet": 1,
    "summary": "Adds one line to the file in the repository that maps contributors to their names, as asked during a review. No docs page changes.",
    "next": "Opened on 18 December. It was approved on 1 January 2027 and has not merged yet.",
    "depends_on": "",
@@ -656,8 +656,8 @@
    "opened": "2026-12-18",
    "merged": "",
    "closed": "",
-   "days_open": 14,
-   "days_quiet": 6,
+   "days_open": 15,
+   "days_quiet": 7,
    "summary": "Adds the Troubleshoot door page, the last of the seven door pages. It takes a reader from a health warning, an error message or a symptom to the page or section that deals with it. Apart from one link on the landing page, no existing page changes.",
    "next": "Opened on 18 December, ahead of the plan's date of early February 2027. It was approved on 24 December with six small wording remarks. A second review with 17 comments arrived on 26 December. My answer to all the comments is prepared and goes up next.",
    "depends_on": "",
@@ -675,8 +675,8 @@
    "opened": "2026-12-18",
    "merged": "",
    "closed": "",
-   "days_open": 14,
-   "days_quiet": 4,
+   "days_open": 15,
+   "days_quiet": 5,
    "summary": "Corrects commands, flags and paths on the Health Checks page and on the troubleshooting pages for cephadm, Monitors, OSDs and PGs, one commit per page. These are the fixes from the short scan of the Troubleshoot pages for harmful errors only, and each was checked against the source on main, Umbrella and Tentacle.",
    "next": "Opened on 18 December, ahead of the plan. A review on 24 December left six comments, one of them a correction to an example of an erasure code profile. My answer went up on 28 December with a follow-up commit, and my replies to the comments follow. The new version then needs a review.",
    "depends_on": "",
@@ -694,8 +694,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 37,
-   "days_quiet": 37,
+   "days_open": 38,
+   "days_quiet": 38,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Tentacle docs.",
    "next": "Approved and waiting to be merged into the Tentacle branch.",
    "depends_on": "",
@@ -713,8 +713,8 @@
    "opened": "2026-11-25",
    "merged": "",
    "closed": "",
-   "days_open": 37,
-   "days_quiet": 37,
+   "days_open": 38,
+   "days_quiet": 38,
    "summary": "Brings the Stretch Clusters corrections from #73016 to the Umbrella docs.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -732,8 +732,8 @@
    "opened": "2026-10-06",
    "merged": "",
    "closed": "",
-   "days_open": 87,
-   "days_quiet": 24,
+   "days_open": 88,
+   "days_quiet": 25,
    "summary": "Brings the rebuilt Start Here pages and their follow-up fixes to the Umbrella docs, with the Architecture split they depend on.",
    "next": "Approved and waiting to be merged into the Umbrella branch.",
    "depends_on": "",
@@ -2728,8 +2728,8 @@
    "prs": "#74955, #74956, #74957, #74958, #74959, #74960, #74961, #74962, #74963, #75004, #75336, #75343, #75350, #75367, #75394, #75545, #75546, #75547, #75548, #75550, #75551, #75552, #75555, #75557, #75558, #75559, #75562, #75567, #75568, #75569, #75570, #76034, #76035, #76036, #76037, #76038, #76039, #76040, #76041, #76042, #76043, #76044, #76045",
    "since": "2026-12-08",
    "due": "2027-02-15",
-   "days_open": 24,
-   "days_to_due": 45
+   "days_open": 25,
+   "days_to_due": 44
   },
   {
    "id": "r04",
@@ -2742,7 +2742,7 @@
    "prs": "#72430, #74302, #74303",
    "since": "2026-10-11",
    "due": "",
-   "days_open": 82,
+   "days_open": 83,
    "days_to_due": null
   },
   {
@@ -2756,8 +2756,8 @@
    "prs": "",
    "since": "2026-12-04",
    "due": "2027-02-15",
-   "days_open": 28,
-   "days_to_due": 45
+   "days_open": 29,
+   "days_to_due": 44
   },
   {
    "id": "r03",
@@ -2770,8 +2770,8 @@
    "prs": "#72729, #72640, #74254, #74837, #75183",
    "since": "2026-11-01",
    "due": "2027-01-15",
-   "days_open": 61,
-   "days_to_due": 14
+   "days_open": 62,
+   "days_to_due": 13
   },
   {
    "id": "r07",
@@ -2784,7 +2784,7 @@
    "prs": "#72867",
    "since": "2026-11-27",
    "due": "",
-   "days_open": 35,
+   "days_open": 36,
    "days_to_due": null
   },
   {
@@ -2798,7 +2798,7 @@
    "prs": "#71380, #40844, #74761",
    "since": "2026-11-09",
    "due": "",
-   "days_open": 53,
+   "days_open": 54,
    "days_to_due": null
   },
   {
@@ -2812,7 +2812,7 @@
    "prs": "#69334, #72111, #72420, #74957",
    "since": "2026-10-13",
    "due": "",
-   "days_open": 80,
+   "days_open": 81,
    "days_to_due": null
   },
   {
@@ -2826,7 +2826,7 @@
    "prs": "#74310, #74400",
    "since": "2026-11-23",
    "due": "",
-   "days_open": 39,
+   "days_open": 40,
    "days_to_due": null
   },
   {
@@ -2840,7 +2840,7 @@
    "prs": "#71609",
    "since": "2026-11-22",
    "due": "",
-   "days_open": 40,
+   "days_open": 41,
    "days_to_due": null
   },
   {
@@ -2854,7 +2854,7 @@
    "prs": "#71882",
    "since": "2026-09-30",
    "due": "",
-   "days_open": 93,
+   "days_open": 94,
    "days_to_due": null
   },
   {
@@ -2868,7 +2868,7 @@
    "prs": "#71882, #74514",
    "since": "2026-11-28",
    "due": "",
-   "days_open": 34,
+   "days_open": 35,
    "days_to_due": null
   },
   {
@@ -2882,7 +2882,7 @@
    "prs": "#75785, #75394, #75548, #75551, #75555, #75558, #75562, #75568",
    "since": "2026-12-22",
    "due": "",
-   "days_open": 10,
+   "days_open": 11,
    "days_to_due": null
   }
  ],
@@ -3974,174 +3974,6 @@
    "number": 75557,
    "title": "doc: add a page type and a description to 24 CephFS pages",
    "event": "Merged"
-  },
-  {
-   "at": "2026-12-18 16:12",
-   "date": "2026-12-18",
-   "number": 75547,
-   "title": "doc: add a block device troubleshooting page",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-12-18 15:58",
-   "date": "2026-12-18",
-   "number": 75550,
-   "title": "doc/csi: add a page type and a description to six pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-12-18 15:57",
-   "date": "2026-12-18",
-   "number": 75552,
-   "title": "doc: add a page type and a description to six pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-12-18 15:56",
-   "date": "2026-12-18",
-   "number": 75367,
-   "title": "doc/cephfs: correct commands and examples that fail as written",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-12-18 15:44",
-   "date": "2026-12-18",
-   "number": 75569,
-   "title": "doc/cephadm: correct the NFS Service page",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-12-18 15:42",
-   "date": "2026-12-18",
-   "number": 75567,
-   "title": "doc: correct commands and examples on seven Object Gateway pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-12-18 15:33",
-   "date": "2026-12-18",
-   "number": 75559,
-   "title": "doc: add a page type and a description to 22 RGW pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-12-18 15:30",
-   "date": "2026-12-18",
-   "number": 75557,
-   "title": "doc: add a page type and a description to 24 CephFS pages",
-   "event": "Approved"
-  },
-  {
-   "at": "2026-12-18 12:23",
-   "date": "2026-12-18",
-   "number": 75570,
-   "title": "doc: add eameh-LF to .githubmap",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 12:21",
-   "date": "2026-12-18",
-   "number": 75569,
-   "title": "doc/cephadm: correct the NFS Service page",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 12:20",
-   "date": "2026-12-18",
-   "number": 75568,
-   "title": "doc: correct commands and examples on six CephFS, NFS and SMB pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 12:19",
-   "date": "2026-12-18",
-   "number": 75567,
-   "title": "doc: correct commands and examples on seven Object Gateway pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 11:39",
-   "date": "2026-12-18",
-   "number": 75562,
-   "title": "doc/radosgw: correct commands and examples on 23 pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 10:44",
-   "date": "2026-12-18",
-   "number": 75559,
-   "title": "doc: add a page type and a description to 22 RGW pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 10:43",
-   "date": "2026-12-18",
-   "number": 75558,
-   "title": "doc/radosgw: add a page type and a description to 15 pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 10:41",
-   "date": "2026-12-18",
-   "number": 75557,
-   "title": "doc: add a page type and a description to 24 CephFS pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 10:34",
-   "date": "2026-12-18",
-   "number": 75555,
-   "title": "doc/rados: rewrite the Erasure Code and CRUSH map editing pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 09:36",
-   "date": "2026-12-18",
-   "number": 75552,
-   "title": "doc: add a page type and a description to six pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 09:34",
-   "date": "2026-12-18",
-   "number": 75551,
-   "title": "doc/radosgw: add a page type and a description to 21 API pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 09:33",
-   "date": "2026-12-18",
-   "number": 75550,
-   "title": "doc/csi: add a page type and a description to six pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 09:27",
-   "date": "2026-12-18",
-   "number": 75548,
-   "title": "doc/cephfs: add a page type and a description to 22 pages",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 09:26",
-   "date": "2026-12-18",
-   "number": 75547,
-   "title": "doc: add a block device troubleshooting page",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 09:25",
-   "date": "2026-12-18",
-   "number": 75546,
-   "title": "doc: add the Troubleshoot door page",
-   "event": "Opened"
-  },
-  {
-   "at": "2026-12-18 09:23",
-   "date": "2026-12-18",
-   "number": 75545,
-   "title": "doc: correct commands on the health checks and troubleshooting pages",
-   "event": "Opened"
   }
  ]
 }
